@@ -59017,13 +59017,26 @@
  {
   "slug": "paul-san-bartolome",
   "nombre": "Paul San Bartolomé",
-  "torneos": 2,
+  "torneos": 3,
   "medallas": {
-   "1": 1,
+   "1": 2,
    "2": 0,
    "3": 1
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru-hachi",
+     "nombre": "Perú Hachi"
+    }
+   },
    {
     "torneo": "2026-08-09-torneo-de-la-academia-de-gateball",
     "nombre_torneo": "Torneo de la Academia de Gateball",

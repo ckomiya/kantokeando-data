@@ -7,6 +7,7 @@ import CuentaRegresiva from '../components/CuentaRegresiva.astro';
 import FranjaEventos from '../components/FranjaEventos.astro';
 import CarruselAvisos from '../components/CarruselAvisos.astro';
 import VideoTemporal from '../components/VideoTemporal.astro';
+import VideosRecientes from '../components/VideosRecientes.astro';
 import EnlacesInteres from '../components/EnlacesInteres.astro';
 import {
   CORREO_CONTACTO, URL_CRONOGRAMA, anioActual, categoriasEnCurso, comunes, equipos, plural,
@@ -68,6 +69,8 @@ const listaEnCurso = categoriasEnCurso.length > 1
   </div>
 
   <VideoTemporal />
+
+  <VideosRecientes />
 
   <section class="wrap bloque" aria-labelledby="t-anio">
     <div class="enc">

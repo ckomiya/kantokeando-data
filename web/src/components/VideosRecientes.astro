@@ -1,0 +1,59 @@
+---
+// Tira de los últimos videos de los canales (videos.json, más recientes primero) en la portada.
+// Omite el video promocional de VIDEO_TEMPORAL mientras esté vigente, para no repetirlo justo arriba.
+// Sin JavaScript: cada tarjeta enlaza a YouTube; "Ver más videos" lleva a /videos/ (con visor).
+import { VIDEO_TEMPORAL } from '../lib/avisos';
+import { fechaLarga, vigente, videos } from '../lib/datos';
+
+const lista = videos.filter((v) => !(vigente(VIDEO_TEMPORAL.hasta) && v.id === VIDEO_TEMPORAL.id)).slice(0, 4);
+---
+{lista.length > 0 && (
+  <section class="wrap bloque vr" aria-labelledby="t-vr">
+    <div class="enc">
+      <h2 id="t-vr">Últimos videos</h2>
+      <a href="/videos/" class="todos">Ver más videos ›</a>
+    </div>
+    <ul class="vr-grilla">
+      {lista.map((v) => (
+        <li>
+          <a class="vr-card" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener">
+            <span class="vr-img">
+              <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" />
+              <span class="vr-play" aria-hidden="true">▶</span>
+            </span>
+            <span class="vr-titulo">{v.titulo}</span>
+            <span class="vr-meta muted">{v.canal} · <time datetime={v.fecha}>{fechaLarga(v.fecha)}</time></span>
+            <span class="sr-only"> (se abre en YouTube)</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .vr { padding-top: 32px; padding-bottom: 8px; }
+  .enc { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  .enc h2 { font: 700 22px var(--serif); white-space: nowrap; }
+  .todos { font-size: 15px; font-weight: 700; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .vr-grilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 12px; }
+  .vr-card { display: flex; flex-direction: column; gap: 6px; height: 100%; text-decoration: none; color: var(--ink); }
+  .vr-img { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; border: 1.5px solid var(--line-strong); }
+  .vr-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vr-play {
+    position: absolute; inset: 0; margin: auto; width: 40px; height: 40px; display: grid; place-items: center;
+    border-radius: 50%; background: rgba(0, 0, 0, .78); color: #fff; font-size: 16px; padding-left: 3px; border: 2px solid #fff;
+  }
+  .vr-card:hover .vr-play { background: var(--accent); }
+  .vr-card:hover .vr-titulo { text-decoration: underline; }
+  .vr-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 12px; }
+  .vr-titulo { font-size: 15px; font-weight: 700; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .vr-meta { font-size: 14px; line-height: 1.3; }
+  @media (min-width: 900px) {
+    .vr { padding-top: 48px; }
+    .enc h2 { font-size: 28px; }
+    .todos { font-size: 16px; }
+    .vr-grilla { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .vr-titulo { font-size: 16px; }
+  }
+</style>

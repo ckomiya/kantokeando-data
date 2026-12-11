@@ -11,7 +11,6 @@ const url = `https://www.youtube.com/watch?v=${v.id}`;
   <section class="wrap bloque video-temp" aria-labelledby="t-video" data-video-temp data-hasta={v.hasta}>
     <div class="enc">
       <h2 id="t-video">{v.titulo}</h2>
-      <a href="/videos/" class="todos">Más videos ›</a>
     </div>
     <p class="muted sub">{v.descripcion}</p>
     <div class="marco" data-marco>
@@ -29,9 +28,8 @@ const url = `https://www.youtube.com/watch?v=${v.id}`;
   .video-temp[hidden] { display: none; }
   .enc { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
   .enc h2 { font: 700 24px var(--serif); }
-  .todos { font-size: 15px; font-weight: 700; color: var(--accent); text-decoration: none; white-space: nowrap; }
   .sub { margin: 0 0 14px; font-size: 15px; }
-  @media (min-width: 900px) { .video-temp { padding-top: 48px; } .enc h2 { font-size: 28px; } .todos, .sub { font-size: 16px; } }
+  @media (min-width: 900px) { .video-temp { padding-top: 48px; } .enc h2 { font-size: 28px; } .sub { font-size: 16px; } }
   .marco { position: relative; aspect-ratio: 16 / 9; max-width: 800px; background: #000; border-radius: 14px; overflow: hidden; border: 1.5px solid var(--line-strong); }
   .portada { display: block; width: 100%; height: 100%; }
   .portada img { width: 100%; height: 100%; object-fit: cover; display: block; }

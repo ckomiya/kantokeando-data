@@ -26,23 +26,25 @@ const texto = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta
   /* fondo y texto de la paleta (contraste suficiente en claro y oscuro; blanco sobre el achiote oscuro no lo cumple) */
   .cuenta { background: var(--accent-bg); border-bottom: 2px solid var(--accent); }
   .cuenta[hidden] { display: none; }
+  /* celular: título y flecha arriba, cronómetro centrado debajo en una sola línea */
   .fila {
-    display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; min-height: 52px;
-    padding-top: 8px; padding-bottom: 8px; color: var(--ink); text-decoration: none;
+    display: grid; grid-template-columns: 1fr auto; grid-template-areas: "titulo ir" "tiempo tiempo";
+    align-items: center; gap: 4px 12px; padding-top: 10px; padding-bottom: 10px; color: var(--ink); text-decoration: none;
   }
   .fila:hover { color: var(--ink); text-decoration: underline; }
-  .titulo { font-size: 15px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--accent); }
-  .tiempo { flex: 1; font-size: 18px; line-height: 1.25; }
-  .tiempo { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; }
-  .tiempo :global(.faltan) { margin-right: 4px; }
+  .titulo { grid-area: titulo; font-size: 14px; font-weight: 700; letter-spacing: .02em; line-height: 1.25; text-transform: uppercase; color: var(--accent); }
+  .tiempo { grid-area: tiempo; display: flex; flex-wrap: nowrap; justify-content: center; align-items: flex-start; gap: 0 5px; font-size: 16px; line-height: 1.25; }
+  .tiempo :global(.faltan) { align-self: center; margin-right: 4px; }
   .tiempo :global(.blq) { display: inline-flex; flex-direction: column; align-items: center; min-width: 2ch; }
   .tiempo :global(b) { font: 800 24px/1 var(--serif); color: var(--accent); font-variant-numeric: tabular-nums; }
-  .tiempo :global(small) { font-size: 11px; line-height: 1.2; text-transform: uppercase; letter-spacing: .04em; }
-  .tiempo :global(.sep) { font: 800 24px/1 var(--serif); color: var(--accent); align-self: flex-start; }
+  .tiempo :global(small) { font-size: 11px; line-height: 1.2; text-transform: uppercase; letter-spacing: .03em; }
+  .tiempo :global(.sep) { font: 800 22px/1 var(--serif); color: var(--accent); }
   .solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .ir { font: 700 24px/1 var(--sans); color: var(--accent); }
+  .ir { grid-area: ir; font: 700 24px/1 var(--sans); color: var(--accent); }
   @media (min-width: 600px) {
-    .fila { gap: 4px 20px; }
+    .fila { display: flex; flex-wrap: wrap; gap: 4px 20px; min-height: 52px; padding-top: 8px; padding-bottom: 8px; }
+    .titulo { font-size: 15px; }
+    .tiempo { flex: 1; justify-content: flex-start; align-items: center; font-size: 18px; gap: 2px 6px; }
     .tiempo :global(b), .tiempo :global(.sep) { font-size: 28px; }
   }
 </style>

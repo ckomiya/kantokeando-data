@@ -1,9 +1,9 @@
 ---
 // Franja delgada con la cuenta regresiva (días y horas) de un campeonato importante; datos en lib/avisos.ts.
-// El HTML sale calculado con la fecha del build; el script lo recalcula con la hora real cada minuto
-// (sin segundos, sin aria-live: no se anuncia cada cambio). Pasado `hasta` se oculta sola.
+// El HTML sale calculado con la fecha del build; el script lo recalcula con la hora real cada segundo
+// (cronómetro visual aria-hidden; el texto para lectores se actualiza cada minuto, sin aria-live). Pasado `hasta` se oculta sola.
 import { CUENTA_REGRESIVA as C } from '../lib/avisos';
-import { estadoCuenta, textoFalta } from '../lib/cuenta';
+import { estadoCuenta, textoFalta, textoFaltaLector } from '../lib/cuenta';
 
 const inicio = Date.parse(C.inicio);
 const fin = Date.parse(C.hasta);
@@ -15,7 +15,8 @@ const texto = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta
   <section class="cuenta" aria-label={`Cuenta regresiva: ${C.titulo}`} data-cuenta data-inicio={inicio} data-fin={fin}>
     <a class="wrap fila" href={C.href}>
       <span class="titulo">{C.titulo}</span>
-      <span class="tiempo" data-texto set:html={texto} />
+      <span class="tiempo" data-texto aria-hidden="true" set:html={texto} />
+      <span class="solo-lector" data-lector>{estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFaltaLector(inicio, ahora)}</span>
       <span class="ir" aria-hidden="true">›</span>
     </a>
   </section>
@@ -32,16 +33,24 @@ const texto = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta
   .fila:hover { color: var(--ink); text-decoration: underline; }
   .titulo { font-size: 15px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--accent); }
   .tiempo { flex: 1; font-size: 18px; line-height: 1.25; }
-  .tiempo :global(b) { font: 800 24px/1 var(--serif); color: var(--accent); }
+  .tiempo { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; }
+  .tiempo :global(.faltan) { margin-right: 4px; }
+  .tiempo :global(.blq) { display: inline-flex; flex-direction: column; align-items: center; min-width: 2ch; }
+  .tiempo :global(b) { font: 800 24px/1 var(--serif); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .tiempo :global(small) { font-size: 11px; line-height: 1.2; text-transform: uppercase; letter-spacing: .04em; }
+  .tiempo :global(.sep) { font: 800 24px/1 var(--serif); color: var(--accent); align-self: flex-start; }
+  .solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .ir { font: 700 24px/1 var(--sans); color: var(--accent); }
   @media (min-width: 600px) {
     .fila { gap: 4px 20px; }
-    .tiempo :global(b) { font-size: 28px; }
+    .tiempo :global(b), .tiempo :global(.sep) { font-size: 28px; }
   }
 </style>
 
 <script>
-  import { estadoCuenta, textoFalta } from '../lib/cuenta';
+  import { estadoCuenta, textoFalta, textoFaltaLector } from '../lib/cuenta';
+
+  let ultimoMinuto = -1;
 
   function actualizar() {
     const ahora = Date.now();
@@ -53,10 +62,16 @@ const texto = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta
       el.hidden = false;
       const t = el.querySelector<HTMLElement>('[data-texto]');
       if (t) t.innerHTML = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta(inicio, ahora);
+      const minuto = Math.floor(ahora / 60_000);
+      const l = el.querySelector<HTMLElement>('[data-lector]');
+      if (l && minuto !== ultimoMinuto) {
+        l.textContent = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFaltaLector(inicio, ahora);
+      }
     });
+    ultimoMinuto = Math.floor(ahora / 60_000);
   }
 
   actualizar();
-  setInterval(() => { if (!document.hidden) actualizar(); }, 60_000);
+  setInterval(() => { if (!document.hidden) actualizar(); }, 1000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) actualizar(); });
 </script>

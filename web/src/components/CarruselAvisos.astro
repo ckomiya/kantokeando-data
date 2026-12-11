@@ -1,0 +1,158 @@
+---
+// Carrusel de avisos de la portada. Avanza solo cada INTERVALO_MS (los avisos llevan texto que hay que leer)
+// con botón Pausar (WCAG 2.2.2); se detiene con mouse encima, foco, toque o pestaña oculta, y no avanza
+// solo si el sistema pide reducir movimiento. También se desliza con dedo, flechas, puntos o teclado.
+// Con un solo aviso no hay flechas, puntos ni avance. Se filtra por `hasta` en el build y en el navegador.
+import { AVISOS } from '../lib/avisos';
+import { vigente } from '../lib/datos';
+
+const avisos = AVISOS.filter((a) => vigente(a.hasta));
+---
+{avisos.length > 0 && (
+  <section class="wrap carrusel" aria-roledescription="carrusel" aria-label="Avisos" data-carrusel data-intervalo="8000">
+    <div class="caja">
+      <ul class="pista" tabindex="0" aria-label="Avisos, desliza para ver más" data-pista>
+        {avisos.map((a, i) => (
+          <li class="slide" data-hasta={a.hasta} aria-label={`Aviso ${i + 1} de ${avisos.length}`}>
+            {a.href ? (
+              <a href={a.href} target="_blank" rel="noopener">
+                <img src={a.imagen} alt={a.alt} width="1440" height="811" loading={i === 0 ? 'eager' : 'lazy'} />
+                <span class="sr-only"> (se abre en otra pestaña)</span>
+              </a>
+            ) : (
+              <img src={a.imagen} alt={a.alt} width="1440" height="811" loading={i === 0 ? 'eager' : 'lazy'} />
+            )}
+          </li>
+        ))}
+      </ul>
+      {avisos.length > 1 && <button type="button" class="flecha ant" aria-label="Aviso anterior" data-ant>‹</button>}
+      {avisos.length > 1 && <button type="button" class="flecha sig" aria-label="Aviso siguiente" data-sig>›</button>}
+    </div>
+    <div class="puntos" data-puntos></div>
+  </section>
+)}
+
+<style>
+  .carrusel { padding-top: 20px; padding-bottom: 4px; }
+  .carrusel[hidden] { display: none; }
+  .caja { position: relative; }
+  .pista {
+    list-style: none; margin: 0; padding: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+    scrollbar-width: none; border-radius: 14px; border: 1.5px solid var(--line-strong); background: var(--surface);
+  }
+  .pista::-webkit-scrollbar { display: none; }
+  .pista:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .slide { flex: 0 0 100%; scroll-snap-align: start; aspect-ratio: 16 / 9; }
+  .slide[hidden] { display: none; }
+  .slide a, .slide img { display: block; width: 100%; height: 100%; }
+  .slide img { object-fit: cover; }
+  .flecha {
+    position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%;
+    display: grid; place-items: center; font: 700 28px/1 var(--sans); padding-bottom: 4px; cursor: pointer;
+    background: var(--surface); color: var(--ink); border: 2px solid var(--ink); box-shadow: var(--shadow);
+  }
+  .flecha:hover { background: var(--hover); }
+  .flecha[hidden] { display: none; }
+  .ant { left: 10px; }
+  .sig { right: 10px; }
+  .puntos { display: flex; justify-content: center; gap: 4px; margin-top: 6px; }
+  .puntos:empty { display: none; }
+  .puntos :global(.punto) { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; }
+  .puntos :global(.punto)::before {
+    content: ''; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--ink); background: transparent;
+  }
+  .puntos :global(.punto[aria-current='true'])::before { background: var(--ink); }
+  .puntos :global(.pausa) { min-height: 44px; margin-left: 12px; padding: 0 16px; font-size: 16px; }
+  @media (prefers-reduced-motion: reduce) { .pista { scroll-behavior: auto; } }
+  @media (min-width: 900px) { .carrusel { padding-top: 28px; } .caja { max-width: 960px; margin-inline: auto; } }
+</style>
+
+<script>
+  function iniciar() {
+    const raiz = document.querySelector<HTMLElement>('[data-carrusel]');
+    if (!raiz || raiz.dataset.listo) return;
+    raiz.dataset.listo = '1';
+    const pista = raiz.querySelector<HTMLElement>('[data-pista]')!;
+    const ant = raiz.querySelector<HTMLButtonElement>('[data-ant]');
+    const sig = raiz.querySelector<HTMLButtonElement>('[data-sig]');
+    const puntos = raiz.querySelector<HTMLElement>('[data-puntos]')!;
+    const reducir = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const INTERVALO_MS = Number(raiz.dataset.intervalo) || 8000;
+
+    // quitar avisos vencidos con la hora real
+    const todos = [...pista.querySelectorAll<HTMLElement>('.slide')];
+    todos.forEach((li) => { if (li.dataset.hasta && Date.parse(li.dataset.hasta) <= Date.now()) li.hidden = true; });
+    const slides = todos.filter((li) => !li.hidden);
+    if (slides.length === 0) { raiz.hidden = true; return; }
+    slides.forEach((li, i) => li.setAttribute('aria-label', `Aviso ${i + 1} de ${slides.length}`));
+
+    if (slides.length === 1) { if (ant) ant.hidden = true; if (sig) sig.hidden = true; return; }
+    if (!ant || !sig) return;
+
+    const botones = slides.map((_, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'punto';
+      b.setAttribute('aria-label', `Ir al aviso ${i + 1}`);
+      b.addEventListener('click', () => ir(i));
+      puntos.appendChild(b);
+      return b;
+    });
+    const actual = () => Math.min(slides.length - 1, Math.round(pista.scrollLeft / pista.clientWidth));
+    function ir(i: number) {
+      const n = (i + slides.length) % slides.length;
+      pista.scrollTo({ left: n * pista.clientWidth, behavior: reducir() ? 'auto' : 'smooth' });
+    }
+    function marcar() {
+      const a = actual();
+      botones.forEach((b, i) => b.setAttribute('aria-current', String(i === a)));
+    }
+    ant.addEventListener('click', () => ir(actual() - 1));
+    sig.addEventListener('click', () => ir(actual() + 1));
+    pista.addEventListener('scroll', marcar, { passive: true });
+    pista.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); ir(actual() - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); ir(actual() + 1); }
+    });
+    marcar();
+
+    // --- avance automático ---
+    if (reducir()) return;
+    let pausadoUsuario = false;
+    let encima = false;   // mouse, foco o toque dentro del carrusel
+    let temporizador = 0;
+    const pausa = document.createElement('button');
+    pausa.type = 'button';
+    pausa.className = 'chip pausa';
+    puntos.appendChild(pausa);
+    function pintarPausa() {
+      pausa.textContent = pausadoUsuario ? '▶ Reanudar' : '⏸ Pausar';
+      pausa.setAttribute('aria-label', pausadoUsuario ? 'Reanudar el cambio automático de avisos' : 'Pausar el cambio automático de avisos');
+      pista.setAttribute('aria-live', pausadoUsuario || encima ? 'polite' : 'off');
+    }
+    function programar() {
+      clearTimeout(temporizador);
+      temporizador = window.setTimeout(() => {
+        if (!raiz!.isConnected) return;
+        if (!pausadoUsuario && !encima && !document.hidden) ir(actual() + 1);
+        programar();
+      }, INTERVALO_MS);
+    }
+    pausa.addEventListener('click', () => { pausadoUsuario = !pausadoUsuario; pintarPausa(); programar(); });
+    const detener = () => { encima = true; pintarPausa(); };
+    const seguir = () => { encima = false; pintarPausa(); programar(); };
+    raiz.addEventListener('mouseenter', detener);
+    raiz.addEventListener('mouseleave', seguir);
+    raiz.addEventListener('focusin', detener);
+    raiz.addEventListener('focusout', seguir);
+    raiz.addEventListener('touchstart', detener, { passive: true });
+    raiz.addEventListener('touchend', () => setTimeout(seguir, 4000), { passive: true });
+    // una acción manual reinicia la cuenta para que no cambie justo después
+    [ant, sig, puntos].forEach((el) => el.addEventListener('click', programar));
+    pista.addEventListener('keydown', programar);
+    pintarPausa();
+    programar();
+  }
+  iniciar();
+  document.addEventListener('astro:page-load', iniciar);
+</script>

@@ -1,0 +1,62 @@
+---
+// Enlaces de interés de la portada: blog Kantokeando, Asociación Perú Gateball y Gateballpe (externos).
+// Tres tarjetas del mismo tamaño: cada una tiene un panel de logo de alto fijo.
+// El logo de APG tiene letras blancas con fondo transparente: va sobre un panel oscuro.
+---
+<section class="wrap enlaces" aria-labelledby="t-enlaces">
+  <h2 id="t-enlaces">Enlaces de interés</h2>
+  <div class="lista">
+    <a class="enlace" href="https://kantokeando.blogspot.com/" target="_blank" rel="noopener">
+      <span class="panel claro"><img class="izq" src="/enlaces/kantokeando.webp" width="1141" height="138" alt="Kantokeando, ¡Pasión por el Gateball!" loading="lazy" /></span>
+      <span class="texto">
+        <span class="titulo">Blog Kantokeando <span aria-hidden="true">↗</span></span>
+        <span class="desc">Noticias y artículos de gateball; de aquí salen los resultados.</span>
+      </span>
+      <span class="sr-only">(se abre en otra pestaña)</span>
+    </a>
+    <a class="enlace" href="https://gateball.org.pe/" target="_blank" rel="noopener">
+      <span class="panel oscuro"><img src="/enlaces/apg.webp" width="480" height="240" alt="Logo de la Asociación Perú Gateball (A.P.G.)" loading="lazy" /></span>
+      <span class="texto">
+        <span class="titulo">Asociación Perú Gateball <span aria-hidden="true">↗</span></span>
+        <span class="desc">Sitio oficial de la asociación.</span>
+      </span>
+      <span class="sr-only">(se abre en otra pestaña)</span>
+    </a>
+    <a class="enlace" href="https://www.facebook.com/profile.php?id=61594062536062" target="_blank" rel="noopener">
+      <span class="panel claro"><img src="/enlaces/gateballpe.webp" width="360" height="377" alt="Logo de la Academia gratuita de Gateball sede AELU" loading="lazy" /></span>
+      <span class="texto">
+        <span class="titulo">Gateballpe en Facebook <span aria-hidden="true">↗</span></span>
+        <span class="desc">Academia gratuita en AELU (Pueblo Libre): martes 7:30–10 pm y sábados 9 am–12 m. Escríbeles por mensaje.</span>
+      </span>
+      <span class="sr-only">(se abre en otra pestaña)</span>
+    </a>
+  </div>
+</section>
+
+<style>
+  .enlaces { padding-top: 32px; padding-bottom: 8px; }
+  h2 { margin-bottom: 14px; font: 700 24px var(--serif); }
+  .lista { display: grid; gap: 12px; }
+  .enlace {
+    display: flex; flex-direction: column; gap: 12px; padding: 12px;
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: 12px;
+    color: var(--ink); text-decoration: none;
+  }
+  .enlace:hover { border-color: var(--ink); background: var(--hover); }
+  .panel {
+    display: flex; align-items: center; justify-content: center; height: 130px; overflow: hidden;
+    border-radius: 8px;
+  }
+  .panel.claro { background: #f7f6f2; }
+  .panel.oscuro { background: #111; }
+  .panel img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
+  /* El banner del blog es muy ancho: se llena el panel y se muestra su parte izquierda (escudo y mascotas) */
+  .panel img.izq { width: 100%; height: 100%; object-fit: cover; object-position: left center; max-height: none; }
+  .texto { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 0 4px 4px; }
+  .titulo { font-size: 17px; font-weight: 700; color: var(--accent); }
+  .desc { font-size: 15px; line-height: 1.3; color: var(--ink-soft); }
+  @media (min-width: 900px) {
+    .lista { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    h2 { font-size: 28px; }
+  }
+</style>

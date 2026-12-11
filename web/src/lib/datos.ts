@@ -118,7 +118,10 @@ export function urlGoogleCalendar(e: EventoCronograma, ubicacion: string | null)
 export const finEvento = (e: EventoCronograma) => `${e.fecha}T23:59:59-05:00`;
 /** Eventos cuyo día no terminó a las `ahora` (el navegador vuelve a filtrar con la hora real de quien mira). */
 export const eventosVigentes = (ahora: Date = new Date()) =>
-  cronograma.filter((e) => Date.parse(finEvento(e)) > ahora.getTime());
+  cronograma.filter((e) => vigente(finEvento(e), ahora));
+/** ¿Sigue vigente algo que vence en `hasta` (ISO con zona)? Sin `hasta` no vence nunca. */
+export const vigente = (hasta: string | undefined, ahora: Date = new Date()) =>
+  !hasta || Date.parse(hasta) > ahora.getTime();
 /** Orden de las categorías en las tablas (la misma que usa exportar_datos.py). */
 export const ORDEN_CATEGORIAS = ['Primera', 'Segunda', 'Tercera', 'Master'];
 export type PosicionAnual = { anio: number; categoria: string; pos: number; total: number; pts: number | null };

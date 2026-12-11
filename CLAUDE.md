@@ -227,6 +227,11 @@ con datos recopilados manualmente del blog kantokeando.blogspot.com (2014–2026
   "reducir movimiento" ni con un solo aviso; una acción manual reinicia la cuenta. Además scroll-snap, flechas, puntos y teclado; 16:9 (el recorte 21:9 cortaba la dirección del Panamericano), máx. 960 px en escritorio. VideoTemporal.astro va
   entre la banda NaNa-ban y "Por año": miniatura que al clic se convierte en el reproductor youtube-nocookie; sin JS es un
   enlace a YouTube.
+- Cuenta regresiva (CuentaRegresiva.astro + lib/cuenta.ts; datos en CUENTA_REGRESIVA de avisos.ts): franja delgada arriba de
+  la portada con "Faltan N días y H horas" hasta el inicio del III Panamericano (2027-02-13 08:00, hora de Lima). Solo días y
+  horas, recalculada cada minuto (sin segundos ni aria-live, por el público mayor); durante el evento dice "en curso" y tras
+  `hasta` (14 feb 2027) se oculta sola. Colores de la paleta (accent-bg/accent): blanco sobre el achiote del modo oscuro no
+  cumple contraste. Para otro campeonato, cambiar esos datos; si ya no se usa, borrar la constante y el componente.
 - Imágenes: optimizar antes de copiar (WebP ~1600-1800 px, sRGB; el original del Panamericano era CMYK, 5,4 MB el de Aprende).
 
 ## Videos (canales de YouTube)

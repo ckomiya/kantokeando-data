@@ -3,7 +3,11 @@ import Base from '../layouts/Base.astro';
 import Buscador from '../components/Buscador.astro';
 import TarjetaJuego from '../components/TarjetaJuego.astro';
 import TarjetaUltimoTorneo from '../components/TarjetaUltimoTorneo.astro';
+import CuentaRegresiva from '../components/CuentaRegresiva.astro';
 import FranjaEventos from '../components/FranjaEventos.astro';
+import CarruselAvisos from '../components/CarruselAvisos.astro';
+import VideoTemporal from '../components/VideoTemporal.astro';
+import EnlacesInteres from '../components/EnlacesInteres.astro';
 import {
   CORREO_CONTACTO, URL_CRONOGRAMA, anioActual, categoriasEnCurso, comunes, equipos, plural,
   resumen, ultimoTorneo, urlAnio, urlComun, urlPosiciones,
@@ -25,7 +29,11 @@ const listaEnCurso = categoriasEnCurso.length > 1
   : categoriasEnCurso.join('');
 ---
 <Base seccion="inicio" pestana="inicio" buscador={false}>
+  <CuentaRegresiva />
+
   <FranjaEventos />
+
+  <CarruselAvisos />
 
   <div class="wrap hero">
     <section class="intro">
@@ -59,6 +67,8 @@ const listaEnCurso = categoriasEnCurso.length > 1
     <TarjetaJuego />
   </div>
 
+  <VideoTemporal />
+
   <section class="wrap bloque" aria-labelledby="t-anio">
     <div class="enc">
       <h2 id="t-anio">Por año</h2>
@@ -90,6 +100,8 @@ const listaEnCurso = categoriasEnCurso.length > 1
       ))}
     </div>
   </section>
+
+  <EnlacesInteres />
 
   <section class="wrap aviso-caja" aria-labelledby="t-aviso">
     <aside class="aviso" role="note">

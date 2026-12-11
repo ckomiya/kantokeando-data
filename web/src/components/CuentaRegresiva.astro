@@ -1,0 +1,62 @@
+---
+// Franja delgada con la cuenta regresiva (días y horas) de un campeonato importante; datos en lib/avisos.ts.
+// El HTML sale calculado con la fecha del build; el script lo recalcula con la hora real cada minuto
+// (sin segundos, sin aria-live: no se anuncia cada cambio). Pasado `hasta` se oculta sola.
+import { CUENTA_REGRESIVA as C } from '../lib/avisos';
+import { estadoCuenta, textoFalta } from '../lib/cuenta';
+
+const inicio = Date.parse(C.inicio);
+const fin = Date.parse(C.hasta);
+const ahora = Date.now();
+const estado = estadoCuenta(inicio, fin, ahora);
+const texto = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta(inicio, ahora);
+---
+{estado !== 'fin' && (
+  <section class="cuenta" aria-label={`Cuenta regresiva: ${C.titulo}`} data-cuenta data-inicio={inicio} data-fin={fin}>
+    <a class="wrap fila" href={C.href}>
+      <span class="titulo">{C.titulo}</span>
+      <span class="tiempo" data-texto set:html={texto} />
+      <span class="ir" aria-hidden="true">›</span>
+    </a>
+  </section>
+)}
+
+<style>
+  /* fondo y texto de la paleta (contraste suficiente en claro y oscuro; blanco sobre el achiote oscuro no lo cumple) */
+  .cuenta { background: var(--accent-bg); border-bottom: 2px solid var(--accent); }
+  .cuenta[hidden] { display: none; }
+  .fila {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; min-height: 52px;
+    padding-top: 8px; padding-bottom: 8px; color: var(--ink); text-decoration: none;
+  }
+  .fila:hover { color: var(--ink); text-decoration: underline; }
+  .titulo { font-size: 15px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--accent); }
+  .tiempo { flex: 1; font-size: 18px; line-height: 1.25; }
+  .tiempo :global(b) { font: 800 24px/1 var(--serif); color: var(--accent); }
+  .ir { font: 700 24px/1 var(--sans); color: var(--accent); }
+  @media (min-width: 600px) {
+    .fila { gap: 4px 20px; }
+    .tiempo :global(b) { font-size: 28px; }
+  }
+</style>
+
+<script>
+  import { estadoCuenta, textoFalta } from '../lib/cuenta';
+
+  function actualizar() {
+    const ahora = Date.now();
+    document.querySelectorAll<HTMLElement>('[data-cuenta]').forEach((el) => {
+      const inicio = Number(el.dataset.inicio);
+      const fin = Number(el.dataset.fin);
+      const estado = estadoCuenta(inicio, fin, ahora);
+      if (estado === 'fin') { el.hidden = true; return; }
+      el.hidden = false;
+      const t = el.querySelector<HTMLElement>('[data-texto]');
+      if (t) t.innerHTML = estado === 'curso' ? '¡Ya comenzó, está en curso!' : textoFalta(inicio, ahora);
+    });
+  }
+
+  actualizar();
+  setInterval(() => { if (!document.hidden) actualizar(); }, 60_000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) actualizar(); });
+</script>

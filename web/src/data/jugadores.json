@@ -374,13 +374,26 @@
  {
   "slug": "aiko-tamashiro",
   "nombre": "Aiko Tamashiro",
-  "torneos": 4,
+  "torneos": 5,
   "medallas": {
-   "1": 2,
+   "1": 3,
    "2": 1,
    "3": 1
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "kizuna",
+     "nombre": "KIZUNA"
+    }
+   },
    {
     "torneo": "2026-10-03-iv-torneo-kyodai-la-academia",
     "nombre_torneo": "IV Torneo Kyodai \"La Academia\"",
@@ -1167,13 +1180,26 @@
  {
   "slug": "alberto-chinen",
   "nombre": "Alberto Chinen",
-  "torneos": 56,
+  "torneos": 57,
   "medallas": {
-   "1": 23,
+   "1": 24,
    "2": 19,
    "3": 14
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "nikkyo-f",
+     "nombre": "Nikkyo F"
+    }
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -1904,13 +1930,26 @@
  {
   "slug": "alberto-wakabayashi",
   "nombre": "Alberto Wakabayashi",
-  "torneos": 24,
+  "torneos": 25,
   "medallas": {
    "1": 6,
    "2": 6,
-   "3": 12
+   "3": 13
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-17",
+     "nombre": "AELU 17"
+    }
+   },
    {
     "torneo": "2026-10-20-xxix-campeonato-interno-amistoso-de-gateball",
     "nombre_torneo": "XXIX Campeonato Interno Amistoso de Gateball",
@@ -2228,13 +2267,52 @@
  {
   "slug": "alejandra-rios",
   "nombre": "Alejandra Ríos",
-  "torneos": 14,
+  "torneos": 17,
   "medallas": {
-   "1": 4,
-   "2": 10,
+   "1": 6,
+   "2": 11,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",
@@ -2655,13 +2733,26 @@
  {
   "slug": "alejandro-kamiyama",
   "nombre": "Alejandro Kamiyama",
-  "torneos": 10,
+  "torneos": 11,
   "medallas": {
    "1": 1,
-   "2": 5,
+   "2": 6,
    "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru-okinawa",
+     "nombre": "Perú Okinawa"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -3624,13 +3715,26 @@
  {
   "slug": "alfredo-vidal",
   "nombre": "Alfredo Vidal",
-  "torneos": 70,
+  "torneos": 71,
   "medallas": {
    "1": 49,
-   "2": 13,
+   "2": 14,
    "3": 8
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru-okinawa",
+     "nombre": "Perú Okinawa"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -5618,13 +5722,52 @@
  {
   "slug": "andres-miyasato",
   "nombre": "Andrés Miyasato",
-  "torneos": 86,
+  "torneos": 89,
   "medallas": {
-   "1": 62,
-   "2": 14,
+   "1": 64,
+   "2": 15,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -5635,7 +5778,7 @@
     "url": "https://kantokeando.blogspot.com/2026/11/torneo-120-anos-de-la-inmigracion.html",
     "equipo": {
      "slug": "peru-aikokai",
-     "nombre": "Perú AIKOKAI"
+     "nombre": "Perú Aikokai"
     }
    },
    {
@@ -6749,13 +6892,26 @@
  {
   "slug": "andy-yzena",
   "nombre": "Andy Yzena",
-  "torneos": 6,
+  "torneos": 7,
   "medallas": {
    "1": 2,
-   "2": 2,
+   "2": 3,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "sakura",
+     "nombre": "Sakura"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -6833,13 +6989,26 @@
  {
   "slug": "anibal-torres",
   "nombre": "Anibal Torres",
-  "torneos": 1,
+  "torneos": 2,
   "medallas": {
    "1": 0,
-   "2": 1,
+   "2": 2,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "sakura-a",
+     "nombre": "Sakura A"
+    }
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -7695,13 +7864,26 @@
  {
   "slug": "augusto-kishimoto",
   "nombre": "Augusto Kishimoto",
-  "torneos": 27,
+  "torneos": 28,
   "medallas": {
    "1": 11,
    "2": 7,
-   "3": 9
+   "3": 10
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-17",
+     "nombre": "AELU 17"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -8986,13 +9168,39 @@
  {
   "slug": "brescia-salcedo",
   "nombre": "Brescia Salcedo",
-  "torneos": 22,
+  "torneos": 24,
   "medallas": {
-   "1": 10,
-   "2": 9,
+   "1": 11,
+   "2": 10,
    "3": 3
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",
@@ -9309,13 +9517,39 @@
  {
   "slug": "bryan-arakaki",
   "nombre": "Bryan Arakaki",
-  "torneos": 37,
+  "torneos": 39,
   "medallas": {
-   "1": 20,
-   "2": 10,
+   "1": 21,
+   "2": 11,
    "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -9326,7 +9560,7 @@
     "url": "https://kantokeando.blogspot.com/2026/11/torneo-120-anos-de-la-inmigracion.html",
     "equipo": {
      "slug": "peru-aikokai",
-     "nombre": "Perú AIKOKAI"
+     "nombre": "Perú Aikokai"
     }
    },
    {
@@ -9802,13 +10036,26 @@
  {
   "slug": "carlos-matayoshi",
   "nombre": "Carlos Matayoshi",
-  "torneos": 16,
+  "torneos": 17,
   "medallas": {
    "1": 7,
-   "2": 3,
+   "2": 4,
    "3": 6
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru-okinawa",
+     "nombre": "Perú Okinawa"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -10173,13 +10420,78 @@
  {
   "slug": "carmela-miranda",
   "nombre": "Carmela Miranda",
-  "torneos": 41,
+  "torneos": 46,
   "medallas": {
-   "1": 19,
-   "2": 13,
+   "1": 21,
+   "2": 16,
    "3": 8
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -12390,13 +12702,26 @@
  {
   "slug": "christian-gonzales",
   "nombre": "Christian Gonzales",
-  "torneos": 39,
+  "torneos": 40,
   "medallas": {
-   "1": 7,
+   "1": 8,
    "2": 19,
    "3": 13
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "kizuna",
+     "nombre": "KIZUNA"
+    }
+   },
    {
     "torneo": "2026-08-02-xxxiv-torneo-de-gateball-asociacion-femenina-peruano-japonesa-fujinkai",
     "nombre_torneo": "XXXIV Torneo de Gateball - Asociación Femenina Peruano Japonesa (Fujinkai)",
@@ -13722,13 +14047,39 @@
  {
   "slug": "diego-cervera",
   "nombre": "Diego Cervera",
-  "torneos": 25,
+  "torneos": 27,
   "medallas": {
-   "1": 15,
+   "1": 17,
    "2": 6,
    "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -13739,7 +14090,7 @@
     "url": "https://kantokeando.blogspot.com/2026/11/torneo-120-anos-de-la-inmigracion.html",
     "equipo": {
      "slug": "peru-aikokai",
-     "nombre": "Perú AIKOKAI"
+     "nombre": "Perú Aikokai"
     }
    },
    {
@@ -14408,13 +14759,26 @@
  {
   "slug": "edda-huancas",
   "nombre": "Edda Huancas",
-  "torneos": 3,
+  "torneos": 4,
   "medallas": {
-   "1": 1,
+   "1": 2,
    "2": 2,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "kizuna",
+     "nombre": "KIZUNA"
+    }
+   },
    {
     "torneo": "2026-08-09-torneo-de-la-academia-de-gateball",
     "nombre_torneo": "Torneo de la Academia de Gateball",
@@ -14585,13 +14949,39 @@
  {
   "slug": "elena-azama",
   "nombre": "Elena Azama",
-  "torneos": 17,
+  "torneos": 19,
   "medallas": {
    "1": 6,
-   "2": 6,
+   "2": 8,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2026-04-11-i-torneo-incentivo-de-gateball",
     "nombre_torneo": "I Torneo Incentivo de Gateball",
@@ -15985,13 +16375,26 @@
  {
   "slug": "esther-montoya",
   "nombre": "Esther Montoya",
-  "torneos": 56,
+  "torneos": 57,
   "medallas": {
-   "1": 21,
+   "1": 22,
    "2": 19,
    "3": 15
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "nikkyo-f",
+     "nombre": "Nikkyo F"
+    }
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -16722,13 +17125,26 @@
  {
   "slug": "etsuko-igei",
   "nombre": "Etsuko Igei",
-  "torneos": 45,
+  "torneos": 46,
   "medallas": {
-   "1": 20,
+   "1": 21,
    "2": 15,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-21",
+     "nombre": "AELU 21"
+    }
+   },
    {
     "torneo": "2026-10-20-xxix-campeonato-interno-amistoso-de-gateball",
     "nombre_torneo": "XXIX Campeonato Interno Amistoso de Gateball",
@@ -18148,13 +18564,26 @@
  {
   "slug": "fernando-sakihara",
   "nombre": "Fernando Sakihara",
-  "torneos": 49,
+  "torneos": 50,
   "medallas": {
    "1": 8,
-   "2": 23,
+   "2": 24,
    "3": 21
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru-okinawa",
+     "nombre": "Perú Okinawa"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -19465,13 +19894,78 @@
  {
   "slug": "frank-beltran",
   "nombre": "Frank Beltran",
-  "torneos": 12,
+  "torneos": 17,
   "medallas": {
-   "1": 4,
-   "2": 6,
+   "1": 6,
+   "2": 9,
    "3": 2
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -19633,13 +20127,26 @@
  {
   "slug": "fumi-takaesu",
   "nombre": "Fumi Takaesu",
-  "torneos": 26,
+  "torneos": 27,
   "medallas": {
-   "1": 12,
+   "1": 13,
    "2": 6,
    "3": 8
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-16",
+     "nombre": "AELU 16"
+    }
+   },
    {
     "torneo": "2026-10-20-xxix-campeonato-interno-amistoso-de-gateball",
     "nombre_torneo": "XXIX Campeonato Interno Amistoso de Gateball",
@@ -19983,13 +20490,26 @@
  {
   "slug": "fumi-yagui",
   "nombre": "Fumi Yagui",
-  "torneos": 33,
+  "torneos": 34,
   "medallas": {
-   "1": 12,
+   "1": 13,
    "2": 11,
    "3": 11
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-21",
+     "nombre": "AELU 21"
+    }
+   },
    {
     "torneo": "2026-10-20-xxix-campeonato-interno-amistoso-de-gateball",
     "nombre_torneo": "XXIX Campeonato Interno Amistoso de Gateball",
@@ -20462,13 +20982,52 @@
  {
   "slug": "gabo-kanashiro",
   "nombre": "Gabo Kanashiro",
-  "torneos": 33,
+  "torneos": 36,
   "medallas": {
-   "1": 25,
-   "2": 6,
+   "1": 27,
+   "2": 7,
    "3": 2
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -20479,7 +21038,7 @@
     "url": "https://kantokeando.blogspot.com/2026/11/torneo-120-anos-de-la-inmigracion.html",
     "equipo": {
      "slug": "peru-aikokai",
-     "nombre": "Perú AIKOKAI"
+     "nombre": "Perú Aikokai"
     }
    },
    {
@@ -21766,13 +22325,26 @@
  {
   "slug": "gladys-tengan",
   "nombre": "Gladys Tengan",
-  "torneos": 25,
+  "torneos": 26,
   "medallas": {
-   "1": 7,
+   "1": 8,
    "2": 8,
    "3": 10
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-16",
+     "nombre": "AELU 16"
+    }
+   },
    {
     "torneo": "2026-08-02-xxxiv-torneo-de-gateball-asociacion-femenina-peruano-japonesa-fujinkai",
     "nombre_torneo": "XXXIV Torneo de Gateball - Asociación Femenina Peruano Japonesa (Fujinkai)",
@@ -24421,13 +24993,26 @@
  {
   "slug": "hideko-tamashiro",
   "nombre": "Hideko Tamashiro",
-  "torneos": 26,
+  "torneos": 27,
   "medallas": {
-   "1": 9,
+   "1": 10,
    "2": 12,
    "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-6",
+     "nombre": "AELU 6"
+    }
+   },
    {
     "torneo": "2026-08-18-torneo-odawara",
     "nombre_torneo": "Torneo Odawara",
@@ -25953,13 +26538,39 @@
  {
   "slug": "hiroko-tsukayama",
   "nombre": "Hiroko Tsukayama",
-  "torneos": 24,
+  "torneos": 26,
   "medallas": {
    "1": 8,
-   "2": 7,
+   "2": 9,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2025-10-23-xxviii-campeonato-interno-amistoso-de-gateball-jinnai",
     "nombre_torneo": "XXVIII Campeonato Interno Amistoso de Gateball - Jinnai",
@@ -27358,13 +27969,65 @@
  {
   "slug": "ivan-higa",
   "nombre": "Ivan Higa",
-  "torneos": 29,
+  "torneos": 33,
   "medallas": {
-   "1": 8,
-   "2": 13,
+   "1": 10,
+   "2": 15,
    "3": 8
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -27899,13 +28562,39 @@
  {
   "slug": "jacky-matsufuji",
   "nombre": "Jacky Matsufuji",
-  "torneos": 3,
+  "torneos": 5,
   "medallas": {
    "1": 1,
-   "2": 2,
+   "2": 4,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "sakura",
+     "nombre": "Sakura"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "sakura-a",
+     "nombre": "Sakura A"
+    }
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",
@@ -28555,13 +29244,26 @@
  {
   "slug": "jorge-alakawa",
   "nombre": "Jorge Alakawa",
-  "torneos": 17,
+  "torneos": 18,
   "medallas": {
-   "1": 5,
+   "1": 6,
    "2": 5,
    "3": 6
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-16",
+     "nombre": "AELU 16"
+    }
+   },
    {
     "torneo": "2026-08-02-xxxiv-torneo-de-gateball-asociacion-femenina-peruano-japonesa-fujinkai",
     "nombre_torneo": "XXXIV Torneo de Gateball - Asociación Femenina Peruano Japonesa (Fujinkai)",
@@ -29458,13 +30160,78 @@
  {
   "slug": "jorge-nako",
   "nombre": "Jorge Nako",
-  "torneos": 18,
+  "torneos": 23,
   "medallas": {
-   "1": 7,
-   "2": 6,
+   "1": 9,
+   "2": 9,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -30424,13 +31191,26 @@
  {
   "slug": "jose-sugano",
   "nombre": "José Sugano",
-  "torneos": 19,
+  "torneos": 20,
   "medallas": {
-   "1": 11,
+   "1": 12,
    "2": 7,
    "3": 1
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-6",
+     "nombre": "AELU 6"
+    }
+   },
    {
     "torneo": "2025-10-26-xxxiii-torneo-peru-okinawa-kenjinkai",
     "nombre_torneo": "XXXIII TORNEO PERU OKINAWA KENJINKAI",
@@ -32268,13 +33048,26 @@
  {
   "slug": "julia-nakayoshi",
   "nombre": "Julia Nakayoshi",
-  "torneos": 13,
+  "torneos": 14,
   "medallas": {
-   "1": 3,
+   "1": 4,
    "2": 5,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-21",
+     "nombre": "AELU 21"
+    }
+   },
    {
     "torneo": "2026-07-05-torneo-club-sakura",
     "nombre_torneo": "Torneo Club Sakura",
@@ -32449,13 +33242,26 @@
  {
   "slug": "julio-gakiya",
   "nombre": "Julio Gakiya",
-  "torneos": 17,
+  "torneos": 18,
   "medallas": {
    "1": 7,
    "2": 4,
-   "3": 6
+   "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-17",
+     "nombre": "AELU 17"
+    }
+   },
    {
     "torneo": "2025-08-10-torneo-de-gateball-copa-kyodai",
     "nombre_torneo": "Torneo de Gateball Copa Kyodai",
@@ -33003,13 +33809,26 @@
  {
   "slug": "julio-kuwae",
   "nombre": "Julio Kuwae",
-  "torneos": 22,
+  "torneos": 23,
   "medallas": {
    "1": 5,
    "2": 6,
-   "3": 10
+   "3": 11
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-17",
+     "nombre": "AELU 17"
+    }
+   },
    {
     "torneo": "2025-08-10-torneo-de-gateball-copa-kyodai",
     "nombre_torneo": "Torneo de Gateball Copa Kyodai",
@@ -33323,13 +34142,65 @@
  {
   "slug": "julio-nakayama",
   "nombre": "Julio Nakayama",
-  "torneos": 64,
+  "torneos": 68,
   "medallas": {
-   "1": 29,
-   "2": 21,
+   "1": 31,
+   "2": 23,
    "3": 13
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",
@@ -35230,13 +36101,26 @@
  {
   "slug": "kazuko-tsukazan",
   "nombre": "Kazuko Tsukazan",
-  "torneos": 37,
+  "torneos": 38,
   "medallas": {
-   "1": 19,
+   "1": 20,
    "2": 8,
    "3": 10
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-6",
+     "nombre": "AELU 6"
+    }
+   },
    {
     "torneo": "2026-08-18-torneo-odawara",
     "nombre_torneo": "Torneo Odawara",
@@ -35787,13 +36671,52 @@
  {
   "slug": "kei-miyashiro",
   "nombre": "Kei Miyashiro",
-  "torneos": 16,
+  "torneos": 19,
   "medallas": {
-   "1": 8,
-   "2": 3,
+   "1": 9,
+   "2": 5,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "sakura",
+     "nombre": "Sakura"
+    }
+   },
    {
     "torneo": "2026-08-18-torneo-odawara",
     "nombre_torneo": "Torneo Odawara",
@@ -36095,13 +37018,39 @@
  {
   "slug": "kevin-sakai",
   "nombre": "Kevin Sakai",
-  "torneos": 28,
+  "torneos": 30,
   "medallas": {
-   "1": 17,
+   "1": 19,
    "2": 7,
    "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -36112,7 +37061,7 @@
     "url": "https://kantokeando.blogspot.com/2026/11/torneo-120-anos-de-la-inmigracion.html",
     "equipo": {
      "slug": "peru-aikokai",
-     "nombre": "Perú AIKOKAI"
+     "nombre": "Perú Aikokai"
     }
    },
    {
@@ -37167,13 +38116,39 @@
  {
   "slug": "kisei-tsukayama",
   "nombre": "Kisei Tsukayama",
-  "torneos": 29,
+  "torneos": 31,
   "medallas": {
    "1": 10,
-   "2": 9,
+   "2": 11,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2026-06-09-torneo-kyodai-la-academia",
     "nombre_torneo": "Torneo Kyodai \"La Academia\"",
@@ -38573,13 +39548,26 @@
  {
   "slug": "lucia-higa",
   "nombre": "Lucía Higa",
-  "torneos": 10,
+  "torneos": 11,
   "medallas": {
    "1": 3,
-   "2": 2,
+   "2": 3,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2025-06-22-xxix-campeonato-mario-akamine",
     "nombre_torneo": "XXIX Campeonato Mario Akamine",
@@ -38778,13 +39766,26 @@
  {
   "slug": "luis-makabe",
   "nombre": "Luis Makabe",
-  "torneos": 3,
+  "torneos": 4,
   "medallas": {
    "1": 0,
    "2": 0,
-   "3": 3
+   "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-17",
+     "nombre": "AELU 17"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -39321,13 +40322,26 @@
  {
   "slug": "luis-miura",
   "nombre": "Luis Miura",
-  "torneos": 1,
+  "torneos": 2,
   "medallas": {
    "1": 0,
-   "2": 0,
+   "2": 1,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2026-06-09-torneo-kyodai-la-academia",
     "nombre_torneo": "Torneo Kyodai \"La Academia\"",
@@ -39589,13 +40603,65 @@
  {
   "slug": "luis-sakugawa",
   "nombre": "Luis Sakugawa",
-  "torneos": 78,
+  "torneos": 82,
   "medallas": {
-   "1": 43,
-   "2": 23,
+   "1": 45,
+   "2": 25,
    "3": 11
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -40613,13 +41679,26 @@
  {
   "slug": "luis-terashima",
   "nombre": "Luis Terashima",
-  "torneos": 59,
+  "torneos": 60,
   "medallas": {
-   "1": 24,
+   "1": 25,
    "2": 19,
    "3": 16
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "nikkyo-f",
+     "nombre": "Nikkyo F"
+    }
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -42325,13 +43404,26 @@
  {
   "slug": "luisa-terashima",
   "nombre": "Luisa Terashima",
-  "torneos": 57,
+  "torneos": 58,
   "medallas": {
-   "1": 21,
+   "1": 22,
    "2": 19,
    "3": 17
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "nikkyo-f",
+     "nombre": "Nikkyo F"
+    }
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -43139,13 +44231,26 @@
  {
   "slug": "mabo-tsukahoshi",
   "nombre": "Mabo Tsukahoshi",
-  "torneos": 3,
+  "torneos": 4,
   "medallas": {
    "1": 2,
-   "2": 0,
+   "2": 1,
    "3": 1
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "sakura",
+     "nombre": "Sakura"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -44258,13 +45363,78 @@
  {
   "slug": "maria-gadea",
   "nombre": "María Gadea",
-  "torneos": 44,
+  "torneos": 49,
   "medallas": {
-   "1": 19,
-   "2": 11,
+   "1": 21,
+   "2": 14,
    "3": 13
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -44877,13 +46047,26 @@
  {
   "slug": "mario-tsukahoshi",
   "nombre": "Mario Tsukahoshi",
-  "torneos": 54,
+  "torneos": 55,
   "medallas": {
-   "1": 18,
+   "1": 19,
    "2": 18,
    "3": 15
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "nikkyo-f",
+     "nombre": "Nikkyo F"
+    }
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -45607,13 +46790,26 @@
  {
   "slug": "martha-yagui",
   "nombre": "Martha Yagui",
-  "torneos": 24,
+  "torneos": 25,
   "medallas": {
-   "1": 7,
+   "1": 8,
    "2": 10,
    "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-16",
+     "nombre": "AELU 16"
+    }
+   },
    {
     "torneo": "2026-08-02-xxxiv-torneo-de-gateball-asociacion-femenina-peruano-japonesa-fujinkai",
     "nombre_torneo": "XXXIV Torneo de Gateball - Asociación Femenina Peruano Japonesa (Fujinkai)",
@@ -45931,13 +47127,39 @@
  {
   "slug": "mary-uezyoga",
   "nombre": "Mary Uezyoga",
-  "torneos": 4,
+  "torneos": 6,
   "medallas": {
    "1": 1,
-   "2": 2,
+   "2": 4,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "sakura",
+     "nombre": "Sakura"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "sakura-a",
+     "nombre": "Sakura A"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -45992,13 +47214,26 @@
  {
   "slug": "masa-sakugawa",
   "nombre": "Masa Sakugawa",
-  "torneos": 39,
+  "torneos": 40,
   "medallas": {
    "1": 19,
-   "2": 11,
+   "2": 12,
    "3": 8
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru-okinawa",
+     "nombre": "Perú Okinawa"
+    }
+   },
    {
     "torneo": "2026-09-06-11-torneo-internacional-memuro",
     "nombre_torneo": "11° Torneo Internacional Memuro",
@@ -49564,13 +50799,26 @@
  {
   "slug": "mitchan-shimabukuro",
   "nombre": "Mitchan Shimabukuro",
-  "torneos": 10,
+  "torneos": 11,
   "medallas": {
-   "1": 4,
+   "1": 5,
    "2": 3,
    "3": 3
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-21",
+     "nombre": "AELU 21"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -49731,13 +50979,26 @@
  {
   "slug": "mitsu-tsukazan",
   "nombre": "Mitsu Tsukazan",
-  "torneos": 62,
+  "torneos": 63,
   "medallas": {
    "1": 32,
    "2": 20,
-   "3": 9
+   "3": 10
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-8",
+     "nombre": "Perú 8"
+    }
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",
@@ -51508,13 +52769,26 @@
  {
   "slug": "nae-nakaza",
   "nombre": "Nae Nakaza",
-  "torneos": 30,
+  "torneos": 31,
   "medallas": {
-   "1": 20,
+   "1": 21,
    "2": 5,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-6",
+     "nombre": "AELU 6"
+    }
+   },
    {
     "torneo": "2026-08-18-torneo-odawara",
     "nombre_torneo": "Torneo Odawara",
@@ -52681,13 +53955,26 @@
  {
   "slug": "namiko-kamiya",
   "nombre": "Namiko Kamiya",
-  "torneos": 20,
+  "torneos": 21,
   "medallas": {
-   "1": 11,
+   "1": 12,
    "2": 4,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-21",
+     "nombre": "AELU 21"
+    }
+   },
    {
     "torneo": "2026-10-20-xxix-campeonato-interno-amistoso-de-gateball",
     "nombre_torneo": "XXIX Campeonato Interno Amistoso de Gateball",
@@ -53607,13 +54894,26 @@
  {
   "slug": "nelly-kina",
   "nombre": "Nelly Kina",
-  "torneos": 16,
+  "torneos": 17,
   "medallas": {
    "1": 5,
-   "2": 4,
+   "2": 5,
    "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -54171,13 +55471,26 @@
  {
   "slug": "nora-oshita",
   "nombre": "Nora Oshita",
-  "torneos": 39,
+  "torneos": 40,
   "medallas": {
-   "1": 23,
+   "1": 24,
    "2": 7,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-6",
+     "nombre": "AELU 6"
+    }
+   },
    {
     "torneo": "2026-08-18-torneo-odawara",
     "nombre_torneo": "Torneo Odawara",
@@ -55282,13 +56595,26 @@
  {
   "slug": "noriko-tagami",
   "nombre": "Noriko Tagami",
-  "torneos": 21,
+  "torneos": 22,
   "medallas": {
    "1": 5,
-   "2": 7,
+   "2": 8,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2025-06-22-xxix-campeonato-mario-akamine",
     "nombre_torneo": "XXIX Campeonato Mario Akamine",
@@ -57034,13 +58360,26 @@
  {
   "slug": "pamela-nagahama",
   "nombre": "Pamela Nagahama",
-  "torneos": 45,
+  "torneos": 46,
   "medallas": {
    "1": 24,
    "2": 14,
-   "3": 6
+   "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-8",
+     "nombre": "Perú 8"
+    }
+   },
    {
     "torneo": "2026-07-19-xxxviii-torneo-yamanashi-shimbokukai",
     "nombre_torneo": "XXXVIII Torneo Yamanashi Shimbokukai",
@@ -57726,13 +59065,65 @@
  {
   "slug": "paulo-tsukazan",
   "nombre": "Paulo Tsukazan",
-  "torneos": 41,
+  "torneos": 45,
   "medallas": {
-   "1": 25,
-   "2": 11,
+   "1": 27,
+   "2": 13,
    "3": 5
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "peru",
+     "nombre": "Perú"
+    }
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",
@@ -58811,13 +60202,26 @@
  {
   "slug": "raul-tengan",
   "nombre": "Raúl Tengan",
-  "torneos": 31,
+  "torneos": 32,
   "medallas": {
-   "1": 10,
+   "1": 11,
    "2": 9,
    "3": 11
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-16",
+     "nombre": "AELU 16"
+    }
+   },
    {
     "torneo": "2026-08-02-xxxiv-torneo-de-gateball-asociacion-femenina-peruano-japonesa-fujinkai",
     "nombre_torneo": "XXXIV Torneo de Gateball - Asociación Femenina Peruano Japonesa (Fujinkai)",
@@ -59220,13 +60624,26 @@
  {
   "slug": "renzo-tengan",
   "nombre": "Renzo Tengan",
-  "torneos": 6,
+  "torneos": 7,
   "medallas": {
    "1": 2,
    "2": 2,
-   "3": 2
+   "3": 3
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-8",
+     "nombre": "Perú 8"
+    }
+   },
    {
     "torneo": "2025-03-23-juegos-de-integracion-nikkei",
     "nombre_torneo": "Juegos de Integración Nikkei",
@@ -59310,13 +60727,26 @@
  {
   "slug": "ricardo-miyasato",
   "nombre": "Ricardo Miyasato",
-  "torneos": 7,
+  "torneos": 8,
   "medallas": {
-   "1": 0,
+   "1": 1,
    "2": 4,
    "3": 3
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-16",
+     "nombre": "AELU 16"
+    }
+   },
    {
     "torneo": "2025-08-03-xxxiii-torneo-peru-nikkei-fujinkai",
     "nombre_torneo": "XXXIII Torneo Perú Nikkei Fujinkai",
@@ -60046,13 +61476,78 @@
  {
   "slug": "roberto-higa",
   "nombre": "Roberto Higa",
-  "torneos": 10,
+  "torneos": 15,
   "medallas": {
-   "1": 5,
-   "2": 4,
+   "1": 7,
+   "2": 7,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
    {
     "torneo": "2026-10-03-iv-torneo-kyodai-la-academia",
     "nombre_torneo": "IV Torneo Kyodai \"La Academia\"",
@@ -60185,13 +61680,52 @@
  {
   "slug": "roberto-maekawa",
   "nombre": "Roberto Maekawa",
-  "torneos": 20,
+  "torneos": 23,
   "medallas": {
-   "1": 10,
-   "2": 6,
+   "1": 12,
+   "2": 7,
    "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -60202,7 +61736,7 @@
     "url": "https://kantokeando.blogspot.com/2026/11/torneo-120-anos-de-la-inmigracion.html",
     "equipo": {
      "slug": "peru-aikokai",
-     "nombre": "Perú AIKOKAI"
+     "nombre": "Perú Aikokai"
     }
    },
    {
@@ -60547,13 +62081,26 @@
  {
   "slug": "rocio-valenzuela",
   "nombre": "Rocío Valenzuela",
-  "torneos": 2,
+  "torneos": 3,
   "medallas": {
-   "1": 1,
+   "1": 2,
    "2": 0,
    "3": 1
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "kizuna",
+     "nombre": "KIZUNA"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -61483,13 +63030,26 @@
  {
   "slug": "ruben-sugano",
   "nombre": "Rubén Sugano",
-  "torneos": 60,
+  "torneos": 61,
   "medallas": {
    "1": 36,
    "2": 15,
-   "3": 9
+   "3": 10
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-8",
+     "nombre": "Perú 8"
+    }
+   },
    {
     "torneo": "2026-04-19-torneo-okinawa-fujinkai",
     "nombre_torneo": "Torneo Okinawa Fujinkai",
@@ -65970,13 +67530,26 @@
  {
   "slug": "sharon-yara",
   "nombre": "Sharon Yara",
-  "torneos": 2,
+  "torneos": 3,
   "medallas": {
    "1": 0,
-   "2": 1,
+   "2": 2,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "sakura-a",
+     "nombre": "Sakura A"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -67732,13 +69305,78 @@
  {
   "slug": "susana-higa",
   "nombre": "Susana Higa",
-  "torneos": 29,
+  "torneos": 34,
   "medallas": {
-   "1": 12,
-   "2": 13,
+   "1": 14,
+   "2": 16,
    "3": 4
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "equipo": {
+     "slug": "aelu-28",
+     "nombre": "AELU 28"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -68594,13 +70232,26 @@
  {
   "slug": "tamara-vivas",
   "nombre": "Tamara Vivas",
-  "torneos": 1,
+  "torneos": 2,
   "medallas": {
-   "1": 0,
+   "1": 1,
    "2": 1,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "equipo": {
+     "slug": "kizuna",
+     "nombre": "KIZUNA"
+    }
+   },
    {
     "torneo": "2026-08-09-torneo-de-la-academia-de-gateball",
     "nombre_torneo": "Torneo de la Academia de Gateball",
@@ -69042,13 +70693,26 @@
  {
   "slug": "teresa-oshiro",
   "nombre": "Teresa Oshiro",
-  "torneos": 24,
+  "torneos": 25,
   "medallas": {
    "1": 6,
-   "2": 6,
+   "2": 7,
    "3": 12
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "aelu-23",
+     "nombre": "AELU 23"
+    }
+   },
    {
     "torneo": "2026-10-20-xxix-campeonato-interno-amistoso-de-gateball",
     "nombre_torneo": "XXIX Campeonato Interno Amistoso de Gateball",
@@ -72647,6 +74311,31 @@
   ]
  },
  {
+  "slug": "yasuki-tanaka",
+  "nombre": "Yasuki Tanaka",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "equipo": {
+     "slug": "sakura",
+     "nombre": "Sakura"
+    }
+   }
+  ]
+ },
+ {
   "slug": "yasuo-nakasone",
   "nombre": "Yasuo Nakasone",
   "torneos": 26,
@@ -72999,13 +74688,26 @@
  {
   "slug": "yoichi-guzman",
   "nombre": "Yoichi Guzmán",
-  "torneos": 46,
+  "torneos": 47,
   "medallas": {
    "1": 28,
    "2": 10,
-   "3": 8
+   "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "equipo": {
+     "slug": "peru-8",
+     "nombre": "Perú 8"
+    }
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -75040,13 +76742,26 @@
  {
   "slug": "yoshio-rondon",
   "nombre": "Yoshio Rondon",
-  "torneos": 47,
+  "torneos": 48,
   "medallas": {
    "1": 21,
-   "2": 17,
+   "2": 18,
    "3": 8
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "equipo": {
+     "slug": "peru-aikokai",
+     "nombre": "Perú Aikokai"
+    }
+   },
    {
     "torneo": "2026-07-05-torneo-club-sakura",
     "nombre_torneo": "Torneo Club Sakura",

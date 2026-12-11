@@ -1,8 +1,8 @@
 {
- "torneos": 193,
- "resultados": 1063,
- "jugadores": 532,
- "equipos": 206,
+ "torneos": 198,
+ "resultados": 1087,
+ "jugadores": 533,
+ "equipos": 209,
  "anios": [
   {
    "anio": 2014,
@@ -54,7 +54,7 @@
   },
   {
    "anio": 2026,
-   "torneos": 17
+   "torneos": 22
   }
  ]
 }

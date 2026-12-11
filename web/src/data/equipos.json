@@ -2611,13 +2611,49 @@
  {
   "slug": "aelu-16",
   "nombre": "AELU 16",
-  "torneos": 21,
+  "torneos": 22,
   "medallas": {
-   "1": 4,
+   "1": 5,
    "2": 8,
    "3": 9
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "jugadores": [
+     {
+      "slug": "raul-tengan",
+      "nombre": "Raúl Tengan"
+     },
+     {
+      "slug": "jorge-alakawa",
+      "nombre": "Jorge Alakawa"
+     },
+     {
+      "slug": "gladys-tengan",
+      "nombre": "Gladys Tengan"
+     },
+     {
+      "slug": "ricardo-miyasato",
+      "nombre": "Ricardo Miyasato"
+     },
+     {
+      "slug": "martha-yagui",
+      "nombre": "Martha Yagui"
+     },
+     {
+      "slug": "fumi-takaesu",
+      "nombre": "Fumi Takaesu"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-08-02-xxxiv-torneo-de-gateball-asociacion-femenina-peruano-japonesa-fujinkai",
     "nombre_torneo": "XXXIV Torneo de Gateball - Asociación Femenina Peruano Japonesa (Fujinkai)",
@@ -3331,13 +3367,45 @@
  {
   "slug": "aelu-17",
   "nombre": "AELU 17",
-  "torneos": 14,
+  "torneos": 15,
   "medallas": {
    "1": 2,
    "2": 3,
-   "3": 9
+   "3": 10
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "jugadores": [
+     {
+      "slug": "augusto-kishimoto",
+      "nombre": "Augusto Kishimoto"
+     },
+     {
+      "slug": "luis-makabe",
+      "nombre": "Luis Makabe"
+     },
+     {
+      "slug": "alberto-wakabayashi",
+      "nombre": "Alberto Wakabayashi"
+     },
+     {
+      "slug": "julio-kuwae",
+      "nombre": "Julio Kuwae"
+     },
+     {
+      "slug": "julio-gakiya",
+      "nombre": "Julio Gakiya"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2025-08-10-torneo-de-gateball-copa-kyodai",
     "nombre_torneo": "Torneo de Gateball Copa Kyodai",
@@ -5769,13 +5837,45 @@
  {
   "slug": "aelu-21",
   "nombre": "AELU 21",
-  "torneos": 40,
+  "torneos": 41,
   "medallas": {
-   "1": 11,
+   "1": 12,
    "2": 16,
    "3": 13
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "jugadores": [
+     {
+      "slug": "etsuko-igei",
+      "nombre": "Etsuko Igei"
+     },
+     {
+      "slug": "mitchan-shimabukuro",
+      "nombre": "Mitchan Shimabukuro"
+     },
+     {
+      "slug": "namiko-kamiya",
+      "nombre": "Namiko Kamiya"
+     },
+     {
+      "slug": "fumi-yagui",
+      "nombre": "Fumi Yagui"
+     },
+     {
+      "slug": "julia-nakayoshi",
+      "nombre": "Julia Nakayoshi"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -7447,13 +7547,81 @@
  {
   "slug": "aelu-23",
   "nombre": "AELU 23",
-  "torneos": 18,
+  "torneos": 20,
   "medallas": {
    "1": 5,
-   "2": 6,
+   "2": 8,
    "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "jugadores": [
+     {
+      "slug": "teresa-oshiro",
+      "nombre": "Teresa Oshiro"
+     },
+     {
+      "slug": "luis-miura",
+      "nombre": "Luis Miura"
+     },
+     {
+      "slug": "kisei-tsukayama",
+      "nombre": "Kisei Tsukayama"
+     },
+     {
+      "slug": "nelly-kina",
+      "nombre": "Nelly Kina"
+     },
+     {
+      "slug": "hiroko-tsukayama",
+      "nombre": "Hiroko Tsukayama"
+     },
+     {
+      "slug": "elena-azama",
+      "nombre": "Elena Azama"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "kisei-tsukayama",
+      "nombre": "Kisei Tsukayama"
+     },
+     {
+      "slug": "noriko-tagami",
+      "nombre": "Noriko Tagami"
+     },
+     {
+      "slug": "lucia-higa",
+      "nombre": "Lucía Higa"
+     },
+     {
+      "slug": "elena-azama",
+      "nombre": "Elena Azama"
+     },
+     {
+      "slug": "hiroko-tsukayama",
+      "nombre": "Hiroko Tsukayama"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2025-06-22-xxix-campeonato-mario-akamine",
     "nombre_torneo": "XXIX Campeonato Mario Akamine",
@@ -9291,13 +9459,193 @@
  {
   "slug": "aelu-28",
   "nombre": "AELU 28",
-  "torneos": 42,
+  "torneos": 47,
   "medallas": {
-   "1": 17,
-   "2": 14,
+   "1": 19,
+   "2": 17,
    "3": 11
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "jugadores": [
+     {
+      "slug": "carmela-miranda",
+      "nombre": "Carmela Miranda"
+     },
+     {
+      "slug": "jorge-nako",
+      "nombre": "Jorge Nako"
+     },
+     {
+      "slug": "maria-gadea",
+      "nombre": "María Gadea"
+     },
+     {
+      "slug": "frank-beltran",
+      "nombre": "Frank Beltran"
+     },
+     {
+      "slug": "roberto-higa",
+      "nombre": "Roberto Higa"
+     },
+     {
+      "slug": "susana-higa",
+      "nombre": "Susana Higa"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "jugadores": [
+     {
+      "slug": "susana-higa",
+      "nombre": "Susana Higa"
+     },
+     {
+      "slug": "jorge-nako",
+      "nombre": "Jorge Nako"
+     },
+     {
+      "slug": "roberto-higa",
+      "nombre": "Roberto Higa"
+     },
+     {
+      "slug": "carmela-miranda",
+      "nombre": "Carmela Miranda"
+     },
+     {
+      "slug": "maria-gadea",
+      "nombre": "María Gadea"
+     },
+     {
+      "slug": "frank-beltran",
+      "nombre": "Frank Beltran"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "jugadores": [
+     {
+      "slug": "susana-higa",
+      "nombre": "Susana Higa"
+     },
+     {
+      "slug": "jorge-nako",
+      "nombre": "Jorge Nako"
+     },
+     {
+      "slug": "maria-gadea",
+      "nombre": "María Gadea"
+     },
+     {
+      "slug": "frank-beltran",
+      "nombre": "Frank Beltran"
+     },
+     {
+      "slug": "roberto-higa",
+      "nombre": "Roberto Higa"
+     },
+     {
+      "slug": "carmela-miranda",
+      "nombre": "Carmela Miranda"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Segunda",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "jorge-nako",
+      "nombre": "Jorge Nako"
+     },
+     {
+      "slug": "maria-gadea",
+      "nombre": "María Gadea"
+     },
+     {
+      "slug": "carmela-miranda",
+      "nombre": "Carmela Miranda"
+     },
+     {
+      "slug": "susana-higa",
+      "nombre": "Susana Higa"
+     },
+     {
+      "slug": "roberto-higa",
+      "nombre": "Roberto Higa"
+     },
+     {
+      "slug": "frank-beltran",
+      "nombre": "Frank Beltran"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "jugadores": [
+     {
+      "slug": "carmela-miranda",
+      "nombre": "Carmela Miranda"
+     },
+     {
+      "slug": "susana-higa",
+      "nombre": "Susana Higa"
+     },
+     {
+      "slug": "jorge-nako",
+      "nombre": "Jorge Nako"
+     },
+     {
+      "slug": "frank-beltran",
+      "nombre": "Frank Beltran"
+     },
+     {
+      "slug": "roberto-higa",
+      "nombre": "Roberto Higa"
+     },
+     {
+      "slug": "maria-gadea",
+      "nombre": "María Gadea"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -12344,13 +12692,45 @@
  {
   "slug": "aelu-6",
   "nombre": "AELU 6",
-  "torneos": 35,
+  "torneos": 36,
   "medallas": {
-   "1": 18,
+   "1": 19,
    "2": 10,
    "3": 7
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "jugadores": [
+     {
+      "slug": "kazuko-tsukazan",
+      "nombre": "Kazuko Tsukazan"
+     },
+     {
+      "slug": "hideko-tamashiro",
+      "nombre": "Hideko Tamashiro"
+     },
+     {
+      "slug": "jose-sugano",
+      "nombre": "José Sugano"
+     },
+     {
+      "slug": "nae-nakaza",
+      "nombre": "Nae Nakaza"
+     },
+     {
+      "slug": "nora-oshita",
+      "nombre": "Nora Oshita"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-08-18-torneo-odawara",
     "nombre_torneo": "Torneo Odawara",
@@ -18136,6 +18516,50 @@
      {
       "slug": "ivan-higa",
       "nombre": "Ivan Higa"
+     }
+    ],
+    "tipo": null
+   }
+  ]
+ },
+ {
+  "slug": "kizuna",
+  "nombre": "KIZUNA",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "rocio-valenzuela",
+      "nombre": "Rocío Valenzuela"
+     },
+     {
+      "slug": "aiko-tamashiro",
+      "nombre": "Aiko Tamashiro"
+     },
+     {
+      "slug": "christian-gonzales",
+      "nombre": "Christian Gonzales"
+     },
+     {
+      "slug": "tamara-vivas",
+      "nombre": "Tamara Vivas"
+     },
+     {
+      "slug": "edda-huancas",
+      "nombre": "Edda Huancas"
      }
     ],
     "tipo": null
@@ -24041,13 +24465,45 @@
  {
   "slug": "nikkyo-f",
   "nombre": "Nikkyo F",
-  "torneos": 50,
+  "torneos": 51,
   "medallas": {
-   "1": 20,
+   "1": 21,
    "2": 17,
    "3": 13
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Master70",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "jugadores": [
+     {
+      "slug": "luisa-terashima",
+      "nombre": "Luisa Terashima"
+     },
+     {
+      "slug": "esther-montoya",
+      "nombre": "Esther Montoya"
+     },
+     {
+      "slug": "luis-terashima",
+      "nombre": "Luis Terashima"
+     },
+     {
+      "slug": "alberto-chinen",
+      "nombre": "Alberto Chinen"
+     },
+     {
+      "slug": "mario-tsukahoshi",
+      "nombre": "Mario Tsukahoshi"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-06-14-torneo-apertura-mario-akamine",
     "nombre_torneo": "Torneo Apertura Mario Akamine",
@@ -30268,13 +30724,153 @@
  {
   "slug": "peru",
   "nombre": "Perú",
-  "torneos": 2,
+  "torneos": 6,
   "medallas": {
-   "1": 1,
-   "2": 1,
+   "1": 3,
+   "2": 3,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "jugadores": [
+     {
+      "slug": "paulo-tsukazan",
+      "nombre": "Paulo Tsukazan"
+     },
+     {
+      "slug": "kei-miyashiro",
+      "nombre": "Kei Miyashiro"
+     },
+     {
+      "slug": "ivan-higa",
+      "nombre": "Ivan Higa"
+     },
+     {
+      "slug": "brescia-salcedo",
+      "nombre": "Brescia Salcedo"
+     },
+     {
+      "slug": "luis-sakugawa",
+      "nombre": "Luis Sakugawa"
+     },
+     {
+      "slug": "julio-nakayama",
+      "nombre": "Julio Nakayama"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "jugadores": [
+     {
+      "slug": "alejandra-rios",
+      "nombre": "Alejandra Ríos"
+     },
+     {
+      "slug": "kei-miyashiro",
+      "nombre": "Kei Miyashiro"
+     },
+     {
+      "slug": "paulo-tsukazan",
+      "nombre": "Paulo Tsukazan"
+     },
+     {
+      "slug": "ivan-higa",
+      "nombre": "Ivan Higa"
+     },
+     {
+      "slug": "julio-nakayama",
+      "nombre": "Julio Nakayama"
+     },
+     {
+      "slug": "luis-sakugawa",
+      "nombre": "Luis Sakugawa"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "luis-sakugawa",
+      "nombre": "Luis Sakugawa"
+     },
+     {
+      "slug": "paulo-tsukazan",
+      "nombre": "Paulo Tsukazan"
+     },
+     {
+      "slug": "alejandra-rios",
+      "nombre": "Alejandra Ríos"
+     },
+     {
+      "slug": "ivan-higa",
+      "nombre": "Ivan Higa"
+     },
+     {
+      "slug": "julio-nakayama",
+      "nombre": "Julio Nakayama"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "jugadores": [
+     {
+      "slug": "luis-sakugawa",
+      "nombre": "Luis Sakugawa"
+     },
+     {
+      "slug": "alejandra-rios",
+      "nombre": "Alejandra Ríos"
+     },
+     {
+      "slug": "paulo-tsukazan",
+      "nombre": "Paulo Tsukazan"
+     },
+     {
+      "slug": "ivan-higa",
+      "nombre": "Ivan Higa"
+     },
+     {
+      "slug": "brescia-salcedo",
+      "nombre": "Brescia Salcedo"
+     },
+     {
+      "slug": "julio-nakayama",
+      "nombre": "Julio Nakayama"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-09-06-11-torneo-internacional-memuro",
     "nombre_torneo": "11° Torneo Internacional Memuro",
@@ -30474,6 +31070,50 @@
   ]
  },
  {
+  "slug": "peru-8",
+  "nombre": "Perú 8",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 0,
+   "3": 1
+  },
+  "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "jugadores": [
+     {
+      "slug": "pamela-nagahama",
+      "nombre": "Pamela Nagahama"
+     },
+     {
+      "slug": "ruben-sugano",
+      "nombre": "Rubén Sugano"
+     },
+     {
+      "slug": "mitsu-tsukazan",
+      "nombre": "Mitsu Tsukazan"
+     },
+     {
+      "slug": "yoichi-guzman",
+      "nombre": "Yoichi Guzmán"
+     },
+     {
+      "slug": "renzo-tengan",
+      "nombre": "Renzo Tengan"
+     }
+    ],
+    "tipo": null
+   }
+  ]
+ },
+ {
   "slug": "peru-9",
   "nombre": "Perú 9",
   "torneos": 1,
@@ -30571,14 +31211,114 @@
  },
  {
   "slug": "peru-aikokai",
-  "nombre": "Perú AIKOKAI",
-  "torneos": 1,
+  "nombre": "Perú Aikokai",
+  "torneos": 4,
   "medallas": {
-   "1": 1,
-   "2": 0,
+   "1": 3,
+   "2": 1,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-12-10-xvii-torneo-de-la-asociacion-peru-gateball",
+    "nombre_torneo": "XVII Torneo de la Asociación Perú Gateball",
+    "fecha": "2026-12-10",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/xvii-torneo-de-la-asociacion-peru.html",
+    "jugadores": [
+     {
+      "slug": "kevin-sakai",
+      "nombre": "Kevin Sakai"
+     },
+     {
+      "slug": "gabo-kanashiro",
+      "nombre": "Gabo Kanashiro"
+     },
+     {
+      "slug": "diego-cervera",
+      "nombre": "Diego Cervera"
+     },
+     {
+      "slug": "andres-miyasato",
+      "nombre": "Andrés Miyasato"
+     },
+     {
+      "slug": "bryan-arakaki",
+      "nombre": "Bryan Arakaki"
+     },
+     {
+      "slug": "roberto-maekawa",
+      "nombre": "Roberto Maekawa"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-29-torneo-konomi-10-aniversario",
+    "nombre_torneo": "Torneo Konomi 10° Aniversario",
+    "fecha": "2026-11-29",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/torneo-konomi.html",
+    "jugadores": [
+     {
+      "slug": "bryan-arakaki",
+      "nombre": "Bryan Arakaki"
+     },
+     {
+      "slug": "andres-miyasato",
+      "nombre": "Andrés Miyasato"
+     },
+     {
+      "slug": "gabo-kanashiro",
+      "nombre": "Gabo Kanashiro"
+     },
+     {
+      "slug": "roberto-maekawa",
+      "nombre": "Roberto Maekawa"
+     },
+     {
+      "slug": "yoshio-rondon",
+      "nombre": "Yoshio Rondon"
+     }
+    ],
+    "tipo": null
+   },
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Primera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "diego-cervera",
+      "nombre": "Diego Cervera"
+     },
+     {
+      "slug": "kevin-sakai",
+      "nombre": "Kevin Sakai"
+     },
+     {
+      "slug": "andres-miyasato",
+      "nombre": "Andrés Miyasato"
+     },
+     {
+      "slug": "roberto-maekawa",
+      "nombre": "Roberto Maekawa"
+     },
+     {
+      "slug": "gabo-kanashiro",
+      "nombre": "Gabo Kanashiro"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-10-25-torneo-120-anos-de-la-inmigracion-okinawense-al-peru",
     "nombre_torneo": "Torneo 120 Años de La Inmigración Okinawense al Perú",
@@ -30707,6 +31447,50 @@
      {
       "slug": "yara-juan",
       "nombre": "Yara Juan"
+     }
+    ],
+    "tipo": null
+   }
+  ]
+ },
+ {
+  "slug": "peru-okinawa",
+  "nombre": "Perú Okinawa",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "jugadores": [
+     {
+      "slug": "masa-sakugawa",
+      "nombre": "Masa Sakugawa"
+     },
+     {
+      "slug": "carlos-matayoshi",
+      "nombre": "Carlos Matayoshi"
+     },
+     {
+      "slug": "alfredo-vidal",
+      "nombre": "Alfredo Vidal"
+     },
+     {
+      "slug": "alejandro-kamiyama",
+      "nombre": "Alejandro Kamiyama"
+     },
+     {
+      "slug": "fernando-sakihara",
+      "nombre": "Fernando Sakihara"
      }
     ],
     "tipo": null
@@ -31064,13 +31848,49 @@
  {
   "slug": "sakura",
   "nombre": "Sakura",
-  "torneos": 2,
+  "torneos": 3,
   "medallas": {
    "1": 0,
-   "2": 2,
+   "2": 3,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-22-xxxvi-torneo-73-aniversario-aelu",
+    "nombre_torneo": "XXXVI Torneo 73° Aniversario AELU",
+    "fecha": "2026-11-22",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-torneo-73-aniversario-aelu.html#google_vignette",
+    "jugadores": [
+     {
+      "slug": "yasuki-tanaka",
+      "nombre": "Yasuki Tanaka"
+     },
+     {
+      "slug": "kei-miyashiro",
+      "nombre": "Kei Miyashiro"
+     },
+     {
+      "slug": "jacky-matsufuji",
+      "nombre": "Jacky Matsufuji"
+     },
+     {
+      "slug": "mary-uezyoga",
+      "nombre": "Mary Uezyoga"
+     },
+     {
+      "slug": "andy-yzena",
+      "nombre": "Andy Yzena"
+     },
+     {
+      "slug": "mabo-tsukahoshi",
+      "nombre": "Mabo Tsukahoshi"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-10-11-xxxi-campeonato-metropolitano",
     "nombre_torneo": "XXXI Campeonato Metropolitano ",
@@ -31144,13 +31964,41 @@
  {
   "slug": "sakura-a",
   "nombre": "Sakura A",
-  "torneos": 3,
+  "torneos": 4,
   "medallas": {
    "1": 3,
-   "2": 0,
+   "2": 1,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "anibal-torres",
+      "nombre": "Anibal Torres"
+     },
+     {
+      "slug": "sharon-yara",
+      "nombre": "Sharon Yara"
+     },
+     {
+      "slug": "jacky-matsufuji",
+      "nombre": "Jacky Matsufuji"
+     },
+     {
+      "slug": "mary-uezyoga",
+      "nombre": "Mary Uezyoga"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2026-08-23-campeonato-de-gateball-physia",
     "nombre_torneo": "Campeonato de Gateball - Physia",

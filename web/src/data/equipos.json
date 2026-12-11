@@ -30616,13 +30616,45 @@
  {
   "slug": "okinawa-peru",
   "nombre": "Okinawa (Perú)",
-  "torneos": 1,
+  "torneos": 2,
   "medallas": {
    "1": 1,
-   "2": 0,
+   "2": 1,
    "3": 0
   },
   "participaciones": [
+   {
+    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
+    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
+    "fecha": "2026-11-15",
+    "anio": 2026,
+    "categoria": "Libre",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
+    "jugadores": [
+     {
+      "slug": "masa-sakugawa",
+      "nombre": "Masa Sakugawa"
+     },
+     {
+      "slug": "carlos-matayoshi",
+      "nombre": "Carlos Matayoshi"
+     },
+     {
+      "slug": "alfredo-vidal",
+      "nombre": "Alfredo Vidal"
+     },
+     {
+      "slug": "alejandro-kamiyama",
+      "nombre": "Alejandro Kamiyama"
+     },
+     {
+      "slug": "fernando-sakihara",
+      "nombre": "Fernando Sakihara"
+     }
+    ],
+    "tipo": null
+   },
    {
     "torneo": "2025-06-25-ii-campeonato-panamericano-de-gateball",
     "nombre_torneo": "II Campeonato Panamericano de Gateball",
@@ -31546,50 +31578,6 @@
      }
     ],
     "tipo": "Campeonato Internacional"
-   }
-  ]
- },
- {
-  "slug": "peru-okinawa",
-  "nombre": "Perú Okinawa",
-  "torneos": 1,
-  "medallas": {
-   "1": 0,
-   "2": 1,
-   "3": 0
-  },
-  "participaciones": [
-   {
-    "torneo": "2026-11-15-xxxvi-copa-embajador-del-japon-y-copa-presidente-de-apj",
-    "nombre_torneo": "XXXVI Copa Embajador del Japón y Copa Presidente de APJ",
-    "fecha": "2026-11-15",
-    "anio": 2026,
-    "categoria": "Libre",
-    "puesto": 2,
-    "url": "https://kantokeando.blogspot.com/2026/12/xxxvi-copa-embajador-del-japon-y-copa.html",
-    "jugadores": [
-     {
-      "slug": "masa-sakugawa",
-      "nombre": "Masa Sakugawa"
-     },
-     {
-      "slug": "carlos-matayoshi",
-      "nombre": "Carlos Matayoshi"
-     },
-     {
-      "slug": "alfredo-vidal",
-      "nombre": "Alfredo Vidal"
-     },
-     {
-      "slug": "alejandro-kamiyama",
-      "nombre": "Alejandro Kamiyama"
-     },
-     {
-      "slug": "fernando-sakihara",
-      "nombre": "Fernando Sakihara"
-     }
-    ],
-    "tipo": null
    }
   ]
  },

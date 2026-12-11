@@ -31,8 +31,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "huaral",
-     "nombre": "Huaral"
+     "slug": "huaral-integracion",
+     "nombre": "Huaral (Integración)"
     }
    },
    {
@@ -70,8 +70,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-10",
-     "nombre": "Equipo 10"
+     "slug": "equipo-10-integracion",
+     "nombre": "Equipo 10 (Integración)"
     }
    }
   ]
@@ -95,8 +95,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-g",
-     "nombre": "Jueves G"
+     "slug": "jueves-g-integracion",
+     "nombre": "Jueves G (Integración)"
     }
    }
   ]
@@ -197,8 +197,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "india",
-     "nombre": "India"
+     "slug": "india-integracion",
+     "nombre": "India (Integración)"
     }
    },
    {
@@ -223,8 +223,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "urracas",
-     "nombre": "Urracas"
+     "slug": "urracas-integracion",
+     "nombre": "Urracas (Integración)"
     }
    },
    {
@@ -236,8 +236,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-urracas",
-     "nombre": "Las Urracas"
+     "slug": "las-urracas-integracion",
+     "nombre": "Las Urracas (Integración)"
     }
    },
    {
@@ -403,8 +403,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "muralla-china",
-     "nombre": "Muralla China"
+     "slug": "muralla-china-integracion",
+     "nombre": "Muralla China (Integración)"
     }
    },
    {
@@ -429,8 +429,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "lambayeque",
-     "nombre": "Lambayeque"
+     "slug": "lambayeque-integracion",
+     "nombre": "Lambayeque (Integración)"
     }
    },
    {
@@ -583,8 +583,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-b",
-     "nombre": "JUEVES B"
+     "slug": "jueves-b-integracion",
+     "nombre": "JUEVES B (Integración)"
     }
    }
   ]
@@ -836,8 +836,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-12",
-     "nombre": "AELU 12"
+     "slug": "aelu-12-integracion",
+     "nombre": "AELU 12 (Integración)"
     }
    },
    {
@@ -1004,8 +1004,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-a",
-     "nombre": "JUEVES A"
+     "slug": "jueves-a-integracion",
+     "nombre": "JUEVES A (Integración)"
     }
    },
    {
@@ -1081,8 +1081,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    },
    {
@@ -1313,8 +1313,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     }
    },
    {
@@ -1508,8 +1508,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "murcielagos",
-     "nombre": "Murciélagos"
+     "slug": "murcielagos-integracion",
+     "nombre": "Murciélagos (Integración)"
     }
    },
    {
@@ -1521,8 +1521,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "lima",
-     "nombre": "LIMA"
+     "slug": "lima-integracion",
+     "nombre": "LIMA (Integración)"
     }
    },
    {
@@ -1959,8 +1959,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -2219,8 +2219,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pinguinos",
-     "nombre": "PINGUINOS"
+     "slug": "pinguinos-integracion",
+     "nombre": "PINGUINOS (Integración)"
     }
    },
    {
@@ -2568,8 +2568,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -3371,8 +3371,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     }
    },
    {
@@ -3592,8 +3592,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     }
    },
    {
@@ -3693,8 +3693,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "urracas",
-     "nombre": "Urracas"
+     "slug": "urracas-integracion",
+     "nombre": "Urracas (Integración)"
     }
    },
    {
@@ -4757,8 +4757,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "laurel",
-     "nombre": "LAUREL"
+     "slug": "laurel-integracion",
+     "nombre": "LAUREL (Integración)"
     }
    },
    {
@@ -4848,8 +4848,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "bolivia",
-     "nombre": "Bolivia"
+     "slug": "bolivia-integracion",
+     "nombre": "Bolivia (Integración)"
     }
    },
    {
@@ -4913,8 +4913,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "cocodrilos",
-     "nombre": "Cocodrilos"
+     "slug": "cocodrilos-integracion",
+     "nombre": "Cocodrilos (Integración)"
     }
    },
    {
@@ -5081,8 +5081,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     }
    },
    {
@@ -5171,8 +5171,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "laurel",
-     "nombre": "LAUREL"
+     "slug": "laurel-integracion",
+     "nombre": "LAUREL (Integración)"
     }
    },
    {
@@ -5325,8 +5325,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -5572,8 +5572,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "frejol-colado",
-     "nombre": "Frejol Colado"
+     "slug": "frejol-colado-integracion",
+     "nombre": "Frejol Colado (Integración)"
     }
    },
    {
@@ -5611,8 +5611,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "argentina",
-     "nombre": "Argentina"
+     "slug": "argentina-integracion",
+     "nombre": "Argentina (Integración)"
     }
    },
    {
@@ -5675,8 +5675,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    },
    {
@@ -5688,8 +5688,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     }
    }
   ]
@@ -6450,8 +6450,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     }
    },
    {
@@ -7481,8 +7481,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "viernes-1",
-     "nombre": "Viernes 1"
+     "slug": "viernes-1-integracion",
+     "nombre": "Viernes 1 (Integración)"
     }
    },
    {
@@ -7533,8 +7533,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -7830,8 +7830,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    }
   ]
@@ -7945,8 +7945,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    },
    {
@@ -8023,8 +8023,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     }
    },
    {
@@ -8049,8 +8049,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     }
    },
    {
@@ -8114,8 +8114,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "la-victoria",
-     "nombre": "La Victoria"
+     "slug": "la-victoria-integracion",
+     "nombre": "La Victoria (Integración)"
     }
    },
    {
@@ -8127,8 +8127,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pumas",
-     "nombre": "PUMAS"
+     "slug": "pumas-integracion",
+     "nombre": "PUMAS (Integración)"
     }
    },
    {
@@ -8140,8 +8140,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "huancayo",
-     "nombre": "HUANCAYO"
+     "slug": "huancayo-integracion",
+     "nombre": "HUANCAYO (Integración)"
     }
    },
    {
@@ -8153,8 +8153,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "cajamarca",
-     "nombre": "Cajamarca"
+     "slug": "cajamarca-integracion",
+     "nombre": "Cajamarca (Integración)"
     }
    },
    {
@@ -8205,8 +8205,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "argentina",
-     "nombre": "Argentina"
+     "slug": "argentina-integracion",
+     "nombre": "Argentina (Integración)"
     }
    },
    {
@@ -8256,8 +8256,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "lunes-1",
-     "nombre": "Lunes 1"
+     "slug": "lunes-1-integracion",
+     "nombre": "Lunes 1 (Integración)"
     }
    }
   ]
@@ -8281,8 +8281,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -8294,8 +8294,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "lunes-1",
-     "nombre": "Lunes 1"
+     "slug": "lunes-1-integracion",
+     "nombre": "Lunes 1 (Integración)"
     }
    },
    {
@@ -8307,8 +8307,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-borja",
-     "nombre": "San Borja"
+     "slug": "san-borja-integracion",
+     "nombre": "San Borja (Integración)"
     }
    }
   ]
@@ -8345,8 +8345,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -8875,8 +8875,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pacifico",
-     "nombre": "Pacífico"
+     "slug": "pacifico-integracion",
+     "nombre": "Pacífico (Integración)"
     }
    },
    {
@@ -8940,8 +8940,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "viernes-1",
-     "nombre": "Viernes 1"
+     "slug": "viernes-1-integracion",
+     "nombre": "Viernes 1 (Integración)"
     }
    },
    {
@@ -8953,8 +8953,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-f",
-     "nombre": "VIERNES F"
+     "slug": "viernes-f-integracion",
+     "nombre": "VIERNES F (Integración)"
     }
    },
    {
@@ -9572,8 +9572,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "bryan",
-     "nombre": "Bryan"
+     "slug": "bryan-integracion",
+     "nombre": "Bryan (Integración)"
     }
    },
    {
@@ -10078,8 +10078,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     }
    },
    {
@@ -10334,8 +10334,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "laurel",
-     "nombre": "LAUREL"
+     "slug": "laurel-integracion",
+     "nombre": "LAUREL (Integración)"
     }
    },
    {
@@ -10722,8 +10722,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "san-martin",
-     "nombre": "San Martín"
+     "slug": "san-martin-integracion",
+     "nombre": "San Martín (Integración)"
     }
    },
    {
@@ -10774,8 +10774,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     }
    },
    {
@@ -10878,8 +10878,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "guargueros",
-     "nombre": "Guargueros"
+     "slug": "guargueros-integracion",
+     "nombre": "Guargueros (Integración)"
     }
    },
    {
@@ -10917,8 +10917,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "lima",
-     "nombre": "LIMA"
+     "slug": "lima-integracion",
+     "nombre": "LIMA (Integración)"
     }
    },
    {
@@ -10930,8 +10930,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "ancash",
-     "nombre": "Ancash"
+     "slug": "ancash-integracion",
+     "nombre": "Ancash (Integración)"
     }
    },
    {
@@ -11082,8 +11082,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     }
    },
    {
@@ -11134,8 +11134,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -11160,8 +11160,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pinguinos",
-     "nombre": "PINGUINOS"
+     "slug": "pinguinos-integracion",
+     "nombre": "PINGUINOS (Integración)"
     }
    },
    {
@@ -11186,8 +11186,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     }
    },
    {
@@ -11199,8 +11199,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "abejas",
-     "nombre": "Abejas"
+     "slug": "abejas-integracion",
+     "nombre": "Abejas (Integración)"
     }
    },
    {
@@ -11264,8 +11264,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "comas",
-     "nombre": "Comas"
+     "slug": "comas-integracion",
+     "nombre": "Comas (Integración)"
     }
    },
    {
@@ -11277,8 +11277,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "polonia",
-     "nombre": "POLONIA"
+     "slug": "polonia-integracion",
+     "nombre": "POLONIA (Integración)"
     }
    },
    {
@@ -11354,8 +11354,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-23",
-     "nombre": "AELU 23"
+     "slug": "aelu-23-integracion",
+     "nombre": "AELU 23 (Integración)"
     }
    },
    {
@@ -11367,8 +11367,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -11405,8 +11405,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "piramide-de-giza",
-     "nombre": "Pirámide de Giza"
+     "slug": "piramide-de-giza-integracion",
+     "nombre": "Pirámide de Giza (Integración)"
     }
    },
    {
@@ -11418,8 +11418,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -11444,8 +11444,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "bryan",
-     "nombre": "Bryan"
+     "slug": "bryan-integracion",
+     "nombre": "Bryan (Integración)"
     }
    }
   ]
@@ -11558,8 +11558,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "muralla-china",
-     "nombre": "Muralla China"
+     "slug": "muralla-china-integracion",
+     "nombre": "Muralla China (Integración)"
     }
    }
   ]
@@ -11635,8 +11635,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "diez",
-     "nombre": "DIEZ"
+     "slug": "diez-integracion",
+     "nombre": "DIEZ (Integración)"
     }
    }
   ]
@@ -11712,8 +11712,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    },
    {
@@ -11777,8 +11777,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-b",
-     "nombre": "LUNES B"
+     "slug": "lunes-b-integracion",
+     "nombre": "LUNES B (Integración)"
     }
    },
    {
@@ -11790,8 +11790,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     }
    },
    {
@@ -11972,8 +11972,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "miercoles-b",
-     "nombre": "MIERCOLES B"
+     "slug": "miercoles-b-integracion",
+     "nombre": "MIERCOLES B (Integración)"
     }
    },
    {
@@ -12037,8 +12037,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-urracas",
-     "nombre": "Las Urracas"
+     "slug": "las-urracas-integracion",
+     "nombre": "Las Urracas (Integración)"
     }
    },
    {
@@ -12153,8 +12153,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-e",
-     "nombre": "VIERNES E"
+     "slug": "viernes-e-integracion",
+     "nombre": "VIERNES E (Integración)"
     }
    },
    {
@@ -12269,8 +12269,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-2",
-     "nombre": "Equipo 2"
+     "slug": "equipo-2-integracion",
+     "nombre": "Equipo 2 (Integración)"
     }
    }
   ]
@@ -12294,8 +12294,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-2",
-     "nombre": "Equipo 2"
+     "slug": "equipo-2-integracion",
+     "nombre": "Equipo 2 (Integración)"
     }
    },
    {
@@ -12307,8 +12307,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "miraflores",
-     "nombre": "Miraflores"
+     "slug": "miraflores-integracion",
+     "nombre": "Miraflores (Integración)"
     }
    },
    {
@@ -12385,8 +12385,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     }
    }
   ]
@@ -12744,8 +12744,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     }
    },
    {
@@ -13608,8 +13608,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "lambayeque",
-     "nombre": "Lambayeque"
+     "slug": "lambayeque-integracion",
+     "nombre": "Lambayeque (Integración)"
     }
    },
    {
@@ -14025,8 +14025,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -14556,8 +14556,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     }
    },
    {
@@ -14724,8 +14724,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "huaral",
-     "nombre": "Huaral"
+     "slug": "huaral-integracion",
+     "nombre": "Huaral (Integración)"
     }
    },
    {
@@ -14737,8 +14737,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "leoncio-prado",
-     "nombre": "Leoncio Prado"
+     "slug": "leoncio-prado-integracion",
+     "nombre": "Leoncio Prado (Integración)"
     }
    },
    {
@@ -14788,8 +14788,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -14814,8 +14814,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "bryan",
-     "nombre": "Bryan"
+     "slug": "bryan-integracion",
+     "nombre": "Bryan (Integración)"
     }
    }
   ]
@@ -14839,8 +14839,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    }
   ]
@@ -14914,8 +14914,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-b",
-     "nombre": "JUEVES B"
+     "slug": "jueves-b-integracion",
+     "nombre": "JUEVES B (Integración)"
     }
    },
    {
@@ -14927,8 +14927,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -14940,8 +14940,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-d",
-     "nombre": "MARTES D"
+     "slug": "martes-d-integracion",
+     "nombre": "MARTES D (Integración)"
     }
    }
   ]
@@ -15183,8 +15183,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-23",
-     "nombre": "AELU 23"
+     "slug": "aelu-23-integracion",
+     "nombre": "AELU 23 (Integración)"
     }
    },
    {
@@ -15298,8 +15298,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     }
    }
   ]
@@ -15555,8 +15555,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pumas",
-     "nombre": "PUMAS"
+     "slug": "pumas-integracion",
+     "nombre": "PUMAS (Integración)"
     }
    },
    {
@@ -15581,8 +15581,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     }
    },
    {
@@ -15594,8 +15594,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "comas",
-     "nombre": "Comas"
+     "slug": "comas-integracion",
+     "nombre": "Comas (Integración)"
     }
    },
    {
@@ -15607,8 +15607,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "francia",
-     "nombre": "FRANCIA"
+     "slug": "francia-integracion",
+     "nombre": "FRANCIA (Integración)"
     }
    },
    {
@@ -15736,8 +15736,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pavos",
-     "nombre": "Pavos"
+     "slug": "pavos-integracion",
+     "nombre": "Pavos (Integración)"
     }
    },
    {
@@ -15812,8 +15812,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -15889,8 +15889,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -15993,8 +15993,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     }
    },
    {
@@ -16083,8 +16083,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    }
   ]
@@ -16108,8 +16108,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "loreto",
-     "nombre": "Loreto"
+     "slug": "loreto-integracion",
+     "nombre": "Loreto (Integración)"
     }
    },
    {
@@ -16134,8 +16134,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "laurel",
-     "nombre": "LAUREL"
+     "slug": "laurel-integracion",
+     "nombre": "LAUREL (Integración)"
     }
    },
    {
@@ -16251,8 +16251,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "francia",
-     "nombre": "FRANCIA"
+     "slug": "francia-integracion",
+     "nombre": "FRANCIA (Integración)"
     }
    },
    {
@@ -16316,8 +16316,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "cebollas",
-     "nombre": "Cebollas"
+     "slug": "cebollas-integracion",
+     "nombre": "Cebollas (Integración)"
     }
    }
   ]
@@ -16341,8 +16341,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    }
   ]
@@ -16366,8 +16366,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "lunes-1",
-     "nombre": "Lunes 1"
+     "slug": "lunes-1-integracion",
+     "nombre": "Lunes 1 (Integración)"
     }
    }
   ]
@@ -16508,8 +16508,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "loreto",
-     "nombre": "Loreto"
+     "slug": "loreto-integracion",
+     "nombre": "Loreto (Integración)"
     }
    },
    {
@@ -16664,8 +16664,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "guargueros",
-     "nombre": "Guargueros"
+     "slug": "guargueros-integracion",
+     "nombre": "Guargueros (Integración)"
     }
    },
    {
@@ -17154,8 +17154,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -17284,8 +17284,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-m",
-     "nombre": "Martes M"
+     "slug": "martes-m-integracion",
+     "nombre": "Martes M (Integración)"
     }
    },
    {
@@ -17323,8 +17323,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "san-martin",
-     "nombre": "San Martín"
+     "slug": "san-martin-integracion",
+     "nombre": "San Martín (Integración)"
     }
    },
    {
@@ -17385,8 +17385,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     }
    },
    {
@@ -17437,8 +17437,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -17450,8 +17450,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "lampian",
-     "nombre": "Lampían"
+     "slug": "lampian-integracion",
+     "nombre": "Lampían (Integración)"
     }
    },
    {
@@ -17502,8 +17502,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "frejol-colado",
-     "nombre": "Frejol Colado"
+     "slug": "frejol-colado-integracion",
+     "nombre": "Frejol Colado (Integración)"
     }
    },
    {
@@ -17541,8 +17541,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "san-luis",
-     "nombre": "San Luis"
+     "slug": "san-luis-integracion",
+     "nombre": "San Luis (Integración)"
     }
    },
    {
@@ -17603,8 +17603,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "martes-3",
-     "nombre": "Martes 3"
+     "slug": "martes-3-integracion",
+     "nombre": "Martes 3 (Integración)"
     }
    },
    {
@@ -17629,8 +17629,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     }
    },
    {
@@ -17642,8 +17642,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -17707,8 +17707,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "miraflores",
-     "nombre": "Miraflores"
+     "slug": "miraflores-integracion",
+     "nombre": "Miraflores (Integración)"
     }
    },
    {
@@ -17745,8 +17745,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "bryan",
-     "nombre": "Bryan"
+     "slug": "bryan-integracion",
+     "nombre": "Bryan (Integración)"
     }
    },
    {
@@ -17887,8 +17887,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-c",
-     "nombre": "Viernes C"
+     "slug": "viernes-c-integracion",
+     "nombre": "Viernes C (Integración)"
     }
    },
    {
@@ -17939,8 +17939,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-integracion",
+     "nombre": "Perú (Integración)"
     }
    },
    {
@@ -18056,8 +18056,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-9",
-     "nombre": "AELU 9"
+     "slug": "aelu-9-integracion",
+     "nombre": "AELU 9 (Integración)"
     }
    },
    {
@@ -18069,8 +18069,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -18160,8 +18160,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     }
    },
    {
@@ -18212,8 +18212,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "hormiguitas",
-     "nombre": "Hormiguitas"
+     "slug": "hormiguitas-integracion",
+     "nombre": "Hormiguitas (Integración)"
     }
    }
   ]
@@ -18237,8 +18237,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "lima",
-     "nombre": "LIMA"
+     "slug": "lima-integracion",
+     "nombre": "LIMA (Integración)"
     }
    },
    {
@@ -18374,8 +18374,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-12",
-     "nombre": "AELU 12"
+     "slug": "aelu-12-integracion",
+     "nombre": "AELU 12 (Integración)"
     }
    },
    {
@@ -18387,8 +18387,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "comadrejas",
-     "nombre": "Comadrejas"
+     "slug": "comadrejas-integracion",
+     "nombre": "Comadrejas (Integración)"
     }
    },
    {
@@ -19356,8 +19356,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     }
    },
    {
@@ -19369,8 +19369,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -19434,8 +19434,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-e",
-     "nombre": "VIERNES E"
+     "slug": "viernes-e-integracion",
+     "nombre": "VIERNES E (Integración)"
     }
    },
    {
@@ -19524,8 +19524,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "ancash",
-     "nombre": "Ancash"
+     "slug": "ancash-integracion",
+     "nombre": "Ancash (Integración)"
     }
    }
   ]
@@ -19613,8 +19613,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-integracion",
+     "nombre": "Perú (Integración)"
     }
    },
    {
@@ -19652,8 +19652,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-12",
-     "nombre": "AELU 12"
+     "slug": "aelu-12-integracion",
+     "nombre": "AELU 12 (Integración)"
     }
    },
    {
@@ -19717,8 +19717,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     }
    },
    {
@@ -20156,8 +20156,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -20195,8 +20195,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-m",
-     "nombre": "Martes M"
+     "slug": "martes-m-integracion",
+     "nombre": "Martes M (Integración)"
     }
    },
    {
@@ -20286,8 +20286,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -20338,8 +20338,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "murcielagos",
-     "nombre": "Murciélagos"
+     "slug": "murcielagos-integracion",
+     "nombre": "Murciélagos (Integración)"
     }
    },
    {
@@ -20351,8 +20351,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -20390,8 +20390,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "martes-3",
-     "nombre": "Martes 3"
+     "slug": "martes-3-integracion",
+     "nombre": "Martes 3 (Integración)"
     }
    },
    {
@@ -20429,8 +20429,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -20481,8 +20481,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "lobos",
-     "nombre": "Lobos"
+     "slug": "lobos-integracion",
+     "nombre": "Lobos (Integración)"
     }
    }
   ]
@@ -20519,8 +20519,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -20636,8 +20636,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-m",
-     "nombre": "Martes M"
+     "slug": "martes-m-integracion",
+     "nombre": "Martes M (Integración)"
     }
    },
    {
@@ -20662,8 +20662,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -20675,8 +20675,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "lampian",
-     "nombre": "Lampían"
+     "slug": "lampian-integracion",
+     "nombre": "Lampían (Integración)"
     }
    },
    {
@@ -20766,8 +20766,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "martes-3",
-     "nombre": "Martes 3"
+     "slug": "martes-3-integracion",
+     "nombre": "Martes 3 (Integración)"
     }
    },
    {
@@ -20857,8 +20857,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -20973,8 +20973,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    }
   ]
@@ -21672,8 +21672,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     }
    },
    {
@@ -21750,8 +21750,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     }
    }
   ]
@@ -21775,8 +21775,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -21788,8 +21788,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "ancash",
-     "nombre": "Ancash"
+     "slug": "ancash-integracion",
+     "nombre": "Ancash (Integración)"
     }
    },
    {
@@ -21814,8 +21814,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-e",
-     "nombre": "VIERNES E"
+     "slug": "viernes-e-integracion",
+     "nombre": "VIERNES E (Integración)"
     }
    },
    {
@@ -21866,8 +21866,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-isidro",
-     "nombre": "San Isidro"
+     "slug": "san-isidro-integracion",
+     "nombre": "San Isidro (Integración)"
     }
    },
    {
@@ -21918,8 +21918,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "hormiguitas",
-     "nombre": "Hormiguitas"
+     "slug": "hormiguitas-integracion",
+     "nombre": "Hormiguitas (Integración)"
     }
    }
   ]
@@ -21981,8 +21981,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-9",
-     "nombre": "AELU 9"
+     "slug": "aelu-9-integracion",
+     "nombre": "AELU 9 (Integración)"
     }
    },
    {
@@ -22084,8 +22084,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "loreto",
-     "nombre": "Loreto"
+     "slug": "loreto-integracion",
+     "nombre": "Loreto (Integración)"
     }
    },
    {
@@ -22175,8 +22175,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     }
    },
    {
@@ -22188,8 +22188,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "huancayo",
-     "nombre": "HUANCAYO"
+     "slug": "huancayo-integracion",
+     "nombre": "HUANCAYO (Integración)"
     }
    },
    {
@@ -22201,8 +22201,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -22432,8 +22432,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     }
    },
    {
@@ -22624,8 +22624,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-aguilas",
-     "nombre": "Las Águilas"
+     "slug": "las-aguilas-integracion",
+     "nombre": "Las Águilas (Integración)"
     }
    },
    {
@@ -22663,8 +22663,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "italia",
-     "nombre": "ITALIA"
+     "slug": "italia-integracion",
+     "nombre": "ITALIA (Integración)"
     }
    }
   ]
@@ -23365,8 +23365,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-b",
-     "nombre": "LUNES B"
+     "slug": "lunes-b-integracion",
+     "nombre": "LUNES B (Integración)"
     }
    },
    {
@@ -23596,8 +23596,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     }
    }
   ]
@@ -23660,8 +23660,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "kyowa",
-     "nombre": "Kyowa"
+     "slug": "kyowa-integracion",
+     "nombre": "Kyowa (Integración)"
     }
    },
    {
@@ -23761,8 +23761,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-12",
-     "nombre": "AELU 12"
+     "slug": "aelu-12-integracion",
+     "nombre": "AELU 12 (Integración)"
     }
    },
    {
@@ -23774,8 +23774,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "urracas",
-     "nombre": "Urracas"
+     "slug": "urracas-integracion",
+     "nombre": "Urracas (Integración)"
     }
    },
    {
@@ -23852,8 +23852,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     }
    }
   ]
@@ -23877,8 +23877,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    }
   ]
@@ -23902,8 +23902,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "piramide-de-giza",
-     "nombre": "Pirámide de Giza"
+     "slug": "piramide-de-giza-integracion",
+     "nombre": "Pirámide de Giza (Integración)"
     }
    },
    {
@@ -23915,8 +23915,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     }
    }
   ]
@@ -24298,8 +24298,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "piramide-de-giza",
-     "nombre": "Pirámide de Giza"
+     "slug": "piramide-de-giza-integracion",
+     "nombre": "Pirámide de Giza (Integración)"
     }
    },
    {
@@ -24311,8 +24311,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -24324,8 +24324,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-g",
-     "nombre": "Jueves G"
+     "slug": "jueves-g-integracion",
+     "nombre": "Jueves G (Integración)"
     }
    },
    {
@@ -24337,8 +24337,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    }
   ]
@@ -24660,8 +24660,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-b",
-     "nombre": "JUEVES B"
+     "slug": "jueves-b-integracion",
+     "nombre": "JUEVES B (Integración)"
     }
    },
    {
@@ -24738,8 +24738,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "frejol-colado",
-     "nombre": "Frejol Colado"
+     "slug": "frejol-colado-integracion",
+     "nombre": "Frejol Colado (Integración)"
     }
    },
    {
@@ -24829,8 +24829,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "polonia",
-     "nombre": "POLONIA"
+     "slug": "polonia-integracion",
+     "nombre": "POLONIA (Integración)"
     }
    }
   ]
@@ -25087,8 +25087,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     }
    },
    {
@@ -25139,8 +25139,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -25152,8 +25152,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "san-luis",
-     "nombre": "San Luis"
+     "slug": "san-luis-integracion",
+     "nombre": "San Luis (Integración)"
     }
    },
    {
@@ -25165,8 +25165,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "leoncio-prado",
-     "nombre": "Leoncio Prado"
+     "slug": "leoncio-prado-integracion",
+     "nombre": "Leoncio Prado (Integración)"
     }
    },
    {
@@ -25201,8 +25201,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "bolivia",
-     "nombre": "Bolivia"
+     "slug": "bolivia-integracion",
+     "nombre": "Bolivia (Integración)"
     }
    },
    {
@@ -25266,8 +25266,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-aguilas",
-     "nombre": "Las Águilas"
+     "slug": "las-aguilas-integracion",
+     "nombre": "Las Águilas (Integración)"
     }
    },
    {
@@ -25420,8 +25420,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -25433,8 +25433,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    }
   ]
@@ -26529,8 +26529,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     }
    }
   ]
@@ -26580,8 +26580,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-b",
-     "nombre": "JUEVES B"
+     "slug": "jueves-b-integracion",
+     "nombre": "JUEVES B (Integración)"
     }
    },
    {
@@ -26762,8 +26762,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "la-victoria",
-     "nombre": "La Victoria"
+     "slug": "la-victoria-integracion",
+     "nombre": "La Victoria (Integración)"
     }
    },
    {
@@ -26775,8 +26775,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -26853,8 +26853,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-23",
-     "nombre": "AELU 23"
+     "slug": "aelu-23-integracion",
+     "nombre": "AELU 23 (Integración)"
     }
    },
    {
@@ -26866,8 +26866,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -26904,8 +26904,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     }
    }
   ]
@@ -26929,8 +26929,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     }
    },
    {
@@ -26942,8 +26942,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -26955,8 +26955,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     }
    },
    {
@@ -27007,8 +27007,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "viernes-1",
-     "nombre": "Viernes 1"
+     "slug": "viernes-1-integracion",
+     "nombre": "Viernes 1 (Integración)"
     }
    },
    {
@@ -27033,8 +27033,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-f",
-     "nombre": "VIERNES F"
+     "slug": "viernes-f-integracion",
+     "nombre": "VIERNES F (Integración)"
     }
    },
    {
@@ -27273,8 +27273,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-10",
-     "nombre": "Equipo 10"
+     "slug": "equipo-10-integracion",
+     "nombre": "Equipo 10 (Integración)"
     }
    },
    {
@@ -27478,8 +27478,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "miraflores",
-     "nombre": "Miraflores"
+     "slug": "miraflores-integracion",
+     "nombre": "Miraflores (Integración)"
     }
    },
    {
@@ -27792,8 +27792,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-c",
-     "nombre": "Viernes C"
+     "slug": "viernes-c-integracion",
+     "nombre": "Viernes C (Integración)"
     }
    },
    {
@@ -27934,8 +27934,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "tres",
-     "nombre": "TRES"
+     "slug": "tres-integracion",
+     "nombre": "TRES (Integración)"
     }
    },
    {
@@ -28706,8 +28706,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     }
    },
    {
@@ -28810,8 +28810,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-a",
-     "nombre": "JUEVES A"
+     "slug": "jueves-a-integracion",
+     "nombre": "JUEVES A (Integración)"
     }
    },
    {
@@ -29136,8 +29136,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "lambayeque",
-     "nombre": "Lambayeque"
+     "slug": "lambayeque-integracion",
+     "nombre": "Lambayeque (Integración)"
     }
    },
    {
@@ -29351,8 +29351,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "huancayo",
-     "nombre": "HUANCAYO"
+     "slug": "huancayo-integracion",
+     "nombre": "HUANCAYO (Integración)"
     }
    },
    {
@@ -29364,8 +29364,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -29878,8 +29878,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -29956,8 +29956,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "miercoles-c",
-     "nombre": "Miercoles C"
+     "slug": "miercoles-c-integracion",
+     "nombre": "Miercoles C (Integración)"
     }
    },
    {
@@ -30021,8 +30021,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     }
    },
    {
@@ -30655,8 +30655,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "lima",
-     "nombre": "LIMA"
+     "slug": "lima-integracion",
+     "nombre": "LIMA (Integración)"
     }
    },
    {
@@ -30707,8 +30707,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-isidro",
-     "nombre": "San Isidro"
+     "slug": "san-isidro-integracion",
+     "nombre": "San Isidro (Integración)"
     }
    },
    {
@@ -30745,8 +30745,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    }
   ]
@@ -30770,8 +30770,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-c",
-     "nombre": "Viernes C"
+     "slug": "viernes-c-integracion",
+     "nombre": "Viernes C (Integración)"
     }
    }
   ]
@@ -30847,8 +30847,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    },
    {
@@ -31479,8 +31479,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     }
    }
   ]
@@ -31660,8 +31660,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-9",
-     "nombre": "AELU 9"
+     "slug": "aelu-9-integracion",
+     "nombre": "AELU 9 (Integración)"
     }
    },
    {
@@ -31880,8 +31880,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "hormiguitas",
-     "nombre": "Hormiguitas"
+     "slug": "hormiguitas-integracion",
+     "nombre": "Hormiguitas (Integración)"
     }
    }
   ]
@@ -31905,8 +31905,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "diez",
-     "nombre": "DIEZ"
+     "slug": "diez-integracion",
+     "nombre": "DIEZ (Integración)"
     }
    }
   ]
@@ -31930,8 +31930,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "diez",
-     "nombre": "DIEZ"
+     "slug": "diez-integracion",
+     "nombre": "DIEZ (Integración)"
     }
    },
    {
@@ -31943,8 +31943,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "miercoles-c",
-     "nombre": "Miercoles C"
+     "slug": "miercoles-c-integracion",
+     "nombre": "Miercoles C (Integración)"
     }
    },
    {
@@ -31982,8 +31982,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     }
    },
    {
@@ -32008,8 +32008,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "lunes-1",
-     "nombre": "Lunes 1"
+     "slug": "lunes-1-integracion",
+     "nombre": "Lunes 1 (Integración)"
     }
    },
    {
@@ -32060,8 +32060,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-9",
-     "nombre": "AELU 9"
+     "slug": "aelu-9-integracion",
+     "nombre": "AELU 9 (Integración)"
     }
    },
    {
@@ -32189,8 +32189,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-g",
-     "nombre": "Jueves G"
+     "slug": "jueves-g-integracion",
+     "nombre": "Jueves G (Integración)"
     }
    }
   ]
@@ -32264,8 +32264,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "miercoles-b",
-     "nombre": "MIERCOLES B"
+     "slug": "miercoles-b-integracion",
+     "nombre": "MIERCOLES B (Integración)"
     }
    }
   ]
@@ -32497,8 +32497,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -32510,8 +32510,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "leoncio-prado",
-     "nombre": "Leoncio Prado"
+     "slug": "leoncio-prado-integracion",
+     "nombre": "Leoncio Prado (Integración)"
     }
    },
    {
@@ -32549,8 +32549,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-borja",
-     "nombre": "San Borja"
+     "slug": "san-borja-integracion",
+     "nombre": "San Borja (Integración)"
     }
    }
   ]
@@ -32737,8 +32737,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-a",
-     "nombre": "JUEVES A"
+     "slug": "jueves-a-integracion",
+     "nombre": "JUEVES A (Integración)"
     }
    },
    {
@@ -32801,8 +32801,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pumas",
-     "nombre": "PUMAS"
+     "slug": "pumas-integracion",
+     "nombre": "PUMAS (Integración)"
     }
    },
    {
@@ -32814,8 +32814,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "negreiros",
-     "nombre": "Negreiros"
+     "slug": "negreiros-integracion",
+     "nombre": "Negreiros (Integración)"
     }
    },
    {
@@ -32827,8 +32827,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "cajamarca",
-     "nombre": "Cajamarca"
+     "slug": "cajamarca-integracion",
+     "nombre": "Cajamarca (Integración)"
     }
    },
    {
@@ -32922,8 +32922,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pavos",
-     "nombre": "Pavos"
+     "slug": "pavos-integracion",
+     "nombre": "Pavos (Integración)"
     }
    },
    {
@@ -32987,8 +32987,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-2",
-     "nombre": "Equipo 2"
+     "slug": "equipo-2-integracion",
+     "nombre": "Equipo 2 (Integración)"
     }
    },
    {
@@ -33129,8 +33129,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "san-martin",
-     "nombre": "San Martín"
+     "slug": "san-martin-integracion",
+     "nombre": "San Martín (Integración)"
     }
    },
    {
@@ -33155,8 +33155,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     }
    },
    {
@@ -33168,8 +33168,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "india",
-     "nombre": "India"
+     "slug": "india-integracion",
+     "nombre": "India (Integración)"
     }
    },
    {
@@ -33362,8 +33362,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     }
    },
    {
@@ -33414,8 +33414,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     }
    },
    {
@@ -33504,8 +33504,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-b",
-     "nombre": "LUNES B"
+     "slug": "lunes-b-integracion",
+     "nombre": "LUNES B (Integración)"
     }
    },
    {
@@ -33543,8 +33543,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-c",
-     "nombre": "Viernes C"
+     "slug": "viernes-c-integracion",
+     "nombre": "Viernes C (Integración)"
     }
    }
   ]
@@ -33735,8 +33735,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     }
    },
    {
@@ -33761,8 +33761,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     }
    },
    {
@@ -33981,8 +33981,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -34857,8 +34857,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     }
    },
    {
@@ -34883,8 +34883,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "polonia",
-     "nombre": "POLONIA"
+     "slug": "polonia-integracion",
+     "nombre": "POLONIA (Integración)"
     }
    },
    {
@@ -35077,8 +35077,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    },
    {
@@ -35167,8 +35167,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "frejol-colado",
-     "nombre": "Frejol Colado"
+     "slug": "frejol-colado-integracion",
+     "nombre": "Frejol Colado (Integración)"
     }
    },
    {
@@ -35180,8 +35180,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pinguinos",
-     "nombre": "PINGUINOS"
+     "slug": "pinguinos-integracion",
+     "nombre": "PINGUINOS (Integración)"
     }
    },
    {
@@ -35193,8 +35193,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -35206,8 +35206,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "india",
-     "nombre": "India"
+     "slug": "india-integracion",
+     "nombre": "India (Integración)"
     }
    },
    {
@@ -35295,8 +35295,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -35616,8 +35616,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -35694,8 +35694,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pavos",
-     "nombre": "Pavos"
+     "slug": "pavos-integracion",
+     "nombre": "Pavos (Integración)"
     }
    },
    {
@@ -35771,8 +35771,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    }
   ]
@@ -35796,8 +35796,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    }
   ]
@@ -36067,8 +36067,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     }
    }
   ]
@@ -36325,8 +36325,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     }
    },
    {
@@ -36364,8 +36364,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -36390,8 +36390,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "kyowa",
-     "nombre": "Kyowa"
+     "slug": "kyowa-integracion",
+     "nombre": "Kyowa (Integración)"
     }
    },
    {
@@ -36507,8 +36507,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-aguilas",
-     "nombre": "Las Águilas"
+     "slug": "las-aguilas-integracion",
+     "nombre": "Las Águilas (Integración)"
     }
    },
    {
@@ -36946,8 +36946,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "miercoles-b",
-     "nombre": "MIERCOLES B"
+     "slug": "miercoles-b-integracion",
+     "nombre": "MIERCOLES B (Integración)"
     }
    }
   ]
@@ -36971,8 +36971,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    }
   ]
@@ -37436,8 +37436,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "miercoles-c",
-     "nombre": "Miercoles C"
+     "slug": "miercoles-c-integracion",
+     "nombre": "Miercoles C (Integración)"
     }
    },
    {
@@ -37527,8 +37527,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "argentina",
-     "nombre": "Argentina"
+     "slug": "argentina-integracion",
+     "nombre": "Argentina (Integración)"
     }
    },
    {
@@ -37578,8 +37578,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "laurel",
-     "nombre": "LAUREL"
+     "slug": "laurel-integracion",
+     "nombre": "LAUREL (Integración)"
     }
    },
    {
@@ -37591,8 +37591,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "lampian",
-     "nombre": "Lampían"
+     "slug": "lampian-integracion",
+     "nombre": "Lampían (Integración)"
     }
    },
    {
@@ -37732,8 +37732,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "india",
-     "nombre": "India"
+     "slug": "india-integracion",
+     "nombre": "India (Integración)"
     }
    },
    {
@@ -37836,8 +37836,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "cebollas",
-     "nombre": "Cebollas"
+     "slug": "cebollas-integracion",
+     "nombre": "Cebollas (Integración)"
     }
    }
   ]
@@ -37900,8 +37900,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-a",
-     "nombre": "JUEVES A"
+     "slug": "jueves-a-integracion",
+     "nombre": "JUEVES A (Integración)"
     }
    },
    {
@@ -37939,8 +37939,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "lobos",
-     "nombre": "Lobos"
+     "slug": "lobos-integracion",
+     "nombre": "Lobos (Integración)"
     }
    }
   ]
@@ -37964,8 +37964,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     }
    },
    {
@@ -37977,8 +37977,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -37990,8 +37990,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     }
    },
    {
@@ -38158,8 +38158,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     }
    },
    {
@@ -38353,8 +38353,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     }
    },
    {
@@ -38366,8 +38366,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "huancayo",
-     "nombre": "HUANCAYO"
+     "slug": "huancayo-integracion",
+     "nombre": "HUANCAYO (Integración)"
     }
    },
    {
@@ -38379,8 +38379,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "leoncio-prado",
-     "nombre": "Leoncio Prado"
+     "slug": "leoncio-prado-integracion",
+     "nombre": "Leoncio Prado (Integración)"
     }
    },
    {
@@ -38425,8 +38425,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "urracas",
-     "nombre": "Urracas"
+     "slug": "urracas-integracion",
+     "nombre": "Urracas (Integración)"
     }
    },
    {
@@ -38513,8 +38513,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     }
    }
   ]
@@ -38538,8 +38538,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-borja",
-     "nombre": "San Borja"
+     "slug": "san-borja-integracion",
+     "nombre": "San Borja (Integración)"
     }
    },
    {
@@ -38551,8 +38551,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "italia",
-     "nombre": "ITALIA"
+     "slug": "italia-integracion",
+     "nombre": "ITALIA (Integración)"
     }
    },
    {
@@ -38743,8 +38743,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -38935,8 +38935,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     }
    },
    {
@@ -39012,8 +39012,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     }
    },
    {
@@ -39284,8 +39284,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     }
    },
    {
@@ -39322,8 +39322,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    }
   ]
@@ -39347,8 +39347,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     }
    }
   ]
@@ -39385,8 +39385,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "murcielagos",
-     "nombre": "Murciélagos"
+     "slug": "murcielagos-integracion",
+     "nombre": "Murciélagos (Integración)"
     }
    },
    {
@@ -39719,8 +39719,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "kyowa",
-     "nombre": "Kyowa"
+     "slug": "kyowa-integracion",
+     "nombre": "Kyowa (Integración)"
     }
    },
    {
@@ -39732,8 +39732,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    }
   ]
@@ -39846,8 +39846,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -39989,8 +39989,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     }
    },
    {
@@ -40041,8 +40041,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pinguinos",
-     "nombre": "PINGUINOS"
+     "slug": "pinguinos-integracion",
+     "nombre": "PINGUINOS (Integración)"
     }
    },
    {
@@ -40313,8 +40313,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pavos",
-     "nombre": "Pavos"
+     "slug": "pavos-integracion",
+     "nombre": "Pavos (Integración)"
     }
    }
   ]
@@ -40399,8 +40399,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "cajamarca",
-     "nombre": "Cajamarca"
+     "slug": "cajamarca-integracion",
+     "nombre": "Cajamarca (Integración)"
     }
    },
    {
@@ -40438,8 +40438,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-integracion",
+     "nombre": "Perú (Integración)"
     }
    },
    {
@@ -41214,8 +41214,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     }
    },
    {
@@ -41540,8 +41540,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-2",
-     "nombre": "Equipo 2"
+     "slug": "equipo-2-integracion",
+     "nombre": "Equipo 2 (Integración)"
     }
    },
    {
@@ -41721,8 +41721,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "diez",
-     "nombre": "DIEZ"
+     "slug": "diez-integracion",
+     "nombre": "DIEZ (Integración)"
     }
    },
    {
@@ -41812,8 +41812,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-g",
-     "nombre": "Jueves G"
+     "slug": "jueves-g-integracion",
+     "nombre": "Jueves G (Integración)"
     }
    },
    {
@@ -41890,8 +41890,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -41929,8 +41929,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "huaral",
-     "nombre": "Huaral"
+     "slug": "huaral-integracion",
+     "nombre": "Huaral (Integración)"
     }
    },
    {
@@ -42072,8 +42072,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -42202,8 +42202,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pavos",
-     "nombre": "Pavos"
+     "slug": "pavos-integracion",
+     "nombre": "Pavos (Integración)"
     }
    },
    {
@@ -42513,8 +42513,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "tres",
-     "nombre": "TRES"
+     "slug": "tres-integracion",
+     "nombre": "TRES (Integración)"
     }
    },
    {
@@ -42656,8 +42656,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     }
    },
    {
@@ -42708,8 +42708,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     }
    },
    {
@@ -42799,8 +42799,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pumas",
-     "nombre": "PUMAS"
+     "slug": "pumas-integracion",
+     "nombre": "PUMAS (Integración)"
     }
    }
   ]
@@ -42928,8 +42928,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-b",
-     "nombre": "LUNES B"
+     "slug": "lunes-b-integracion",
+     "nombre": "LUNES B (Integración)"
     }
    },
    {
@@ -43045,8 +43045,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "martes-3",
-     "nombre": "Martes 3"
+     "slug": "martes-3-integracion",
+     "nombre": "Martes 3 (Integración)"
     }
    },
    {
@@ -43136,8 +43136,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -43395,8 +43395,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-aguilas",
-     "nombre": "Las Águilas"
+     "slug": "las-aguilas-integracion",
+     "nombre": "Las Águilas (Integración)"
     }
    }
   ]
@@ -43745,8 +43745,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pinguinos",
-     "nombre": "PINGUINOS"
+     "slug": "pinguinos-integracion",
+     "nombre": "PINGUINOS (Integración)"
     }
    },
    {
@@ -44183,8 +44183,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "negreiros",
-     "nombre": "Negreiros"
+     "slug": "negreiros-integracion",
+     "nombre": "Negreiros (Integración)"
     }
    },
    {
@@ -44914,8 +44914,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-b",
-     "nombre": "JUEVES B"
+     "slug": "jueves-b-integracion",
+     "nombre": "JUEVES B (Integración)"
     }
    },
    {
@@ -45148,8 +45148,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -45224,8 +45224,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     }
    },
    {
@@ -45834,8 +45834,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "guargueros",
-     "nombre": "Guargueros"
+     "slug": "guargueros-integracion",
+     "nombre": "Guargueros (Integración)"
     }
    },
    {
@@ -45873,8 +45873,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pacifico",
-     "nombre": "Pacífico"
+     "slug": "pacifico-integracion",
+     "nombre": "Pacífico (Integración)"
     }
    },
    {
@@ -45935,8 +45935,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "urracas",
-     "nombre": "Urracas"
+     "slug": "urracas-integracion",
+     "nombre": "Urracas (Integración)"
     }
    },
    {
@@ -45974,8 +45974,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-urracas",
-     "nombre": "Las Urracas"
+     "slug": "las-urracas-integracion",
+     "nombre": "Las Urracas (Integración)"
     }
    },
    {
@@ -46665,8 +46665,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-borja",
-     "nombre": "San Borja"
+     "slug": "san-borja-integracion",
+     "nombre": "San Borja (Integración)"
     }
    },
    {
@@ -46743,8 +46743,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "lobos",
-     "nombre": "Lobos"
+     "slug": "lobos-integracion",
+     "nombre": "Lobos (Integración)"
     }
    },
    {
@@ -46781,8 +46781,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     }
    }
   ]
@@ -47243,8 +47243,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     }
    },
    {
@@ -47435,8 +47435,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "guargueros",
-     "nombre": "Guargueros"
+     "slug": "guargueros-integracion",
+     "nombre": "Guargueros (Integración)"
     }
    },
    {
@@ -47474,8 +47474,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "la-victoria",
-     "nombre": "La Victoria"
+     "slug": "la-victoria-integracion",
+     "nombre": "La Victoria (Integración)"
     }
    },
    {
@@ -47487,8 +47487,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pacifico",
-     "nombre": "Pacífico"
+     "slug": "pacifico-integracion",
+     "nombre": "Pacífico (Integración)"
     }
    },
    {
@@ -47500,8 +47500,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "ancash",
-     "nombre": "Ancash"
+     "slug": "ancash-integracion",
+     "nombre": "Ancash (Integración)"
     }
    },
    {
@@ -47756,8 +47756,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     }
    },
    {
@@ -47807,8 +47807,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     }
    },
    {
@@ -47820,8 +47820,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     }
    },
    {
@@ -47898,8 +47898,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "abejas",
-     "nombre": "Abejas"
+     "slug": "abejas-integracion",
+     "nombre": "Abejas (Integración)"
     }
    },
    {
@@ -47924,8 +47924,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-f",
-     "nombre": "VIERNES F"
+     "slug": "viernes-f-integracion",
+     "nombre": "VIERNES F (Integración)"
     }
    },
    {
@@ -48066,8 +48066,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "jueves-g",
-     "nombre": "Jueves G"
+     "slug": "jueves-g-integracion",
+     "nombre": "Jueves G (Integración)"
     }
    },
    {
@@ -48157,8 +48157,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "huaral",
-     "nombre": "Huaral"
+     "slug": "huaral-integracion",
+     "nombre": "Huaral (Integración)"
     }
    },
    {
@@ -48183,8 +48183,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     }
    },
    {
@@ -48209,8 +48209,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -48261,8 +48261,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "cocodrilos",
-     "nombre": "Cocodrilos"
+     "slug": "cocodrilos-integracion",
+     "nombre": "Cocodrilos (Integración)"
     }
    },
    {
@@ -48313,8 +48313,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     }
    },
    {
@@ -48364,8 +48364,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    }
   ]
@@ -48389,8 +48389,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "lunes-1",
-     "nombre": "Lunes 1"
+     "slug": "lunes-1-integracion",
+     "nombre": "Lunes 1 (Integración)"
     }
    }
   ]
@@ -48736,8 +48736,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "india",
-     "nombre": "India"
+     "slug": "india-integracion",
+     "nombre": "India (Integración)"
     }
    },
    {
@@ -49085,8 +49085,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     }
    },
    {
@@ -49098,8 +49098,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "cocodrilos",
-     "nombre": "Cocodrilos"
+     "slug": "cocodrilos-integracion",
+     "nombre": "Cocodrilos (Integración)"
     }
    },
    {
@@ -49356,8 +49356,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -49395,8 +49395,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "san-luis",
-     "nombre": "San Luis"
+     "slug": "san-luis-integracion",
+     "nombre": "San Luis (Integración)"
     }
    },
    {
@@ -49493,8 +49493,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     }
    },
    {
@@ -49544,8 +49544,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    }
   ]
@@ -49595,8 +49595,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -49712,8 +49712,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-e",
-     "nombre": "VIERNES E"
+     "slug": "viernes-e-integracion",
+     "nombre": "VIERNES E (Integración)"
     }
    },
    {
@@ -49751,8 +49751,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-2",
-     "nombre": "Equipo 2"
+     "slug": "equipo-2-integracion",
+     "nombre": "Equipo 2 (Integración)"
     }
    },
    {
@@ -49841,8 +49841,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    },
    {
@@ -49854,8 +49854,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "lampian",
-     "nombre": "Lampían"
+     "slug": "lampian-integracion",
+     "nombre": "Lampían (Integración)"
     }
    },
    {
@@ -49893,8 +49893,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     }
    },
    {
@@ -49919,8 +49919,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "guargueros",
-     "nombre": "Guargueros"
+     "slug": "guargueros-integracion",
+     "nombre": "Guargueros (Integración)"
     }
    },
    {
@@ -49981,8 +49981,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "viernes-1",
-     "nombre": "Viernes 1"
+     "slug": "viernes-1-integracion",
+     "nombre": "Viernes 1 (Integración)"
     }
    },
    {
@@ -50007,8 +50007,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     }
    },
    {
@@ -50020,8 +50020,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "comadrejas",
-     "nombre": "Comadrejas"
+     "slug": "comadrejas-integracion",
+     "nombre": "Comadrejas (Integración)"
     }
    },
    {
@@ -50033,8 +50033,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-f",
-     "nombre": "VIERNES F"
+     "slug": "viernes-f-integracion",
+     "nombre": "VIERNES F (Integración)"
     }
    },
    {
@@ -50188,8 +50188,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     }
    },
    {
@@ -50343,8 +50343,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "san-martin",
-     "nombre": "San Martín"
+     "slug": "san-martin-integracion",
+     "nombre": "San Martín (Integración)"
     }
    }
   ]
@@ -50394,8 +50394,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     }
    }
   ]
@@ -50523,8 +50523,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     }
    },
    {
@@ -50624,8 +50624,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     }
    },
    {
@@ -50790,8 +50790,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "piramide-de-giza",
-     "nombre": "Pirámide de Giza"
+     "slug": "piramide-de-giza-integracion",
+     "nombre": "Pirámide de Giza (Integración)"
     }
    }
   ]
@@ -50932,8 +50932,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pacifico",
-     "nombre": "Pacífico"
+     "slug": "pacifico-integracion",
+     "nombre": "Pacífico (Integración)"
     }
    },
    {
@@ -50945,8 +50945,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "miraflores",
-     "nombre": "Miraflores"
+     "slug": "miraflores-integracion",
+     "nombre": "Miraflores (Integración)"
     }
    }
   ]
@@ -51294,8 +51294,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     }
    },
    {
@@ -51346,8 +51346,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/ii-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "pumas",
-     "nombre": "PUMAS"
+     "slug": "pumas-integracion",
+     "nombre": "PUMAS (Integración)"
     }
    },
    {
@@ -51421,8 +51421,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "argentina",
-     "nombre": "Argentina"
+     "slug": "argentina-integracion",
+     "nombre": "Argentina (Integración)"
     }
    },
    {
@@ -51872,8 +51872,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-e",
-     "nombre": "VIERNES E"
+     "slug": "viernes-e-integracion",
+     "nombre": "VIERNES E (Integración)"
     }
    },
    {
@@ -51962,8 +51962,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "tres",
-     "nombre": "TRES"
+     "slug": "tres-integracion",
+     "nombre": "TRES (Integración)"
     }
    },
    {
@@ -52014,8 +52014,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "lampian",
-     "nombre": "Lampían"
+     "slug": "lampian-integracion",
+     "nombre": "Lampían (Integración)"
     }
    },
    {
@@ -52607,8 +52607,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "polonia",
-     "nombre": "POLONIA"
+     "slug": "polonia-integracion",
+     "nombre": "POLONIA (Integración)"
     }
    },
    {
@@ -52697,8 +52697,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "hormiguitas",
-     "nombre": "Hormiguitas"
+     "slug": "hormiguitas-integracion",
+     "nombre": "Hormiguitas (Integración)"
     }
    }
   ]
@@ -53162,8 +53162,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-10",
-     "nombre": "Equipo 10"
+     "slug": "equipo-10-integracion",
+     "nombre": "Equipo 10 (Integración)"
     }
    },
    {
@@ -53200,8 +53200,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -53291,8 +53291,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "lobos",
-     "nombre": "Lobos"
+     "slug": "lobos-integracion",
+     "nombre": "Lobos (Integración)"
     }
    }
   ]
@@ -53869,8 +53869,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    },
    {
@@ -53984,8 +53984,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -54036,8 +54036,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "san-martin",
-     "nombre": "San Martín"
+     "slug": "san-martin-integracion",
+     "nombre": "San Martín (Integración)"
     }
    },
    {
@@ -54166,8 +54166,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "huancayo",
-     "nombre": "HUANCAYO"
+     "slug": "huancayo-integracion",
+     "nombre": "HUANCAYO (Integración)"
     }
    },
    {
@@ -54179,8 +54179,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "negreiros",
-     "nombre": "Negreiros"
+     "slug": "negreiros-integracion",
+     "nombre": "Negreiros (Integración)"
     }
    },
    {
@@ -54192,8 +54192,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -54231,8 +54231,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "comadrejas",
-     "nombre": "Comadrejas"
+     "slug": "comadrejas-integracion",
+     "nombre": "Comadrejas (Integración)"
     }
    }
   ]
@@ -54292,8 +54292,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "bryan",
-     "nombre": "Bryan"
+     "slug": "bryan-integracion",
+     "nombre": "Bryan (Integración)"
     }
    }
   ]
@@ -54460,8 +54460,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/07/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "frejol-colado",
-     "nombre": "Frejol Colado"
+     "slug": "frejol-colado-integracion",
+     "nombre": "Frejol Colado (Integración)"
     }
    },
    {
@@ -54499,8 +54499,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "san-luis",
-     "nombre": "San Luis"
+     "slug": "san-luis-integracion",
+     "nombre": "San Luis (Integración)"
     }
    },
    {
@@ -54512,8 +54512,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "lima",
-     "nombre": "LIMA"
+     "slug": "lima-integracion",
+     "nombre": "LIMA (Integración)"
     }
    },
    {
@@ -54667,8 +54667,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     }
    },
    {
@@ -54757,8 +54757,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     }
    },
    {
@@ -54809,8 +54809,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "comas",
-     "nombre": "Comas"
+     "slug": "comas-integracion",
+     "nombre": "Comas (Integración)"
     }
    },
    {
@@ -54946,8 +54946,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "muralla-china",
-     "nombre": "Muralla China"
+     "slug": "muralla-china-integracion",
+     "nombre": "Muralla China (Integración)"
     }
    },
    {
@@ -54998,8 +54998,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "la-victoria",
-     "nombre": "La Victoria"
+     "slug": "la-victoria-integracion",
+     "nombre": "La Victoria (Integración)"
     }
    },
    {
@@ -55437,8 +55437,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "muralla-china",
-     "nombre": "Muralla China"
+     "slug": "muralla-china-integracion",
+     "nombre": "Muralla China (Integración)"
     }
    }
   ]
@@ -55539,8 +55539,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "tres",
-     "nombre": "TRES"
+     "slug": "tres-integracion",
+     "nombre": "TRES (Integración)"
     }
    },
    {
@@ -55757,8 +55757,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     }
    },
    {
@@ -55822,8 +55822,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "la-victoria",
-     "nombre": "La Victoria"
+     "slug": "la-victoria-integracion",
+     "nombre": "La Victoria (Integración)"
     }
    },
    {
@@ -55965,8 +55965,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "miraflores",
-     "nombre": "Miraflores"
+     "slug": "miraflores-integracion",
+     "nombre": "Miraflores (Integración)"
     }
    },
    {
@@ -56016,8 +56016,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     }
    },
    {
@@ -56573,8 +56573,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     }
    },
    {
@@ -56780,8 +56780,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "murcielagos",
-     "nombre": "Murciélagos"
+     "slug": "murcielagos-integracion",
+     "nombre": "Murciélagos (Integración)"
     }
    },
    {
@@ -56793,8 +56793,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "kyowa",
-     "nombre": "Kyowa"
+     "slug": "kyowa-integracion",
+     "nombre": "Kyowa (Integración)"
     }
    },
    {
@@ -56858,8 +56858,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-10",
-     "nombre": "Equipo 10"
+     "slug": "equipo-10-integracion",
+     "nombre": "Equipo 10 (Integración)"
     }
    },
    {
@@ -57103,8 +57103,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "francia",
-     "nombre": "FRANCIA"
+     "slug": "francia-integracion",
+     "nombre": "FRANCIA (Integración)"
     }
    },
    {
@@ -57142,8 +57142,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "cebollas",
-     "nombre": "Cebollas"
+     "slug": "cebollas-integracion",
+     "nombre": "Cebollas (Integración)"
     }
    }
   ]
@@ -57167,8 +57167,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     }
    },
    {
@@ -57271,8 +57271,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-23",
-     "nombre": "AELU 23"
+     "slug": "aelu-23-integracion",
+     "nombre": "AELU 23 (Integración)"
     }
    },
    {
@@ -57310,8 +57310,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-urracas",
-     "nombre": "Las Urracas"
+     "slug": "las-urracas-integracion",
+     "nombre": "Las Urracas (Integración)"
     }
    },
    {
@@ -57478,8 +57478,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     }
    },
    {
@@ -57904,8 +57904,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -58006,8 +58006,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    }
   ]
@@ -58031,8 +58031,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-9",
-     "nombre": "AELU 9"
+     "slug": "aelu-9-integracion",
+     "nombre": "AELU 9 (Integración)"
     }
    },
    {
@@ -58146,8 +58146,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "miercoles-b",
-     "nombre": "MIERCOLES B"
+     "slug": "miercoles-b-integracion",
+     "nombre": "MIERCOLES B (Integración)"
     }
    },
    {
@@ -58288,8 +58288,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    }
   ]
@@ -58313,8 +58313,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    }
   ]
@@ -58351,8 +58351,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     }
    }
   ]
@@ -58415,8 +58415,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "tres",
-     "nombre": "TRES"
+     "slug": "tres-integracion",
+     "nombre": "TRES (Integración)"
     }
    },
    {
@@ -58828,8 +58828,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-isidro",
-     "nombre": "San Isidro"
+     "slug": "san-isidro-integracion",
+     "nombre": "San Isidro (Integración)"
     }
    },
    {
@@ -59043,8 +59043,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -59403,8 +59403,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "murcielagos",
-     "nombre": "Murciélagos"
+     "slug": "murcielagos-integracion",
+     "nombre": "Murciélagos (Integración)"
     }
    },
    {
@@ -59769,8 +59769,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -59847,8 +59847,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-b",
-     "nombre": "LUNES B"
+     "slug": "lunes-b-integracion",
+     "nombre": "LUNES B (Integración)"
     }
    },
    {
@@ -59886,8 +59886,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-c",
-     "nombre": "Viernes C"
+     "slug": "viernes-c-integracion",
+     "nombre": "Viernes C (Integración)"
     }
    },
    {
@@ -59989,8 +59989,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "cocodrilos",
-     "nombre": "Cocodrilos"
+     "slug": "cocodrilos-integracion",
+     "nombre": "Cocodrilos (Integración)"
     }
    },
    {
@@ -60322,8 +60322,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "loreto",
-     "nombre": "Loreto"
+     "slug": "loreto-integracion",
+     "nombre": "Loreto (Integración)"
     }
    },
    {
@@ -60371,8 +60371,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     }
    },
    {
@@ -60475,8 +60475,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -60488,8 +60488,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -60834,8 +60834,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     }
    }
   ]
@@ -60859,8 +60859,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "negreiros",
-     "nombre": "Negreiros"
+     "slug": "negreiros-integracion",
+     "nombre": "Negreiros (Integración)"
     }
    },
    {
@@ -60941,8 +60941,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-12",
-     "nombre": "AELU 12"
+     "slug": "aelu-12-integracion",
+     "nombre": "AELU 12 (Integración)"
     }
    },
    {
@@ -60954,8 +60954,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "abejas",
-     "nombre": "Abejas"
+     "slug": "abejas-integracion",
+     "nombre": "Abejas (Integración)"
     }
    },
    {
@@ -61658,8 +61658,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "bolivia",
-     "nombre": "Bolivia"
+     "slug": "bolivia-integracion",
+     "nombre": "Bolivia (Integración)"
     }
    },
    {
@@ -62263,8 +62263,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-m",
-     "nombre": "Martes M"
+     "slug": "martes-m-integracion",
+     "nombre": "Martes M (Integración)"
     }
    },
    {
@@ -62289,8 +62289,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     }
    },
    {
@@ -62328,8 +62328,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/07/torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -62380,8 +62380,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-23",
-     "nombre": "AELU 23"
+     "slug": "aelu-23-integracion",
+     "nombre": "AELU 23 (Integración)"
     }
    },
    {
@@ -62547,8 +62547,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     }
    },
    {
@@ -62586,8 +62586,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     }
    },
    {
@@ -62638,8 +62638,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "bolivia",
-     "nombre": "Bolivia"
+     "slug": "bolivia-integracion",
+     "nombre": "Bolivia (Integración)"
     }
    },
    {
@@ -62960,8 +62960,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "negreiros",
-     "nombre": "Negreiros"
+     "slug": "negreiros-integracion",
+     "nombre": "Negreiros (Integración)"
     }
    },
    {
@@ -62973,8 +62973,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "cajamarca",
-     "nombre": "Cajamarca"
+     "slug": "cajamarca-integracion",
+     "nombre": "Cajamarca (Integración)"
     }
    },
    {
@@ -63511,8 +63511,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     }
    },
    {
@@ -63550,8 +63550,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/09/iii-torneo-confraternidad-aelu-2021_27.html",
     "equipo": {
-     "slug": "san-luis",
-     "nombre": "San Luis"
+     "slug": "san-luis-integracion",
+     "nombre": "San Luis (Integración)"
     }
    },
    {
@@ -64042,8 +64042,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2024/08/torneo-confraternidad-aelu-2024_26.html",
     "equipo": {
-     "slug": "loreto",
-     "nombre": "Loreto"
+     "slug": "loreto-integracion",
+     "nombre": "Loreto (Integración)"
     }
    },
    {
@@ -64055,8 +64055,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     }
    },
    {
@@ -64237,8 +64237,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "cebollas",
-     "nombre": "Cebollas"
+     "slug": "cebollas-integracion",
+     "nombre": "Cebollas (Integración)"
     }
    },
    {
@@ -64301,8 +64301,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    }
   ]
@@ -64504,8 +64504,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     }
    },
    {
@@ -65884,8 +65884,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-integracion",
+     "nombre": "Perú (Integración)"
     }
    },
    {
@@ -65948,8 +65948,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-m",
-     "nombre": "Martes M"
+     "slug": "martes-m-integracion",
+     "nombre": "Martes M (Integración)"
     }
    },
    {
@@ -65974,8 +65974,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -66294,8 +66294,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     }
    },
    {
@@ -66333,8 +66333,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -66385,8 +66385,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     }
    },
    {
@@ -66450,8 +66450,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "viernes-1",
-     "nombre": "Viernes 1"
+     "slug": "viernes-1-integracion",
+     "nombre": "Viernes 1 (Integración)"
     }
    },
    {
@@ -66541,8 +66541,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-f",
-     "nombre": "VIERNES F"
+     "slug": "viernes-f-integracion",
+     "nombre": "VIERNES F (Integración)"
     }
    },
    {
@@ -66681,8 +66681,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2025/11/torneo-de-integracion-nuevos-valores.html",
     "equipo": {
-     "slug": "diez",
-     "nombre": "DIEZ"
+     "slug": "diez-integracion",
+     "nombre": "DIEZ (Integración)"
     }
    },
    {
@@ -66863,8 +66863,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "italia",
-     "nombre": "ITALIA"
+     "slug": "italia-integracion",
+     "nombre": "ITALIA (Integración)"
     }
    },
    {
@@ -66952,8 +66952,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    }
   ]
@@ -67171,8 +67171,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     }
    },
    {
@@ -67314,8 +67314,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     }
    },
    {
@@ -67366,8 +67366,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "martes-3",
-     "nombre": "Martes 3"
+     "slug": "martes-3-integracion",
+     "nombre": "Martes 3 (Integración)"
     }
    }
   ]
@@ -67391,8 +67391,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     }
    },
    {
@@ -67456,8 +67456,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     }
    },
    {
@@ -67607,8 +67607,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "francia",
-     "nombre": "FRANCIA"
+     "slug": "francia-integracion",
+     "nombre": "FRANCIA (Integración)"
     }
    }
   ]
@@ -67723,8 +67723,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     }
    },
    {
@@ -68047,8 +68047,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "hormiguitas",
-     "nombre": "Hormiguitas"
+     "slug": "hormiguitas-integracion",
+     "nombre": "Hormiguitas (Integración)"
     }
    }
   ]
@@ -68137,8 +68137,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "cocodrilos",
-     "nombre": "Cocodrilos"
+     "slug": "cocodrilos-integracion",
+     "nombre": "Cocodrilos (Integración)"
     }
    },
    {
@@ -68163,8 +68163,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    },
    {
@@ -68176,8 +68176,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-aguilas",
-     "nombre": "Las Águilas"
+     "slug": "las-aguilas-integracion",
+     "nombre": "Las Águilas (Integración)"
     }
    },
    {
@@ -68189,8 +68189,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     }
    },
    {
@@ -68292,8 +68292,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "comas",
-     "nombre": "Comas"
+     "slug": "comas-integracion",
+     "nombre": "Comas (Integración)"
     }
    },
    {
@@ -68305,8 +68305,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "italia",
-     "nombre": "ITALIA"
+     "slug": "italia-integracion",
+     "nombre": "ITALIA (Integración)"
     }
    },
    {
@@ -68368,8 +68368,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -68381,8 +68381,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    }
   ]
@@ -68406,8 +68406,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2018/11/torneo-jinnai-2018.html",
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     }
    },
    {
@@ -68689,8 +68689,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     }
    },
    {
@@ -69037,8 +69037,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     }
    },
    {
@@ -69076,8 +69076,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     }
    },
    {
@@ -69089,8 +69089,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "pacifico",
-     "nombre": "Pacífico"
+     "slug": "pacifico-integracion",
+     "nombre": "Pacífico (Integración)"
     }
    },
    {
@@ -69167,8 +69167,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "abejas",
-     "nombre": "Abejas"
+     "slug": "abejas-integracion",
+     "nombre": "Abejas (Integración)"
     }
    },
    {
@@ -69232,8 +69232,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "comas",
-     "nombre": "Comas"
+     "slug": "comas-integracion",
+     "nombre": "Comas (Integración)"
     }
    },
    {
@@ -69245,8 +69245,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "polonia",
-     "nombre": "POLONIA"
+     "slug": "polonia-integracion",
+     "nombre": "POLONIA (Integración)"
     }
    },
    {
@@ -69296,8 +69296,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "miercoles-b",
-     "nombre": "MIERCOLES B"
+     "slug": "miercoles-b-integracion",
+     "nombre": "MIERCOLES B (Integración)"
     }
    }
   ]
@@ -69711,8 +69711,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "argentina",
-     "nombre": "Argentina"
+     "slug": "argentina-integracion",
+     "nombre": "Argentina (Integración)"
     }
    },
    {
@@ -69930,8 +69930,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-borja",
-     "nombre": "San Borja"
+     "slug": "san-borja-integracion",
+     "nombre": "San Borja (Integración)"
     }
    }
   ]
@@ -70146,8 +70146,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "bolivia",
-     "nombre": "Bolivia"
+     "slug": "bolivia-integracion",
+     "nombre": "Bolivia (Integración)"
     }
    },
    {
@@ -70159,8 +70159,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/campeonato-confraternidad.html",
     "equipo": {
-     "slug": "lobos",
-     "nombre": "Lobos"
+     "slug": "lobos-integracion",
+     "nombre": "Lobos (Integración)"
     }
    }
   ]
@@ -70261,8 +70261,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "lambayeque",
-     "nombre": "Lambayeque"
+     "slug": "lambayeque-integracion",
+     "nombre": "Lambayeque (Integración)"
     }
    }
   ]
@@ -70286,8 +70286,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     }
    }
   ]
@@ -70311,8 +70311,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -70324,8 +70324,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-d",
-     "nombre": "MARTES D"
+     "slug": "martes-d-integracion",
+     "nombre": "MARTES D (Integración)"
     }
    },
    {
@@ -70478,8 +70478,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2016/04/torneo-confraternidad-de-gateball-aelu.html",
     "equipo": {
-     "slug": "las-urracas",
-     "nombre": "Las Urracas"
+     "slug": "las-urracas-integracion",
+     "nombre": "Las Urracas (Integración)"
     }
    }
   ]
@@ -70528,8 +70528,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     }
    },
    {
@@ -70684,8 +70684,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     }
    }
   ]
@@ -70722,8 +70722,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -71059,8 +71059,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     }
    }
   ]
@@ -71122,8 +71122,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    },
    {
@@ -71458,8 +71458,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-d",
-     "nombre": "MARTES D"
+     "slug": "martes-d-integracion",
+     "nombre": "MARTES D (Integración)"
     }
    },
    {
@@ -71803,8 +71803,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -71816,8 +71816,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2025/10/xxviii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    }
   ]
@@ -72879,8 +72879,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "ancash",
-     "nombre": "Ancash"
+     "slug": "ancash-integracion",
+     "nombre": "Ancash (Integración)"
     }
    },
    {
@@ -72943,8 +72943,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "miercoles-c",
-     "nombre": "Miercoles C"
+     "slug": "miercoles-c-integracion",
+     "nombre": "Miercoles C (Integración)"
     }
    },
    {
@@ -72956,8 +72956,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     }
    },
    {
@@ -72982,8 +72982,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "comadrejas",
-     "nombre": "Comadrejas"
+     "slug": "comadrejas-integracion",
+     "nombre": "Comadrejas (Integración)"
     }
    },
    {
@@ -73047,8 +73047,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "francia",
-     "nombre": "FRANCIA"
+     "slug": "francia-integracion",
+     "nombre": "FRANCIA (Integración)"
     }
    },
    {
@@ -73098,8 +73098,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    }
   ]
@@ -73250,8 +73250,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     }
    }
   ]
@@ -73391,8 +73391,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2026/08/torneo-de-la-academia-de-gateball.html",
     "equipo": {
-     "slug": "lambayeque",
-     "nombre": "Lambayeque"
+     "slug": "lambayeque-integracion",
+     "nombre": "Lambayeque (Integración)"
     }
    },
    {
@@ -73404,8 +73404,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     }
    }
   ]
@@ -73494,8 +73494,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     }
    },
    {
@@ -73660,8 +73660,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-d",
-     "nombre": "MARTES D"
+     "slug": "martes-d-integracion",
+     "nombre": "MARTES D (Integración)"
     }
    },
    {
@@ -73969,8 +73969,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     }
    },
    {
@@ -74008,8 +74008,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-isidro",
-     "nombre": "San Isidro"
+     "slug": "san-isidro-integracion",
+     "nombre": "San Isidro (Integración)"
     }
    },
    {
@@ -74174,8 +74174,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "comadrejas",
-     "nombre": "Comadrejas"
+     "slug": "comadrejas-integracion",
+     "nombre": "Comadrejas (Integración)"
     }
    },
    {
@@ -74354,8 +74354,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -75442,8 +75442,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/11/xxix-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     }
    },
    {
@@ -75480,8 +75480,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/11/domingo-26-de-noviembre-se-realizo-el.html",
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     }
    },
    {
@@ -75518,8 +75518,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2023/08/torneo-del-centro-recreacional-ryoichi.html",
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     }
    },
    {
@@ -75557,8 +75557,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/05/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     }
    },
    {
@@ -75570,8 +75570,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
     "equipo": {
-     "slug": "huaral",
-     "nombre": "Huaral"
+     "slug": "huaral-integracion",
+     "nombre": "Huaral (Integración)"
     }
    },
    {
@@ -75583,8 +75583,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2021/11/iv-torneo-confraternidad-aelu-2021.html",
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     }
    },
    {
@@ -75596,8 +75596,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "kyowa",
-     "nombre": "Kyowa"
+     "slug": "kyowa-integracion",
+     "nombre": "Kyowa (Integración)"
     }
    },
    {
@@ -75609,8 +75609,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     }
    },
    {
@@ -75648,8 +75648,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-integracion",
+     "nombre": "Perú (Integración)"
     }
    },
    {
@@ -75687,8 +75687,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/10/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "abejas",
-     "nombre": "Abejas"
+     "slug": "abejas-integracion",
+     "nombre": "Abejas (Integración)"
     }
    },
    {
@@ -75700,8 +75700,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "jueves-a",
-     "nombre": "JUEVES A"
+     "slug": "jueves-a-integracion",
+     "nombre": "JUEVES A (Integración)"
     }
    },
    {
@@ -75765,8 +75765,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/06/resultados-torneo-confraternidad.html",
     "equipo": {
-     "slug": "italia",
-     "nombre": "ITALIA"
+     "slug": "italia-integracion",
+     "nombre": "ITALIA (Integración)"
     }
    },
    {
@@ -75853,8 +75853,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "muralla-china",
-     "nombre": "Muralla China"
+     "slug": "muralla-china-integracion",
+     "nombre": "Muralla China (Integración)"
     }
    }
   ]
@@ -75929,8 +75929,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2022/03/copa-konomi-nuevos-valores-2022.html",
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     }
    }
   ]
@@ -76223,8 +76223,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/10/sabado-03-de-octubre-se-realizo-el-iv.html",
     "equipo": {
-     "slug": "piramide-de-giza",
-     "nombre": "Pirámide de Giza"
+     "slug": "piramide-de-giza-integracion",
+     "nombre": "Pirámide de Giza (Integración)"
     }
    },
    {
@@ -76272,8 +76272,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2026/06/torneo-kyodai-la-academia.html",
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     }
    },
    {
@@ -76320,8 +76320,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-apg.html",
     "equipo": {
-     "slug": "cajamarca",
-     "nombre": "Cajamarca"
+     "slug": "cajamarca-integracion",
+     "nombre": "Cajamarca (Integración)"
     }
    },
    {
@@ -76436,8 +76436,8 @@
     "puesto": 2,
     "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     }
    }
   ]
@@ -76487,8 +76487,8 @@
     "puesto": 3,
     "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
     "equipo": {
-     "slug": "miercoles-c",
-     "nombre": "Miercoles C"
+     "slug": "miercoles-c-integracion",
+     "nombre": "Miercoles C (Integración)"
     }
    },
    {
@@ -77373,8 +77373,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/10/torneo-de-confraternidad-huaral-2015.html",
     "equipo": {
-     "slug": "equipo-10",
-     "nombre": "Equipo 10"
+     "slug": "equipo-10-integracion",
+     "nombre": "Equipo 10 (Integración)"
     }
    }
   ]
@@ -77669,8 +77669,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2014/03/resultados-del-segundo-campeonato.html",
     "equipo": {
-     "slug": "cebollas",
-     "nombre": "Cebollas"
+     "slug": "cebollas-integracion",
+     "nombre": "Cebollas (Integración)"
     }
    }
   ]
@@ -77720,8 +77720,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
     "equipo": {
-     "slug": "martes-d",
-     "nombre": "MARTES D"
+     "slug": "martes-d-integracion",
+     "nombre": "MARTES D (Integración)"
     }
    },
    {
@@ -77746,8 +77746,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2015/08/torneo-pichanga-aelu-resultados.html",
     "equipo": {
-     "slug": "san-isidro",
-     "nombre": "San Isidro"
+     "slug": "san-isidro-integracion",
+     "nombre": "San Isidro (Integración)"
     }
    }
   ]
@@ -77771,8 +77771,8 @@
     "puesto": 1,
     "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
     "equipo": {
-     "slug": "leoncio-prado",
-     "nombre": "Leoncio Prado"
+     "slug": "leoncio-prado-integracion",
+     "nombre": "Leoncio Prado (Integración)"
     }
    },
    {

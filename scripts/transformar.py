@@ -170,6 +170,20 @@ def construir_mapa_equipos(df: pd.DataFrame) -> dict[str, str]:
     return mapa
 
 
+TIPO_INTEGRACION = "Confraternidad/Integración"
+
+
+def nombre_equipo_final(equipo, tipo, mapa_equipos: dict[str, str]):
+    """Nombre canónico del equipo; en torneos de Confraternidad/Integración lleva el
+    sufijo " (Integración)" (es otro equipo: Loreto -> Loreto (Integración))."""
+    if pd.isna(equipo):
+        return None
+    nombre = mapa_equipos[re.sub(r"\s+", " ", equipo.strip())]
+    if tipo == TIPO_INTEGRACION:
+        nombre += " (Integración)"
+    return nombre
+
+
 def construir_tablas(df: pd.DataFrame):
     df = aplicar_separaciones_por_equipo(df)
     mapa_jugadores = construir_mapa_canonico(df)
@@ -216,8 +230,8 @@ def construir_tablas(df: pd.DataFrame):
     # "Sakura" peruano son equipos distintos.
     mapa_equipos = construir_mapa_equipos(df)
     pares_equipo = sorted({
-        (mapa_equipos[re.sub(r"\s+", " ", n.strip())], e == "S")
-        for n, e in zip(df["equipo"], df["Extranjero"])
+        (nombre_equipo_final(n, t, mapa_equipos), e == "S")
+        for n, t, e in zip(df["equipo"], df["tipo"], df["Extranjero"])
         if pd.notna(n)
     })
     df_equipos = pd.DataFrame(pares_equipo, columns=["nombre_equipo", "extranjero"])
@@ -240,7 +254,7 @@ def construir_tablas(df: pd.DataFrame):
     for id_resultado, fila in enumerate(df.itertuples(index=False), start=1):
         id_torneo = mapa_id_torneo[(fila.nombre_torneo, fila.fecha_torneo)]
         extranjero = fila.Extranjero == "S" if pd.notna(fila.Extranjero) else False
-        equipo = mapa_equipos[re.sub(r"\s+", " ", fila.equipo.strip())] if pd.notna(fila.equipo) else None
+        equipo = nombre_equipo_final(fila.equipo, fila.tipo, mapa_equipos)
         id_equipo = mapa_id_equipo[(equipo, extranjero)] if equipo else None
         puesto = int(fila.puesto) if pd.notna(fila.puesto) else None
         categoria = fila.categoria if pd.notna(fila.categoria) else None

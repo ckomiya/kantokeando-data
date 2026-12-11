@@ -1,7 +1,7 @@
 [
  {
-  "slug": "abejas",
-  "nombre": "Abejas",
+  "slug": "abejas-integracion",
+  "nombre": "Abejas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -46,10 +46,10 @@
  {
   "slug": "aelu-1",
   "nombre": "AELU 1",
-  "torneos": 17,
+  "torneos": 16,
   "medallas": {
    "1": 10,
-   "2": 4,
+   "2": 3,
    "3": 3
   },
   "participaciones": [
@@ -466,42 +466,6 @@
     "tipo": null
    },
    {
-    "torneo": "2017-12-03-torneo-confraternidad-apg",
-    "nombre_torneo": "Torneo Confraternidad APG",
-    "fecha": "2017-12-03",
-    "anio": 2017,
-    "categoria": "Serie 1",
-    "puesto": 2,
-    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
-    "jugadores": [
-     {
-      "slug": "elias-kitsuta",
-      "nombre": "Elias Kitsuta"
-     },
-     {
-      "slug": "etsuko-igei",
-      "nombre": "Etsuko Igei"
-     },
-     {
-      "slug": "carmen-chinen",
-      "nombre": "Carmen Chinen"
-     },
-     {
-      "slug": "victoria-matsunaka",
-      "nombre": "Victoria Matsunaka"
-     },
-     {
-      "slug": "matsunaka-victor",
-      "nombre": "Matsunaka Víctor"
-     },
-     {
-      "slug": "michinori-wakabayashi",
-      "nombre": "Michinori Wakabayashi"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   },
-   {
     "torneo": "2016-03-06-torneo-okinawa-fujinkai",
     "nombre_torneo": "Torneo Okinawa Fujinkai",
     "fecha": "2016-03-06",
@@ -636,6 +600,54 @@
      }
     ],
     "tipo": null
+   }
+  ]
+ },
+ {
+  "slug": "aelu-1-integracion",
+  "nombre": "AELU 1 (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2017-12-03-torneo-confraternidad-apg",
+    "nombre_torneo": "Torneo Confraternidad APG",
+    "fecha": "2017-12-03",
+    "anio": 2017,
+    "categoria": "Serie 1",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
+    "jugadores": [
+     {
+      "slug": "elias-kitsuta",
+      "nombre": "Elias Kitsuta"
+     },
+     {
+      "slug": "etsuko-igei",
+      "nombre": "Etsuko Igei"
+     },
+     {
+      "slug": "carmen-chinen",
+      "nombre": "Carmen Chinen"
+     },
+     {
+      "slug": "victoria-matsunaka",
+      "nombre": "Victoria Matsunaka"
+     },
+     {
+      "slug": "matsunaka-victor",
+      "nombre": "Matsunaka Víctor"
+     },
+     {
+      "slug": "michinori-wakabayashi",
+      "nombre": "Michinori Wakabayashi"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -969,9 +981,9 @@
  {
   "slug": "aelu-12",
   "nombre": "AELU 12",
-  "torneos": 14,
+  "torneos": 13,
   "medallas": {
-   "1": 3,
+   "1": 2,
    "2": 7,
    "3": 4
   },
@@ -1143,38 +1155,6 @@
      }
     ],
     "tipo": "Campeonato Oficial"
-   },
-   {
-    "torneo": "2017-12-03-torneo-confraternidad-apg",
-    "nombre_torneo": "Torneo Confraternidad APG",
-    "fecha": "2017-12-03",
-    "anio": 2017,
-    "categoria": "Serie 1",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
-    "jugadores": [
-     {
-      "slug": "fernando-kanashiro",
-      "nombre": "Fernando Kanashiro"
-     },
-     {
-      "slug": "hajime-higa",
-      "nombre": "Hajime Higa"
-     },
-     {
-      "slug": "ricardo-okuma",
-      "nombre": "Ricardo Okuma"
-     },
-     {
-      "slug": "akemi-yamashiro",
-      "nombre": "Akemi Yamashiro"
-     },
-     {
-      "slug": "francisco-arakaki",
-      "nombre": "Francisco Arakaki"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
    },
    {
     "torneo": "2017-08-27-torneo-okinawa-kenjinkai",
@@ -1418,6 +1398,50 @@
      }
     ],
     "tipo": "Campeonato Oficial"
+   }
+  ]
+ },
+ {
+  "slug": "aelu-12-integracion",
+  "nombre": "AELU 12 (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2017-12-03-torneo-confraternidad-apg",
+    "nombre_torneo": "Torneo Confraternidad APG",
+    "fecha": "2017-12-03",
+    "anio": 2017,
+    "categoria": "Serie 1",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
+    "jugadores": [
+     {
+      "slug": "fernando-kanashiro",
+      "nombre": "Fernando Kanashiro"
+     },
+     {
+      "slug": "hajime-higa",
+      "nombre": "Hajime Higa"
+     },
+     {
+      "slug": "ricardo-okuma",
+      "nombre": "Ricardo Okuma"
+     },
+     {
+      "slug": "akemi-yamashiro",
+      "nombre": "Akemi Yamashiro"
+     },
+     {
+      "slug": "francisco-arakaki",
+      "nombre": "Francisco Arakaki"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -7547,9 +7571,9 @@
  {
   "slug": "aelu-23",
   "nombre": "AELU 23",
-  "torneos": 20,
+  "torneos": 19,
   "medallas": {
-   "1": 5,
+   "1": 4,
    "2": 8,
    "3": 7
   },
@@ -8187,38 +8211,6 @@
     "tipo": null
    },
    {
-    "torneo": "2017-12-03-torneo-confraternidad-apg",
-    "nombre_torneo": "Torneo Confraternidad APG",
-    "fecha": "2017-12-03",
-    "anio": 2017,
-    "categoria": "Serie 2",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
-    "jugadores": [
-     {
-      "slug": "hiroko-tsukayama",
-      "nombre": "Hiroko Tsukayama"
-     },
-     {
-      "slug": "elena-azama",
-      "nombre": "Elena Azama"
-     },
-     {
-      "slug": "okuma-manuel",
-      "nombre": "Okuma Manuel"
-     },
-     {
-      "slug": "rosa-chinen",
-      "nombre": "Rosa Chinen"
-     },
-     {
-      "slug": "carmen-goga",
-      "nombre": "Carmen Goga"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   },
-   {
     "torneo": "2017-05-07-torneo-aikokai",
     "nombre_torneo": "Torneo AIKOKAI",
     "fecha": "2017-05-07",
@@ -8257,6 +8249,50 @@
      }
     ],
     "tipo": null
+   }
+  ]
+ },
+ {
+  "slug": "aelu-23-integracion",
+  "nombre": "AELU 23 (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2017-12-03-torneo-confraternidad-apg",
+    "nombre_torneo": "Torneo Confraternidad APG",
+    "fecha": "2017-12-03",
+    "anio": 2017,
+    "categoria": "Serie 2",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
+    "jugadores": [
+     {
+      "slug": "hiroko-tsukayama",
+      "nombre": "Hiroko Tsukayama"
+     },
+     {
+      "slug": "elena-azama",
+      "nombre": "Elena Azama"
+     },
+     {
+      "slug": "okuma-manuel",
+      "nombre": "Okuma Manuel"
+     },
+     {
+      "slug": "rosa-chinen",
+      "nombre": "Rosa Chinen"
+     },
+     {
+      "slug": "carmen-goga",
+      "nombre": "Carmen Goga"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -14819,10 +14855,10 @@
  {
   "slug": "aelu-9",
   "nombre": "AELU 9",
-  "torneos": 19,
+  "torneos": 18,
   "medallas": {
    "1": 10,
-   "2": 6,
+   "2": 5,
    "3": 3
   },
   "participaciones": [
@@ -15227,38 +15263,6 @@
     "tipo": "Campeonato Oficial"
    },
    {
-    "torneo": "2017-12-03-torneo-confraternidad-apg",
-    "nombre_torneo": "Torneo Confraternidad APG",
-    "fecha": "2017-12-03",
-    "anio": 2017,
-    "categoria": "Serie 2",
-    "puesto": 2,
-    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
-    "jugadores": [
-     {
-      "slug": "jose-teruya",
-      "nombre": "José Teruya"
-     },
-     {
-      "slug": "oshiro-sachi",
-      "nombre": "Oshiro Sachi"
-     },
-     {
-      "slug": "ganiku-yoshie",
-      "nombre": "Ganiku Yoshie"
-     },
-     {
-      "slug": "juan-ganiku",
-      "nombre": "Juan Ganiku"
-     },
-     {
-      "slug": "felix-higa",
-      "nombre": "Felix Higa"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   },
-   {
     "torneo": "2016-11-20-torneo-aelu",
     "nombre_torneo": "Torneo AELU",
     "fecha": "2016-11-20",
@@ -15465,6 +15469,50 @@
      }
     ],
     "tipo": "Campeonato Oficial"
+   }
+  ]
+ },
+ {
+  "slug": "aelu-9-integracion",
+  "nombre": "AELU 9 (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2017-12-03-torneo-confraternidad-apg",
+    "nombre_torneo": "Torneo Confraternidad APG",
+    "fecha": "2017-12-03",
+    "anio": 2017,
+    "categoria": "Serie 2",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2017/12/torneo-confraternidad-apg-resultados.html",
+    "jugadores": [
+     {
+      "slug": "jose-teruya",
+      "nombre": "José Teruya"
+     },
+     {
+      "slug": "oshiro-sachi",
+      "nombre": "Oshiro Sachi"
+     },
+     {
+      "slug": "ganiku-yoshie",
+      "nombre": "Ganiku Yoshie"
+     },
+     {
+      "slug": "juan-ganiku",
+      "nombre": "Juan Ganiku"
+     },
+     {
+      "slug": "felix-higa",
+      "nombre": "Felix Higa"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -15924,8 +15972,8 @@
   ]
  },
  {
-  "slug": "ancash",
-  "nombre": "Ancash",
+  "slug": "ancash-integracion",
+  "nombre": "Ancash (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16016,8 +16064,8 @@
   ]
  },
  {
-  "slug": "arequipa",
-  "nombre": "Arequipa",
+  "slug": "arequipa-integracion",
+  "nombre": "Arequipa (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 2,
@@ -16092,8 +16140,8 @@
   ]
  },
  {
-  "slug": "argentina",
-  "nombre": "Argentina",
+  "slug": "argentina-integracion",
+  "nombre": "Argentina (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16136,8 +16184,8 @@
   ]
  },
  {
-  "slug": "azul",
-  "nombre": "Azul",
+  "slug": "azul-integracion",
+  "nombre": "Azul (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16184,8 +16232,8 @@
   ]
  },
  {
-  "slug": "bolivia",
-  "nombre": "Bolivia",
+  "slug": "bolivia-integracion",
+  "nombre": "Bolivia (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16228,8 +16276,8 @@
   ]
  },
  {
-  "slug": "bryan",
-  "nombre": "Bryan",
+  "slug": "bryan-integracion",
+  "nombre": "Bryan (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -16272,8 +16320,8 @@
   ]
  },
  {
-  "slug": "cajamarca",
-  "nombre": "Cajamarca",
+  "slug": "cajamarca-integracion",
+  "nombre": "Cajamarca (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16316,8 +16364,8 @@
   ]
  },
  {
-  "slug": "capricornio",
-  "nombre": "CAPRICORNIO",
+  "slug": "capricornio-integracion",
+  "nombre": "CAPRICORNIO (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16364,8 +16412,8 @@
   ]
  },
  {
-  "slug": "cebollas",
-  "nombre": "Cebollas",
+  "slug": "cebollas-integracion",
+  "nombre": "Cebollas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16788,8 +16836,8 @@
   ]
  },
  {
-  "slug": "cocodrilos",
-  "nombre": "Cocodrilos",
+  "slug": "cocodrilos-integracion",
+  "nombre": "Cocodrilos (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16832,8 +16880,8 @@
   ]
  },
  {
-  "slug": "comadrejas",
-  "nombre": "Comadrejas",
+  "slug": "comadrejas-integracion",
+  "nombre": "Comadrejas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -16876,8 +16924,8 @@
   ]
  },
  {
-  "slug": "comas",
-  "nombre": "Comas",
+  "slug": "comas-integracion",
+  "nombre": "Comas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -16968,8 +17016,8 @@
   ]
  },
  {
-  "slug": "cuervos",
-  "nombre": "Cuervos",
+  "slug": "cuervos-integracion",
+  "nombre": "Cuervos (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17016,8 +17064,8 @@
   ]
  },
  {
-  "slug": "diez",
-  "nombre": "DIEZ",
+  "slug": "diez-integracion",
+  "nombre": "DIEZ (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17060,8 +17108,8 @@
   ]
  },
  {
-  "slug": "equipo-10",
-  "nombre": "Equipo 10",
+  "slug": "equipo-10-integracion",
+  "nombre": "Equipo 10 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17104,8 +17152,8 @@
   ]
  },
  {
-  "slug": "equipo-2",
-  "nombre": "Equipo 2",
+  "slug": "equipo-2-integracion",
+  "nombre": "Equipo 2 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -17148,8 +17196,8 @@
   ]
  },
  {
-  "slug": "equipo-7",
-  "nombre": "Equipo 7",
+  "slug": "equipo-7-integracion",
+  "nombre": "Equipo 7 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -17196,8 +17244,8 @@
   ]
  },
  {
-  "slug": "espana",
-  "nombre": "ESPAÑA",
+  "slug": "espana-integracion",
+  "nombre": "ESPAÑA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -17244,8 +17292,8 @@
   ]
  },
  {
-  "slug": "francia",
-  "nombre": "FRANCIA",
+  "slug": "francia-integracion",
+  "nombre": "FRANCIA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -17288,8 +17336,8 @@
   ]
  },
  {
-  "slug": "frejol-colado",
-  "nombre": "Frejol Colado",
+  "slug": "frejol-colado-integracion",
+  "nombre": "Frejol Colado (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17380,8 +17428,8 @@
   ]
  },
  {
-  "slug": "geminis",
-  "nombre": "GEMINIS",
+  "slug": "geminis-integracion",
+  "nombre": "GEMINIS (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17428,8 +17476,8 @@
   ]
  },
  {
-  "slug": "guargueros",
-  "nombre": "Guargueros",
+  "slug": "guargueros-integracion",
+  "nombre": "Guargueros (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17516,8 +17564,8 @@
   ]
  },
  {
-  "slug": "hormiguitas",
-  "nombre": "Hormiguitas",
+  "slug": "hormiguitas-integracion",
+  "nombre": "Hormiguitas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -17560,8 +17608,8 @@
   ]
  },
  {
-  "slug": "huancayo",
-  "nombre": "HUANCAYO",
+  "slug": "huancayo-integracion",
+  "nombre": "HUANCAYO (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17597,50 +17645,6 @@
      {
       "slug": "kisei-tsukayama",
       "nombre": "Kisei Tsukayama"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   }
-  ]
- },
- {
-  "slug": "huaral",
-  "nombre": "Huaral",
-  "torneos": 1,
-  "medallas": {
-   "1": 1,
-   "2": 0,
-   "3": 0
-  },
-  "participaciones": [
-   {
-    "torneo": "2023-04-02-torneo-confraternidad-huaral",
-    "nombre_torneo": "Torneo Confraternidad Huaral",
-    "fecha": "2023-04-02",
-    "anio": 2023,
-    "categoria": null,
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
-    "jugadores": [
-     {
-      "slug": "aburto-manuel",
-      "nombre": "Aburto Manuel"
-     },
-     {
-      "slug": "domenico-vasquez",
-      "nombre": "Doménico Vásquez"
-     },
-     {
-      "slug": "masako-awa",
-      "nombre": "Masako Awa"
-     },
-     {
-      "slug": "yoneko-oshiro",
-      "nombre": "Yoneko Oshiro"
-     },
-     {
-      "slug": "luis-terashima",
-      "nombre": "Luis Terashima"
      }
     ],
     "tipo": "Confraternidad/Integración"
@@ -17899,6 +17903,50 @@
   ]
  },
  {
+  "slug": "huaral-integracion",
+  "nombre": "Huaral (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2023-04-02-torneo-confraternidad-huaral",
+    "nombre_torneo": "Torneo Confraternidad Huaral",
+    "fecha": "2023-04-02",
+    "anio": 2023,
+    "categoria": null,
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2023/04/torneo-confraternidad-huaral.html",
+    "jugadores": [
+     {
+      "slug": "aburto-manuel",
+      "nombre": "Aburto Manuel"
+     },
+     {
+      "slug": "domenico-vasquez",
+      "nombre": "Doménico Vásquez"
+     },
+     {
+      "slug": "masako-awa",
+      "nombre": "Masako Awa"
+     },
+     {
+      "slug": "yoneko-oshiro",
+      "nombre": "Yoneko Oshiro"
+     },
+     {
+      "slug": "luis-terashima",
+      "nombre": "Luis Terashima"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
+   }
+  ]
+ },
+ {
   "slug": "ikigai-b",
   "nombre": "Ikigai B",
   "torneos": 1,
@@ -17943,8 +17991,8 @@
   ]
  },
  {
-  "slug": "india",
-  "nombre": "India",
+  "slug": "india-integracion",
+  "nombre": "India (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -17987,8 +18035,8 @@
   ]
  },
  {
-  "slug": "italia",
-  "nombre": "ITALIA",
+  "slug": "italia-integracion",
+  "nombre": "ITALIA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -18079,8 +18127,8 @@
   ]
  },
  {
-  "slug": "jueves-1",
-  "nombre": "Jueves 1",
+  "slug": "jueves-1-integracion",
+  "nombre": "Jueves 1 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -18131,8 +18179,8 @@
   ]
  },
  {
-  "slug": "jueves-a",
-  "nombre": "JUEVES A",
+  "slug": "jueves-a-integracion",
+  "nombre": "JUEVES A (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -18175,8 +18223,8 @@
   ]
  },
  {
-  "slug": "jueves-b",
-  "nombre": "JUEVES B",
+  "slug": "jueves-b-integracion",
+  "nombre": "JUEVES B (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -18219,8 +18267,8 @@
   ]
  },
  {
-  "slug": "jueves-c",
-  "nombre": "JUEVES C",
+  "slug": "jueves-c-integracion",
+  "nombre": "JUEVES C (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 0,
@@ -18295,8 +18343,8 @@
   ]
  },
  {
-  "slug": "jueves-g",
-  "nombre": "Jueves G",
+  "slug": "jueves-g-integracion",
+  "nombre": "Jueves G (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -18383,8 +18431,8 @@
   ]
  },
  {
-  "slug": "kisey-christian",
-  "nombre": "Kisey / Christian",
+  "slug": "kisey-christian-integracion",
+  "nombre": "Kisey / Christian (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -18767,8 +18815,8 @@
   ]
  },
  {
-  "slug": "kyowa",
-  "nombre": "Kyowa",
+  "slug": "kyowa-integracion",
+  "nombre": "Kyowa (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22355,8 +22403,8 @@
   ]
  },
  {
-  "slug": "la-victoria",
-  "nombre": "La Victoria",
+  "slug": "la-victoria-integracion",
+  "nombre": "La Victoria (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22399,8 +22447,8 @@
   ]
  },
  {
-  "slug": "lambayeque",
-  "nombre": "Lambayeque",
+  "slug": "lambayeque-integracion",
+  "nombre": "Lambayeque (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -22443,8 +22491,8 @@
   ]
  },
  {
-  "slug": "lampian",
-  "nombre": "Lampían",
+  "slug": "lampian-integracion",
+  "nombre": "Lampían (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -22487,8 +22535,8 @@
   ]
  },
  {
-  "slug": "las-aguilas",
-  "nombre": "Las Águilas",
+  "slug": "las-aguilas-integracion",
+  "nombre": "Las Águilas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22531,8 +22579,8 @@
   ]
  },
  {
-  "slug": "las-urracas",
-  "nombre": "Las Urracas",
+  "slug": "las-urracas-integracion",
+  "nombre": "Las Urracas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22575,8 +22623,8 @@
   ]
  },
  {
-  "slug": "laurel",
-  "nombre": "LAUREL",
+  "slug": "laurel-integracion",
+  "nombre": "LAUREL (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22621,9 +22669,9 @@
  {
   "slug": "leoncio-prado",
   "nombre": "Leoncio Prado",
-  "torneos": 4,
+  "torneos": 3,
   "medallas": {
-   "1": 2,
+   "1": 1,
    "2": 0,
    "3": 2
   },
@@ -22707,38 +22755,6 @@
      }
     ],
     "tipo": null
-   },
-   {
-    "torneo": "2020-02-16-torneo-confraternidad-aelu",
-    "nombre_torneo": "Torneo Confraternidad AELU",
-    "fecha": "2020-02-16",
-    "anio": 2020,
-    "categoria": "Grupo 1",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
-    "jugadores": [
-     {
-      "slug": "domenico-vasquez",
-      "nombre": "Doménico Vásquez"
-     },
-     {
-      "slug": "zoila-fukuda",
-      "nombre": "Zoila Fukuda"
-     },
-     {
-      "slug": "juana-guima",
-      "nombre": "Juana Guima"
-     },
-     {
-      "slug": "hideko-tamashiro",
-      "nombre": "Hideko Tamashiro"
-     },
-     {
-      "slug": "kisei-tsukayama",
-      "nombre": "Kisei Tsukayama"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
    },
    {
     "torneo": "2014-12-13-iii-torneo-interclubes-aelu-de-gateball",
@@ -22867,8 +22883,52 @@
   ]
  },
  {
-  "slug": "libra",
-  "nombre": "LIBRA",
+  "slug": "leoncio-prado-integracion",
+  "nombre": "Leoncio Prado (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2020-02-16-torneo-confraternidad-aelu",
+    "nombre_torneo": "Torneo Confraternidad AELU",
+    "fecha": "2020-02-16",
+    "anio": 2020,
+    "categoria": "Grupo 1",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
+    "jugadores": [
+     {
+      "slug": "domenico-vasquez",
+      "nombre": "Doménico Vásquez"
+     },
+     {
+      "slug": "zoila-fukuda",
+      "nombre": "Zoila Fukuda"
+     },
+     {
+      "slug": "juana-guima",
+      "nombre": "Juana Guima"
+     },
+     {
+      "slug": "hideko-tamashiro",
+      "nombre": "Hideko Tamashiro"
+     },
+     {
+      "slug": "kisei-tsukayama",
+      "nombre": "Kisei Tsukayama"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
+   }
+  ]
+ },
+ {
+  "slug": "libra-integracion",
+  "nombre": "LIBRA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22915,8 +22975,8 @@
   ]
  },
  {
-  "slug": "lima",
-  "nombre": "LIMA",
+  "slug": "lima-integracion",
+  "nombre": "LIMA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -22959,8 +23019,8 @@
   ]
  },
  {
-  "slug": "lobos",
-  "nombre": "Lobos",
+  "slug": "lobos-integracion",
+  "nombre": "Lobos (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -23003,8 +23063,8 @@
   ]
  },
  {
-  "slug": "loreto",
-  "nombre": "Loreto",
+  "slug": "loreto-integracion",
+  "nombre": "Loreto (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23047,56 +23107,8 @@
   ]
  },
  {
-  "slug": "lunes",
-  "nombre": "Lunes",
-  "torneos": 1,
-  "medallas": {
-   "1": 1,
-   "2": 0,
-   "3": 0
-  },
-  "participaciones": [
-   {
-    "torneo": "2022-08-14-torneo-del-centro-recreacional-ryoichi-jinnai",
-    "nombre_torneo": "Torneo del Centro Recreacional Ryoichi Jinnai",
-    "fecha": "2022-08-14",
-    "anio": 2022,
-    "categoria": "Serie 2",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
-    "jugadores": [
-     {
-      "slug": "cesar-ishiki",
-      "nombre": "César Ishiki"
-     },
-     {
-      "slug": "ana-tamashiro",
-      "nombre": "Ana Tamashiro"
-     },
-     {
-      "slug": "rosa-kishimoto",
-      "nombre": "Rosa Kishimoto"
-     },
-     {
-      "slug": "yamashiro-emilio",
-      "nombre": "Yamashiro Emilio"
-     },
-     {
-      "slug": "masako-awa",
-      "nombre": "Masako Awa"
-     },
-     {
-      "slug": "augusto-kishimoto",
-      "nombre": "Augusto Kishimoto"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   }
-  ]
- },
- {
-  "slug": "lunes-1",
-  "nombre": "Lunes 1",
+  "slug": "lunes-1-integracion",
+  "nombre": "Lunes 1 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23139,8 +23151,8 @@
   ]
  },
  {
-  "slug": "lunes-a",
-  "nombre": "LUNES A",
+  "slug": "lunes-a-integracion",
+  "nombre": "LUNES A (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 1,
@@ -23215,8 +23227,8 @@
   ]
  },
  {
-  "slug": "lunes-b",
-  "nombre": "LUNES B",
+  "slug": "lunes-b-integracion",
+  "nombre": "LUNES B (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23259,8 +23271,56 @@
   ]
  },
  {
-  "slug": "mangos",
-  "nombre": "Mangos",
+  "slug": "lunes-integracion",
+  "nombre": "Lunes (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2022-08-14-torneo-del-centro-recreacional-ryoichi-jinnai",
+    "nombre_torneo": "Torneo del Centro Recreacional Ryoichi Jinnai",
+    "fecha": "2022-08-14",
+    "anio": 2022,
+    "categoria": "Serie 2",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2022/08/torneo-del-centro-recreacional-ryoichi_15.html",
+    "jugadores": [
+     {
+      "slug": "cesar-ishiki",
+      "nombre": "César Ishiki"
+     },
+     {
+      "slug": "ana-tamashiro",
+      "nombre": "Ana Tamashiro"
+     },
+     {
+      "slug": "rosa-kishimoto",
+      "nombre": "Rosa Kishimoto"
+     },
+     {
+      "slug": "yamashiro-emilio",
+      "nombre": "Yamashiro Emilio"
+     },
+     {
+      "slug": "masako-awa",
+      "nombre": "Masako Awa"
+     },
+     {
+      "slug": "augusto-kishimoto",
+      "nombre": "Augusto Kishimoto"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
+   }
+  ]
+ },
+ {
+  "slug": "mangos-integracion",
+  "nombre": "Mangos (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23307,8 +23367,8 @@
   ]
  },
  {
-  "slug": "martes-3",
-  "nombre": "Martes 3",
+  "slug": "martes-3-integracion",
+  "nombre": "Martes 3 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23351,8 +23411,8 @@
   ]
  },
  {
-  "slug": "martes-a",
-  "nombre": "MARTES A",
+  "slug": "martes-a-integracion",
+  "nombre": "MARTES A (Integración)",
   "torneos": 4,
   "medallas": {
    "1": 1,
@@ -23491,8 +23551,8 @@
   ]
  },
  {
-  "slug": "martes-b",
-  "nombre": "Martes B",
+  "slug": "martes-b-integracion",
+  "nombre": "Martes B (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 1,
@@ -23567,8 +23627,8 @@
   ]
  },
  {
-  "slug": "martes-c",
-  "nombre": "Martes C",
+  "slug": "martes-c-integracion",
+  "nombre": "Martes C (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 1,
@@ -23643,8 +23703,8 @@
   ]
  },
  {
-  "slug": "martes-d",
-  "nombre": "MARTES D",
+  "slug": "martes-d-integracion",
+  "nombre": "MARTES D (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -23687,8 +23747,8 @@
   ]
  },
  {
-  "slug": "martes-m",
-  "nombre": "Martes M",
+  "slug": "martes-m-integracion",
+  "nombre": "Martes M (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23731,8 +23791,96 @@
   ]
  },
  {
-  "slug": "miercoles",
-  "nombre": "Miércoles",
+  "slug": "miercoles-b-integracion",
+  "nombre": "MIERCOLES B (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2017-08-11-torneo-centro-jinnai",
+    "nombre_torneo": "Torneo Centro Jinnai",
+    "fecha": "2017-08-11",
+    "anio": 2017,
+    "categoria": "Serie 2",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
+    "jugadores": [
+     {
+      "slug": "cesar-ishiki",
+      "nombre": "César Ishiki"
+     },
+     {
+      "slug": "juan-yoshida",
+      "nombre": "Juan Yoshida"
+     },
+     {
+      "slug": "keka-taira",
+      "nombre": "Keka Taira"
+     },
+     {
+      "slug": "sumiko-guinoza",
+      "nombre": "Sumiko Guinoza"
+     },
+     {
+      "slug": "oshiro-victor",
+      "nombre": "Oshiro Víctor"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
+   }
+  ]
+ },
+ {
+  "slug": "miercoles-c-integracion",
+  "nombre": "Miercoles C (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 0,
+   "3": 1
+  },
+  "participaciones": [
+   {
+    "torneo": "2024-11-21-xxvii-campeonato-interno-amistoso-de-gateball-centro-recreacional-ryoichi-jinnai",
+    "nombre_torneo": "XXVII Campeonato Interno Amistoso de Gateball - Centro Recreacional Ryoichi Jinnai",
+    "fecha": "2024-11-21",
+    "anio": 2024,
+    "categoria": null,
+    "puesto": 3,
+    "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
+    "jugadores": [
+     {
+      "slug": "kimi-salazar",
+      "nombre": "Kimi Salazar"
+     },
+     {
+      "slug": "yoshiko-kanashiro",
+      "nombre": "Yoshiko Kanashiro"
+     },
+     {
+      "slug": "jorge-nakandakari",
+      "nombre": "Jorge Nakandakari"
+     },
+     {
+      "slug": "juan-ganiku",
+      "nombre": "Juan Ganiku"
+     },
+     {
+      "slug": "uehara-nobuko",
+      "nombre": "Uehara Nobuko"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
+   }
+  ]
+ },
+ {
+  "slug": "miercoles-integracion",
+  "nombre": "Miércoles (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23779,96 +23927,8 @@
   ]
  },
  {
-  "slug": "miercoles-b",
-  "nombre": "MIERCOLES B",
-  "torneos": 1,
-  "medallas": {
-   "1": 0,
-   "2": 1,
-   "3": 0
-  },
-  "participaciones": [
-   {
-    "torneo": "2017-08-11-torneo-centro-jinnai",
-    "nombre_torneo": "Torneo Centro Jinnai",
-    "fecha": "2017-08-11",
-    "anio": 2017,
-    "categoria": "Serie 2",
-    "puesto": 2,
-    "url": "https://kantokeando.blogspot.com/2017/08/torneo-centro-jinnai-2017.html",
-    "jugadores": [
-     {
-      "slug": "cesar-ishiki",
-      "nombre": "César Ishiki"
-     },
-     {
-      "slug": "juan-yoshida",
-      "nombre": "Juan Yoshida"
-     },
-     {
-      "slug": "keka-taira",
-      "nombre": "Keka Taira"
-     },
-     {
-      "slug": "sumiko-guinoza",
-      "nombre": "Sumiko Guinoza"
-     },
-     {
-      "slug": "oshiro-victor",
-      "nombre": "Oshiro Víctor"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   }
-  ]
- },
- {
-  "slug": "miercoles-c",
-  "nombre": "Miercoles C",
-  "torneos": 1,
-  "medallas": {
-   "1": 0,
-   "2": 0,
-   "3": 1
-  },
-  "participaciones": [
-   {
-    "torneo": "2024-11-21-xxvii-campeonato-interno-amistoso-de-gateball-centro-recreacional-ryoichi-jinnai",
-    "nombre_torneo": "XXVII Campeonato Interno Amistoso de Gateball - Centro Recreacional Ryoichi Jinnai",
-    "fecha": "2024-11-21",
-    "anio": 2024,
-    "categoria": null,
-    "puesto": 3,
-    "url": "https://kantokeando.blogspot.com/2024/11/xxvii-campeonato-interno-amistoso-de.html",
-    "jugadores": [
-     {
-      "slug": "kimi-salazar",
-      "nombre": "Kimi Salazar"
-     },
-     {
-      "slug": "yoshiko-kanashiro",
-      "nombre": "Yoshiko Kanashiro"
-     },
-     {
-      "slug": "jorge-nakandakari",
-      "nombre": "Jorge Nakandakari"
-     },
-     {
-      "slug": "juan-ganiku",
-      "nombre": "Juan Ganiku"
-     },
-     {
-      "slug": "uehara-nobuko",
-      "nombre": "Uehara Nobuko"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
-   }
-  ]
- },
- {
-  "slug": "miraflores",
-  "nombre": "Miraflores",
+  "slug": "miraflores-integracion",
+  "nombre": "Miraflores (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -23911,8 +23971,8 @@
   ]
  },
  {
-  "slug": "morado",
-  "nombre": "Morado",
+  "slug": "morado-integracion",
+  "nombre": "Morado (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -24003,8 +24063,8 @@
   ]
  },
  {
-  "slug": "muralla-china",
-  "nombre": "Muralla China",
+  "slug": "muralla-china-integracion",
+  "nombre": "Muralla China (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -24047,8 +24107,8 @@
   ]
  },
  {
-  "slug": "murcielagos",
-  "nombre": "Murciélagos",
+  "slug": "murcielagos-integracion",
+  "nombre": "Murciélagos (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -24265,9 +24325,9 @@
  {
   "slug": "negreiros",
   "nombre": "Negreiros",
-  "torneos": 3,
+  "torneos": 2,
   "medallas": {
-   "1": 2,
+   "1": 1,
    "2": 0,
    "3": 1
   },
@@ -24335,38 +24395,6 @@
      }
     ],
     "tipo": null
-   },
-   {
-    "torneo": "2020-02-16-torneo-confraternidad-aelu",
-    "nombre_torneo": "Torneo Confraternidad AELU",
-    "fecha": "2020-02-16",
-    "anio": 2020,
-    "categoria": "Grupo 2",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
-    "jugadores": [
-     {
-      "slug": "ricardo-okuma",
-      "nombre": "Ricardo Okuma"
-     },
-     {
-      "slug": "julia-kaneku",
-      "nombre": "Julia Kaneku"
-     },
-     {
-      "slug": "luisa-tokashiki",
-      "nombre": "Luisa Tokashiki"
-     },
-     {
-      "slug": "rosita-chinen",
-      "nombre": "Rosita Chinen"
-     },
-     {
-      "slug": "namiko-kamiya",
-      "nombre": "Namiko Kamiya"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -24415,6 +24443,50 @@
      }
     ],
     "tipo": null
+   }
+  ]
+ },
+ {
+  "slug": "negreiros-integracion",
+  "nombre": "Negreiros (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2020-02-16-torneo-confraternidad-aelu",
+    "nombre_torneo": "Torneo Confraternidad AELU",
+    "fecha": "2020-02-16",
+    "anio": 2020,
+    "categoria": "Grupo 2",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2020/02/torneo-confraternidad-aelu-resultados.html",
+    "jugadores": [
+     {
+      "slug": "ricardo-okuma",
+      "nombre": "Ricardo Okuma"
+     },
+     {
+      "slug": "julia-kaneku",
+      "nombre": "Julia Kaneku"
+     },
+     {
+      "slug": "luisa-tokashiki",
+      "nombre": "Luisa Tokashiki"
+     },
+     {
+      "slug": "rosita-chinen",
+      "nombre": "Rosita Chinen"
+     },
+     {
+      "slug": "namiko-kamiya",
+      "nombre": "Namiko Kamiya"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -30590,8 +30662,8 @@
   ]
  },
  {
-  "slug": "pacifico",
-  "nombre": "Pacífico",
+  "slug": "pacifico-integracion",
+  "nombre": "Pacífico (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -30634,8 +30706,8 @@
   ]
  },
  {
-  "slug": "pavos",
-  "nombre": "Pavos",
+  "slug": "pavos-integracion",
+  "nombre": "Pavos (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -30680,10 +30752,10 @@
  {
   "slug": "peru",
   "nombre": "Perú",
-  "torneos": 6,
+  "torneos": 4,
   "medallas": {
-   "1": 3,
-   "2": 3,
+   "1": 2,
+   "2": 2,
    "3": 0
   },
   "participaciones": [
@@ -30826,74 +30898,6 @@
      }
     ],
     "tipo": null
-   },
-   {
-    "torneo": "2026-09-06-11-torneo-internacional-memuro",
-    "nombre_torneo": "11° Torneo Internacional Memuro",
-    "fecha": "2026-09-06",
-    "anio": 2026,
-    "categoria": "Master60",
-    "puesto": 2,
-    "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
-    "jugadores": [
-     {
-      "slug": "masa-sakugawa",
-      "nombre": "Masa Sakugawa"
-     },
-     {
-      "slug": "nori-enobi",
-      "nombre": "Nori Enobi"
-     },
-     {
-      "slug": "carlos-matayoshi",
-      "nombre": "Carlos Matayoshi"
-     },
-     {
-      "slug": "nori-barroso",
-      "nombre": "Nori Barroso"
-     },
-     {
-      "slug": "koichi-nakahodo",
-      "nombre": "Koichi Nakahodo"
-     },
-     {
-      "slug": "michu-nakasone",
-      "nombre": "Michu Nakasone"
-     }
-    ],
-    "tipo": "Campeonato Internacional"
-   },
-   {
-    "torneo": "2019-04-14-torneo-confraternidad-aelu",
-    "nombre_torneo": "Torneo Confraternidad AELU ",
-    "fecha": "2019-04-14",
-    "anio": 2019,
-    "categoria": "Grupo 4",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
-    "jugadores": [
-     {
-      "slug": "yoneko-oshiro",
-      "nombre": "Yoneko Oshiro"
-     },
-     {
-      "slug": "francisco-arakaki",
-      "nombre": "Francisco Arakaki"
-     },
-     {
-      "slug": "sayo-ykeda",
-      "nombre": "Sayo Ykeda"
-     },
-     {
-      "slug": "felix-higa",
-      "nombre": "Felix Higa"
-     },
-     {
-      "slug": "luis-nakamatsu",
-      "nombre": "Luis Nakamatsu"
-     }
-    ],
-    "tipo": "Confraternidad/Integración"
    }
   ]
  },
@@ -31454,6 +31458,98 @@
   ]
  },
  {
+  "slug": "peru-integracion",
+  "nombre": "Perú (Integración)",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2019-04-14-torneo-confraternidad-aelu",
+    "nombre_torneo": "Torneo Confraternidad AELU ",
+    "fecha": "2019-04-14",
+    "anio": 2019,
+    "categoria": "Grupo 4",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2019/04/torneo-confraternidad-aelu-2019_17.html",
+    "jugadores": [
+     {
+      "slug": "yoneko-oshiro",
+      "nombre": "Yoneko Oshiro"
+     },
+     {
+      "slug": "francisco-arakaki",
+      "nombre": "Francisco Arakaki"
+     },
+     {
+      "slug": "sayo-ykeda",
+      "nombre": "Sayo Ykeda"
+     },
+     {
+      "slug": "felix-higa",
+      "nombre": "Felix Higa"
+     },
+     {
+      "slug": "luis-nakamatsu",
+      "nombre": "Luis Nakamatsu"
+     }
+    ],
+    "tipo": "Confraternidad/Integración"
+   }
+  ]
+ },
+ {
+  "slug": "peru-master",
+  "nombre": "Perú (Máster)",
+  "torneos": 1,
+  "medallas": {
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2026-09-06-11-torneo-internacional-memuro",
+    "nombre_torneo": "11° Torneo Internacional Memuro",
+    "fecha": "2026-09-06",
+    "anio": 2026,
+    "categoria": "Master60",
+    "puesto": 2,
+    "url": "https://kantokeando.blogspot.com/2026/09/11-torneo-internacional-memuro.html",
+    "jugadores": [
+     {
+      "slug": "masa-sakugawa",
+      "nombre": "Masa Sakugawa"
+     },
+     {
+      "slug": "nori-enobi",
+      "nombre": "Nori Enobi"
+     },
+     {
+      "slug": "carlos-matayoshi",
+      "nombre": "Carlos Matayoshi"
+     },
+     {
+      "slug": "nori-barroso",
+      "nombre": "Nori Barroso"
+     },
+     {
+      "slug": "koichi-nakahodo",
+      "nombre": "Koichi Nakahodo"
+     },
+     {
+      "slug": "michu-nakasone",
+      "nombre": "Michu Nakasone"
+     }
+    ],
+    "tipo": "Campeonato Internacional"
+   }
+  ]
+ },
+ {
   "slug": "peru-okinawa",
   "nombre": "Perú Okinawa",
   "torneos": 1,
@@ -31498,8 +31594,8 @@
   ]
  },
  {
-  "slug": "pinguinos",
-  "nombre": "PINGUINOS",
+  "slug": "pinguinos-integracion",
+  "nombre": "PINGUINOS (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -31542,8 +31638,8 @@
   ]
  },
  {
-  "slug": "piramide-de-giza",
-  "nombre": "Pirámide de Giza",
+  "slug": "piramide-de-giza-integracion",
+  "nombre": "Pirámide de Giza (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -31586,8 +31682,8 @@
   ]
  },
  {
-  "slug": "piura",
-  "nombre": "Piura",
+  "slug": "piura-integracion",
+  "nombre": "Piura (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 2,
@@ -31662,8 +31758,8 @@
   ]
  },
  {
-  "slug": "polonia",
-  "nombre": "POLONIA",
+  "slug": "polonia-integracion",
+  "nombre": "POLONIA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -31706,8 +31802,8 @@
   ]
  },
  {
-  "slug": "pumas",
-  "nombre": "PUMAS",
+  "slug": "pumas-integracion",
+  "nombre": "PUMAS (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -31750,8 +31846,8 @@
   ]
  },
  {
-  "slug": "puno",
-  "nombre": "Puno",
+  "slug": "puno-integracion",
+  "nombre": "Puno (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -31798,8 +31894,8 @@
   ]
  },
  {
-  "slug": "quinua",
-  "nombre": "QUINUA",
+  "slug": "quinua-integracion",
+  "nombre": "QUINUA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -34380,8 +34476,8 @@
   ]
  },
  {
-  "slug": "san-borja",
-  "nombre": "San Borja",
+  "slug": "san-borja-integracion",
+  "nombre": "San Borja (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -34424,8 +34520,8 @@
   ]
  },
  {
-  "slug": "san-isidro",
-  "nombre": "San Isidro",
+  "slug": "san-isidro-integracion",
+  "nombre": "San Isidro (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -34468,8 +34564,8 @@
   ]
  },
  {
-  "slug": "san-luis",
-  "nombre": "San Luis",
+  "slug": "san-luis-integracion",
+  "nombre": "San Luis (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -34512,8 +34608,8 @@
   ]
  },
  {
-  "slug": "san-martin",
-  "nombre": "San Martín",
+  "slug": "san-martin-integracion",
+  "nombre": "San Martín (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -34844,8 +34940,8 @@
   ]
  },
  {
-  "slug": "tres",
-  "nombre": "TRES",
+  "slug": "tres-integracion",
+  "nombre": "TRES (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -34980,8 +35076,8 @@
   ]
  },
  {
-  "slug": "urracas",
-  "nombre": "Urracas",
+  "slug": "urracas-integracion",
+  "nombre": "Urracas (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -35392,8 +35488,8 @@
   ]
  },
  {
-  "slug": "viernes-1",
-  "nombre": "Viernes 1",
+  "slug": "viernes-1-integracion",
+  "nombre": "Viernes 1 (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -35436,8 +35532,8 @@
   ]
  },
  {
-  "slug": "viernes-a",
-  "nombre": "VIERNES A",
+  "slug": "viernes-a-integracion",
+  "nombre": "VIERNES A (Integración)",
   "torneos": 3,
   "medallas": {
    "1": 1,
@@ -35544,8 +35640,8 @@
   ]
  },
  {
-  "slug": "viernes-b",
-  "nombre": "Viernes B",
+  "slug": "viernes-b-integracion",
+  "nombre": "Viernes B (Integración)",
   "torneos": 2,
   "medallas": {
    "1": 0,
@@ -35620,8 +35716,8 @@
   ]
  },
  {
-  "slug": "viernes-c",
-  "nombre": "Viernes C",
+  "slug": "viernes-c-integracion",
+  "nombre": "Viernes C (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -35664,8 +35760,8 @@
   ]
  },
  {
-  "slug": "viernes-d",
-  "nombre": "Viernes D",
+  "slug": "viernes-d-integracion",
+  "nombre": "Viernes D (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -35712,8 +35808,8 @@
   ]
  },
  {
-  "slug": "viernes-e",
-  "nombre": "VIERNES E",
+  "slug": "viernes-e-integracion",
+  "nombre": "VIERNES E (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -35756,8 +35852,8 @@
   ]
  },
  {
-  "slug": "viernes-f",
-  "nombre": "VIERNES F",
+  "slug": "viernes-f-integracion",
+  "nombre": "VIERNES F (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 0,
@@ -35800,8 +35896,8 @@
   ]
  },
  {
-  "slug": "viernes-h",
-  "nombre": "Viernes H",
+  "slug": "viernes-h-integracion",
+  "nombre": "Viernes H (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,
@@ -36216,8 +36312,8 @@
   ]
  },
  {
-  "slug": "yuca",
-  "nombre": "YUCA",
+  "slug": "yuca-integracion",
+  "nombre": "YUCA (Integración)",
   "torneos": 1,
   "medallas": {
    "1": 1,

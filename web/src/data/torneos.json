@@ -62,8 +62,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "hormiguitas",
-     "nombre": "Hormiguitas"
+     "slug": "hormiguitas-integracion",
+     "nombre": "Hormiguitas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -93,8 +93,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "lobos",
-     "nombre": "Lobos"
+     "slug": "lobos-integracion",
+     "nombre": "Lobos (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -137,8 +137,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "mangos",
-     "nombre": "Mangos"
+     "slug": "mangos-integracion",
+     "nombre": "Mangos (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -172,8 +172,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "cebollas",
-     "nombre": "Cebollas"
+     "slug": "cebollas-integracion",
+     "nombre": "Cebollas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3792,8 +3792,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "polonia",
-     "nombre": "POLONIA"
+     "slug": "polonia-integracion",
+     "nombre": "POLONIA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3823,8 +3823,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "francia",
-     "nombre": "FRANCIA"
+     "slug": "francia-integracion",
+     "nombre": "FRANCIA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3854,8 +3854,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "espana",
-     "nombre": "ESPAÑA"
+     "slug": "espana-integracion",
+     "nombre": "ESPAÑA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3889,8 +3889,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "italia",
-     "nombre": "ITALIA"
+     "slug": "italia-integracion",
+     "nombre": "ITALIA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3933,8 +3933,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "comas",
-     "nombre": "Comas"
+     "slug": "comas-integracion",
+     "nombre": "Comas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3964,8 +3964,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "miraflores",
-     "nombre": "Miraflores"
+     "slug": "miraflores-integracion",
+     "nombre": "Miraflores (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -3995,8 +3995,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "san-borja",
-     "nombre": "San Borja"
+     "slug": "san-borja-integracion",
+     "nombre": "San Borja (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -4026,8 +4026,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "san-isidro",
-     "nombre": "San Isidro"
+     "slug": "san-isidro-integracion",
+     "nombre": "San Isidro (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -4486,8 +4486,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "equipo-7",
-     "nombre": "Equipo 7"
+     "slug": "equipo-7-integracion",
+     "nombre": "Equipo 7 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -4521,8 +4521,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "equipo-2",
-     "nombre": "Equipo 2"
+     "slug": "equipo-2-integracion",
+     "nombre": "Equipo 2 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -4552,8 +4552,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "equipo-10",
-     "nombre": "Equipo 10"
+     "slug": "equipo-10-integracion",
+     "nombre": "Equipo 10 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -5802,8 +5802,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "las-aguilas",
-     "nombre": "Las Águilas"
+     "slug": "las-aguilas-integracion",
+     "nombre": "Las Águilas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -5833,8 +5833,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "las-urracas",
-     "nombre": "Las Urracas"
+     "slug": "las-urracas-integracion",
+     "nombre": "Las Urracas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10065,8 +10065,8 @@
     "categoria": "Serie 2",
     "puesto": 3,
     "equipo": {
-     "slug": "jueves-a",
-     "nombre": "JUEVES A"
+     "slug": "jueves-a-integracion",
+     "nombre": "JUEVES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10096,8 +10096,8 @@
     "categoria": "Serie 2",
     "puesto": 3,
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10127,8 +10127,8 @@
     "categoria": "Serie 2",
     "puesto": 2,
     "equipo": {
-     "slug": "miercoles-b",
-     "nombre": "MIERCOLES B"
+     "slug": "miercoles-b-integracion",
+     "nombre": "MIERCOLES B (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10158,8 +10158,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "martes-d",
-     "nombre": "MARTES D"
+     "slug": "martes-d-integracion",
+     "nombre": "MARTES D (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10189,8 +10189,8 @@
     "categoria": "Serie 1",
     "puesto": 3,
     "equipo": {
-     "slug": "viernes-f",
-     "nombre": "VIERNES F"
+     "slug": "viernes-f-integracion",
+     "nombre": "VIERNES F (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10220,8 +10220,8 @@
     "categoria": "Serie 1",
     "puesto": 3,
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10251,8 +10251,8 @@
     "categoria": "Serie 1",
     "puesto": 2,
     "equipo": {
-     "slug": "viernes-e",
-     "nombre": "VIERNES E"
+     "slug": "viernes-e-integracion",
+     "nombre": "VIERNES E (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -10282,8 +10282,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11309,8 +11309,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "pavos",
-     "nombre": "Pavos"
+     "slug": "pavos-integracion",
+     "nombre": "Pavos (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11340,8 +11340,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "abejas",
-     "nombre": "Abejas"
+     "slug": "abejas-integracion",
+     "nombre": "Abejas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11371,8 +11371,8 @@
     "categoria": "Grupo 3",
     "puesto": 1,
     "equipo": {
-     "slug": "comadrejas",
-     "nombre": "Comadrejas"
+     "slug": "comadrejas-integracion",
+     "nombre": "Comadrejas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11402,8 +11402,8 @@
     "categoria": "Grupo 4",
     "puesto": 1,
     "equipo": {
-     "slug": "urracas",
-     "nombre": "Urracas"
+     "slug": "urracas-integracion",
+     "nombre": "Urracas (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11433,8 +11433,8 @@
     "categoria": "Grupo 5",
     "puesto": 1,
     "equipo": {
-     "slug": "cocodrilos",
-     "nombre": "Cocodrilos"
+     "slug": "cocodrilos-integracion",
+     "nombre": "Cocodrilos (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11829,8 +11829,8 @@
     "categoria": "Serie 2",
     "puesto": 2,
     "equipo": {
-     "slug": "aelu-9",
-     "nombre": "AELU 9"
+     "slug": "aelu-9-integracion",
+     "nombre": "AELU 9 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11860,8 +11860,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "aelu-23",
-     "nombre": "AELU 23"
+     "slug": "aelu-23-integracion",
+     "nombre": "AELU 23 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11891,8 +11891,8 @@
     "categoria": "Serie 1",
     "puesto": 2,
     "equipo": {
-     "slug": "aelu-1",
-     "nombre": "AELU 1"
+     "slug": "aelu-1-integracion",
+     "nombre": "AELU 1 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -11926,8 +11926,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "aelu-12",
-     "nombre": "AELU 12"
+     "slug": "aelu-12-integracion",
+     "nombre": "AELU 12 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -14617,8 +14617,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "martes-3",
-     "nombre": "Martes 3"
+     "slug": "martes-3-integracion",
+     "nombre": "Martes 3 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -14648,8 +14648,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "jueves-1",
-     "nombre": "Jueves 1"
+     "slug": "jueves-1-integracion",
+     "nombre": "Jueves 1 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -14687,8 +14687,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "lunes-1",
-     "nombre": "Lunes 1"
+     "slug": "lunes-1-integracion",
+     "nombre": "Lunes 1 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -14718,8 +14718,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "viernes-1",
-     "nombre": "Viernes 1"
+     "slug": "viernes-1-integracion",
+     "nombre": "Viernes 1 (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -15427,8 +15427,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "bolivia",
-     "nombre": "Bolivia"
+     "slug": "bolivia-integracion",
+     "nombre": "Bolivia (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -15458,8 +15458,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "argentina",
-     "nombre": "Argentina"
+     "slug": "argentina-integracion",
+     "nombre": "Argentina (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -15489,8 +15489,8 @@
     "categoria": "Grupo 3",
     "puesto": 1,
     "equipo": {
-     "slug": "india",
-     "nombre": "India"
+     "slug": "india-integracion",
+     "nombre": "India (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -15520,8 +15520,8 @@
     "categoria": "Grupo 4",
     "puesto": 1,
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-integracion",
+     "nombre": "Perú (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18518,8 +18518,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18549,8 +18549,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "cajamarca",
-     "nombre": "Cajamarca"
+     "slug": "cajamarca-integracion",
+     "nombre": "Cajamarca (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18580,8 +18580,8 @@
     "categoria": "Grupo 3",
     "puesto": 1,
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18611,8 +18611,8 @@
     "categoria": "Grupo 4",
     "puesto": 1,
     "equipo": {
-     "slug": "ancash",
-     "nombre": "Ancash"
+     "slug": "ancash-integracion",
+     "nombre": "Ancash (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18655,8 +18655,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "leoncio-prado",
-     "nombre": "Leoncio Prado"
+     "slug": "leoncio-prado-integracion",
+     "nombre": "Leoncio Prado (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18686,8 +18686,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "negreiros",
-     "nombre": "Negreiros"
+     "slug": "negreiros-integracion",
+     "nombre": "Negreiros (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18717,8 +18717,8 @@
     "categoria": "Grupo 3",
     "puesto": 1,
     "equipo": {
-     "slug": "kyowa",
-     "nombre": "Kyowa"
+     "slug": "kyowa-integracion",
+     "nombre": "Kyowa (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18748,8 +18748,8 @@
     "categoria": "Grupo 4",
     "puesto": 1,
     "equipo": {
-     "slug": "pacifico",
-     "nombre": "Pacífico"
+     "slug": "pacifico-integracion",
+     "nombre": "Pacífico (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18792,8 +18792,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "lima",
-     "nombre": "LIMA"
+     "slug": "lima-integracion",
+     "nombre": "LIMA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18823,8 +18823,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "piura",
-     "nombre": "Piura"
+     "slug": "piura-integracion",
+     "nombre": "Piura (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18854,8 +18854,8 @@
     "categoria": "Grupo 3",
     "puesto": 1,
     "equipo": {
-     "slug": "huancayo",
-     "nombre": "HUANCAYO"
+     "slug": "huancayo-integracion",
+     "nombre": "HUANCAYO (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18898,8 +18898,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "pumas",
-     "nombre": "PUMAS"
+     "slug": "pumas-integracion",
+     "nombre": "PUMAS (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18929,8 +18929,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "pinguinos",
-     "nombre": "PINGUINOS"
+     "slug": "pinguinos-integracion",
+     "nombre": "PINGUINOS (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -18973,8 +18973,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "la-victoria",
-     "nombre": "La Victoria"
+     "slug": "la-victoria-integracion",
+     "nombre": "La Victoria (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -19004,8 +19004,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "san-luis",
-     "nombre": "San Luis"
+     "slug": "san-luis-integracion",
+     "nombre": "San Luis (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -19048,8 +19048,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "cuervos",
-     "nombre": "Cuervos"
+     "slug": "cuervos-integracion",
+     "nombre": "Cuervos (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -19083,8 +19083,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "murcielagos",
-     "nombre": "Murciélagos"
+     "slug": "murcielagos-integracion",
+     "nombre": "Murciélagos (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -19553,8 +19553,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "morado",
-     "nombre": "Morado"
+     "slug": "morado-integracion",
+     "nombre": "Morado (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -19588,8 +19588,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "azul",
-     "nombre": "Azul"
+     "slug": "azul-integracion",
+     "nombre": "Azul (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20353,8 +20353,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "frejol-colado",
-     "nombre": "Frejol Colado"
+     "slug": "frejol-colado-integracion",
+     "nombre": "Frejol Colado (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20384,8 +20384,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "guargueros",
-     "nombre": "Guargueros"
+     "slug": "guargueros-integracion",
+     "nombre": "Guargueros (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20643,8 +20643,8 @@
     "categoria": "Serie 2",
     "puesto": 3,
     "equipo": {
-     "slug": "miercoles",
-     "nombre": "Miércoles"
+     "slug": "miercoles-integracion",
+     "nombre": "Miércoles (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20678,8 +20678,8 @@
     "categoria": "Serie 2",
     "puesto": 3,
     "equipo": {
-     "slug": "viernes-d",
-     "nombre": "Viernes D"
+     "slug": "viernes-d-integracion",
+     "nombre": "Viernes D (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20713,8 +20713,8 @@
     "categoria": "Serie 2",
     "puesto": 2,
     "equipo": {
-     "slug": "viernes-c",
-     "nombre": "Viernes C"
+     "slug": "viernes-c-integracion",
+     "nombre": "Viernes C (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20744,8 +20744,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "lunes",
-     "nombre": "Lunes"
+     "slug": "lunes-integracion",
+     "nombre": "Lunes (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20779,8 +20779,8 @@
     "categoria": "Serie 1",
     "puesto": 2,
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -20810,8 +20810,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -22853,8 +22853,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "lampian",
-     "nombre": "Lampían"
+     "slug": "lampian-integracion",
+     "nombre": "Lampían (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -22884,8 +22884,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "huaral",
-     "nombre": "Huaral"
+     "slug": "huaral-integracion",
+     "nombre": "Huaral (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -22928,8 +22928,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "geminis",
-     "nombre": "GEMINIS"
+     "slug": "geminis-integracion",
+     "nombre": "GEMINIS (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -22963,8 +22963,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "libra",
-     "nombre": "LIBRA"
+     "slug": "libra-integracion",
+     "nombre": "LIBRA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -22998,8 +22998,8 @@
     "categoria": "Grupo 3",
     "puesto": 1,
     "equipo": {
-     "slug": "capricornio",
-     "nombre": "CAPRICORNIO"
+     "slug": "capricornio-integracion",
+     "nombre": "CAPRICORNIO (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -23961,8 +23961,8 @@
     "categoria": "Serie 2",
     "puesto": 3,
     "equipo": {
-     "slug": "viernes-a",
-     "nombre": "VIERNES A"
+     "slug": "viernes-a-integracion",
+     "nombre": "VIERNES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -23992,8 +23992,8 @@
     "categoria": "Serie 2",
     "puesto": 3,
     "equipo": {
-     "slug": "jueves-c",
-     "nombre": "JUEVES C"
+     "slug": "jueves-c-integracion",
+     "nombre": "JUEVES C (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -24023,8 +24023,8 @@
     "categoria": "Serie 2",
     "puesto": 2,
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -24054,8 +24054,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -24085,8 +24085,8 @@
     "categoria": "Serie 1",
     "puesto": 2,
     "equipo": {
-     "slug": "lunes-b",
-     "nombre": "LUNES B"
+     "slug": "lunes-b-integracion",
+     "nombre": "LUNES B (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -24116,8 +24116,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -25573,8 +25573,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "quinua",
-     "nombre": "QUINUA"
+     "slug": "quinua-integracion",
+     "nombre": "QUINUA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -25608,8 +25608,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "yuca",
-     "nombre": "YUCA"
+     "slug": "yuca-integracion",
+     "nombre": "YUCA (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -25643,8 +25643,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "laurel",
-     "nombre": "LAUREL"
+     "slug": "laurel-integracion",
+     "nombre": "LAUREL (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -27160,8 +27160,8 @@
     "categoria": "Serie 2",
     "puesto": 1,
     "equipo": {
-     "slug": "san-martin",
-     "nombre": "San Martín"
+     "slug": "san-martin-integracion",
+     "nombre": "San Martín (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -27191,8 +27191,8 @@
     "categoria": "Serie 1",
     "puesto": 1,
     "equipo": {
-     "slug": "puno",
-     "nombre": "Puno"
+     "slug": "puno-integracion",
+     "nombre": "Puno (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -27226,8 +27226,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "loreto",
-     "nombre": "Loreto"
+     "slug": "loreto-integracion",
+     "nombre": "Loreto (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -28687,8 +28687,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "miercoles-c",
-     "nombre": "Miercoles C"
+     "slug": "miercoles-c-integracion",
+     "nombre": "Miercoles C (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -28718,8 +28718,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "martes-m",
-     "nombre": "Martes M"
+     "slug": "martes-m-integracion",
+     "nombre": "Martes M (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -28749,8 +28749,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "jueves-g",
-     "nombre": "Jueves G"
+     "slug": "jueves-g-integracion",
+     "nombre": "Jueves G (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -28780,8 +28780,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "viernes-h",
-     "nombre": "Viernes H"
+     "slug": "viernes-h-integracion",
+     "nombre": "Viernes H (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -32047,8 +32047,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -32078,8 +32078,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -32109,8 +32109,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "lunes-a",
-     "nombre": "LUNES A"
+     "slug": "lunes-a-integracion",
+     "nombre": "LUNES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -32140,8 +32140,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "jueves-b",
-     "nombre": "JUEVES B"
+     "slug": "jueves-b-integracion",
+     "nombre": "JUEVES B (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -32828,8 +32828,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "tres",
-     "nombre": "TRES"
+     "slug": "tres-integracion",
+     "nombre": "TRES (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -32859,8 +32859,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "diez",
-     "nombre": "DIEZ"
+     "slug": "diez-integracion",
+     "nombre": "DIEZ (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -33700,8 +33700,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "bryan",
-     "nombre": "Bryan"
+     "slug": "bryan-integracion",
+     "nombre": "Bryan (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -33731,8 +33731,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "kisey-christian",
-     "nombre": "Kisey / Christian"
+     "slug": "kisey-christian-integracion",
+     "nombre": "Kisey / Christian (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -34850,8 +34850,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "lambayeque",
-     "nombre": "Lambayeque"
+     "slug": "lambayeque-integracion",
+     "nombre": "Lambayeque (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -34881,8 +34881,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "arequipa",
-     "nombre": "Arequipa"
+     "slug": "arequipa-integracion",
+     "nombre": "Arequipa (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -35448,8 +35448,8 @@
     "categoria": "Master60",
     "puesto": 2,
     "equipo": {
-     "slug": "peru",
-     "nombre": "Perú"
+     "slug": "peru-master",
+     "nombre": "Perú (Máster)"
     },
     "extranjero": false,
     "jugadores": [
@@ -35496,8 +35496,8 @@
     "categoria": "Grupo 1",
     "puesto": 1,
     "equipo": {
-     "slug": "muralla-china",
-     "nombre": "Muralla China"
+     "slug": "muralla-china-integracion",
+     "nombre": "Muralla China (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -35527,8 +35527,8 @@
     "categoria": "Grupo 2",
     "puesto": 1,
     "equipo": {
-     "slug": "piramide-de-giza",
-     "nombre": "Pirámide de Giza"
+     "slug": "piramide-de-giza-integracion",
+     "nombre": "Pirámide de Giza (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -35931,8 +35931,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "viernes-b",
-     "nombre": "Viernes B"
+     "slug": "viernes-b-integracion",
+     "nombre": "Viernes B (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -35962,8 +35962,8 @@
     "categoria": null,
     "puesto": 3,
     "equipo": {
-     "slug": "martes-a",
-     "nombre": "MARTES A"
+     "slug": "martes-a-integracion",
+     "nombre": "MARTES A (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -35993,8 +35993,8 @@
     "categoria": null,
     "puesto": 2,
     "equipo": {
-     "slug": "martes-c",
-     "nombre": "Martes C"
+     "slug": "martes-c-integracion",
+     "nombre": "Martes C (Integración)"
     },
     "extranjero": false,
     "jugadores": [
@@ -36024,8 +36024,8 @@
     "categoria": null,
     "puesto": 1,
     "equipo": {
-     "slug": "martes-b",
-     "nombre": "Martes B"
+     "slug": "martes-b-integracion",
+     "nombre": "Martes B (Integración)"
     },
     "extranjero": false,
     "jugadores": [

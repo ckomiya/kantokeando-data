@@ -18523,50 +18523,6 @@
   ]
  },
  {
-  "slug": "kizuna",
-  "nombre": "KIZUNA",
-  "torneos": 1,
-  "medallas": {
-   "1": 1,
-   "2": 0,
-   "3": 0
-  },
-  "participaciones": [
-   {
-    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
-    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
-    "fecha": "2026-11-18",
-    "anio": 2026,
-    "categoria": "Tercera",
-    "puesto": 1,
-    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
-    "jugadores": [
-     {
-      "slug": "rocio-valenzuela",
-      "nombre": "Rocío Valenzuela"
-     },
-     {
-      "slug": "aiko-tamashiro",
-      "nombre": "Aiko Tamashiro"
-     },
-     {
-      "slug": "christian-gonzales",
-      "nombre": "Christian Gonzales"
-     },
-     {
-      "slug": "tamara-vivas",
-      "nombre": "Tamara Vivas"
-     },
-     {
-      "slug": "edda-huancas",
-      "nombre": "Edda Huancas"
-     }
-    ],
-    "tipo": null
-   }
-  ]
- },
- {
   "slug": "konomi",
   "nombre": "Konomi",
   "torneos": 6,
@@ -31447,6 +31403,50 @@
      {
       "slug": "yara-juan",
       "nombre": "Yara Juan"
+     }
+    ],
+    "tipo": null
+   }
+  ]
+ },
+ {
+  "slug": "peru-hachi",
+  "nombre": "Perú Hachi",
+  "torneos": 1,
+  "medallas": {
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "participaciones": [
+   {
+    "torneo": "2026-11-18-2do-torneo-de-gateball-copa-kyodai",
+    "nombre_torneo": "2do Torneo de Gateball Copa Kyodai",
+    "fecha": "2026-11-18",
+    "anio": 2026,
+    "categoria": "Tercera",
+    "puesto": 1,
+    "url": "https://kantokeando.blogspot.com/2026/12/2do-torneo-de-gateball-copa-kyodai.html",
+    "jugadores": [
+     {
+      "slug": "rocio-valenzuela",
+      "nombre": "Rocío Valenzuela"
+     },
+     {
+      "slug": "aiko-tamashiro",
+      "nombre": "Aiko Tamashiro"
+     },
+     {
+      "slug": "christian-gonzales",
+      "nombre": "Christian Gonzales"
+     },
+     {
+      "slug": "tamara-vivas",
+      "nombre": "Tamara Vivas"
+     },
+     {
+      "slug": "edda-huancas",
+      "nombre": "Edda Huancas"
      }
     ],
     "tipo": null

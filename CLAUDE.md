@@ -145,6 +145,11 @@ con datos recopilados manualmente del blog kantokeando.blogspot.com (2014–2026
     de 1100 a 1399 y solo el ícono rojo de 900 a 1099), en el pie y en una banda delgada de la portada
     (TarjetaJuego.astro; es la vía visible en celular). No va en la barra móvil (TabBar). Sin etiqueta "Nuevo",
     por decisión del usuario.
+  - Enlaces de interés (EnlacesInteres.astro, portada, antes de "Sobre los datos"): blog Kantokeando (banner
+    completo, por decisión del usuario), Asociación Perú Gateball (gateball.org.pe) y la página de Facebook
+    "Gateballpe" (academia gratuita en AELU; logo gateballpe.webp, recortado del JPG que dio el usuario). Logos optimizados en
+    web/public/enlaces/ (apg.webp, kantokeando.webp); el de APG tiene letras blancas y fondo transparente, por eso va
+    sobre un recuadro oscuro. Son logos de terceros: incluir a APG en la autorización pendiente (3b).
   - Cabecera de escritorio (Header.astro, ThemeToggle.astro): con 8 elementos (logo, 7 enlaces, NaNa-ban, Tema) el
     espacio se reparte por tramos (900–999, 1000–1099, 1100–1399, 1400+; "Tema" sin texto de 900 a 1199) y se
     verificó sin desborde de 900 a 2200 px. NO hay buscador en la cabecera (no cabía dentro de la caja de 1280 px y
@@ -210,6 +215,19 @@ con datos recopilados manualmente del blog kantokeando.blogspot.com (2014–2026
      Setsuko" es la misma persona que "Setchan Tsukazan"? ¿"Setchan Ganiku" es "Sechan"/"Setsuko
      Ganiku" (ya unidas)? ¿"Shimabuko Margarita" (fila 126 del Excel) debe ser
      "Shimabukuro"? ¿"Negreiros A" es otro equipo? (hoy se tratan como distintos).
+
+## Portada: carrusel de avisos y video temporal
+- Contenido editable en web/src/lib/avisos.ts: AVISOS (imagen en web/public/avisos/, alt con el texto completo de la
+  imagen, href opcional, hasta opcional) y VIDEO_TEMPORAL (id de YouTube, título, descripción, hasta). Quitar un aviso =
+  borrar su entrada; con uno solo se ocultan flechas y puntos. Lo vencido (`hasta`, ISO con -05:00; vigente() en datos.ts)
+  se oculta en el build y otra vez en el navegador. Hoy: "Aprende gateball" (enlaza a WhatsApp 999078274) y Panamericano
+  2027 (hasta 2027-02-14); video QysGoPI_Rjs hasta 2027-02-14.
+- CarruselAvisos.astro va arriba del hero. Avanza solo cada 8 s (data-intervalo; los avisos llevan texto que leer) con botón
+  "Pausar/Reanudar" (WCAG 2.2.2, público mayor); se detiene con mouse encima, foco, toque o pestaña oculta; no avanza solo con
+  "reducir movimiento" ni con un solo aviso; una acción manual reinicia la cuenta. Además scroll-snap, flechas, puntos y teclado; 16:9 (el recorte 21:9 cortaba la dirección del Panamericano), máx. 960 px en escritorio. VideoTemporal.astro va
+  entre la banda NaNa-ban y "Por año": miniatura que al clic se convierte en el reproductor youtube-nocookie; sin JS es un
+  enlace a YouTube.
+- Imágenes: optimizar antes de copiar (WebP ~1600-1800 px, sRGB; el original del Panamericano era CMYK, 5,4 MB el de Aprende).
 
 ## Videos (canales de YouTube)
 - Página /videos/ (videos.astro + ListaVideos.astro): tarjetas de TODOS los videos de 3 canales, más recientes primero:

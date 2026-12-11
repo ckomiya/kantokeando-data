@@ -61,5 +61,23 @@
   "inicio": null,
   "fin": null,
   "observacion": null
+ },
+ {
+  "fecha": "2027-02-13",
+  "nombre": "III Panamericano de Gateball (Día 1)",
+  "lugar": "Estadio AELU",
+  "horario": "Todo el día",
+  "inicio": null,
+  "fin": null,
+  "observacion": null
+ },
+ {
+  "fecha": "2027-02-14",
+  "nombre": "III Panamericano de Gateball (Día 2)",
+  "lugar": "Estadio AELU",
+  "horario": "Todo el día",
+  "inicio": null,
+  "fin": null,
+  "observacion": null
  }
 ]

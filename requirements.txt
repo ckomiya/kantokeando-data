@@ -4,3 +4,4 @@ rapidfuzz>=3.14
 sqlalchemy>=2.1
 psycopg[binary]>=3.3
 python-dotenv>=1.0
+yt-dlp>=2026.1

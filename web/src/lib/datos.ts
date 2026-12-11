@@ -6,6 +6,7 @@ import equiposJson from '../data/equipos.json';
 import resumenJson from '../data/resumen.json';
 import posicionesJson from '../data/posiciones.json';
 import cronogramaJson from '../data/cronograma.json';
+import videosJson from '../data/videos.json';
 
 export type Ref = { slug: string; nombre: string };
 /** Jugador en un podio. Los extranjeros no tienen ficha: slug null. */
@@ -508,3 +509,13 @@ export function agruparPorAnio<T extends { anio: number }>(parts: T[]): { anio: 
   }
   return grupos;
 }
+
+// --- videos de YouTube (scripts/videos_youtube.py) ------------------------------
+export interface VideoYoutube { id: string; titulo: string; fecha: string; canal: string }
+export const videos = videosJson as unknown as VideoYoutube[];
+/** Canales de los videos: nombre que se muestra y dirección del canal (el orden es el de la página). */
+export const CANALES_VIDEOS = [
+  { nombre: 'Aikokai - Perú Gateball', url: 'https://www.youtube.com/@aikokai-perugateball303' },
+  { nombre: 'Gateball Perú', url: 'https://www.youtube.com/@breciasalcedo' },
+  { nombre: 'Asociación Perú Gateball', url: 'https://www.youtube.com/@Asociaci%C3%B3nPer%C3%BAGateball' },
+];

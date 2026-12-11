@@ -1,0 +1,286 @@
+---
+// Lista de videos de YouTube: buscador con autocompletado, filtro por canal, paginación y visor.
+// Todo se arma en el build; el script solo filtra, pagina y abre el visor. Sin JavaScript se ve la
+// lista completa y cada tarjeta es un enlace normal a YouTube.
+import { videos, CANALES_VIDEOS } from '../lib/datos';
+
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+function fechaLarga(f: string) {
+  const [a, m, d] = f.split('-').map(Number);
+  return `${d} ${MESES[m - 1]} ${a}`;
+}
+const norm = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+---
+<section class="vid" data-videos data-por-pagina="12" aria-label="Lista de videos">
+  <div class="vid-barra">
+    <div class="vid-buscar">
+      <label for="vid-q" class="label-up">Buscar un video</label>
+      <input id="vid-q" type="search" placeholder="Escribe parte del título…" autocomplete="off"
+        role="combobox" aria-expanded="false" aria-controls="vid-sug" aria-autocomplete="list" data-q />
+      <ul id="vid-sug" class="vid-sug" role="listbox" hidden data-sug></ul>
+    </div>
+    <div class="vid-canales" role="group" aria-label="Filtrar por canal">
+      <button type="button" class="chip is-on" aria-pressed="true" data-canal="">Todos</button>
+      {CANALES_VIDEOS.map((c) => (
+        <button type="button" class="chip" aria-pressed="false" data-canal={c.nombre}>{c.nombre}</button>
+      ))}
+    </div>
+  </div>
+
+  <p class="vid-estado muted" role="status" aria-live="polite" data-estado></p>
+
+  <ul class="vid-grilla">
+    {videos.map((v) => (
+      <li data-video data-t={norm(v.titulo)} data-canal={v.canal}>
+        <a class="vid-card" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noopener"
+          data-id={v.id} data-titulo={v.titulo}>
+          <span class="vid-img">
+            <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" />
+            <span class="vid-play" aria-hidden="true">▶</span>
+          </span>
+          <span class="vid-info">
+            <span class="vid-titulo">{v.titulo}</span>
+            <span class="vid-meta muted">{v.canal} · <time datetime={v.fecha}>{fechaLarga(v.fecha)}</time></span>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <nav class="vid-pag" aria-label="Páginas de videos" data-pag></nav>
+
+  <dialog class="vid-visor" aria-label="Reproductor de video" data-visor>
+    <div class="vid-visor-cab">
+      <p class="vid-visor-titulo" data-visor-titulo></p>
+      <button type="button" class="chip" data-cerrar>Cerrar ✕</button>
+    </div>
+    <div class="vid-marco" data-marco></div>
+    <a class="btn btn--ghost vid-yt" href="#" target="_blank" rel="noopener" data-yt>Ver en YouTube ↗<span class="sr-only"> (se abre en otra pestaña)</span></a>
+  </dialog>
+</section>
+
+<style>
+  .vid-barra { display: grid; gap: 16px; margin-bottom: 14px; }
+  .vid-buscar { position: relative; max-width: 640px; }
+  .vid-buscar label { display: block; margin-bottom: 6px; }
+  .vid-buscar input {
+    width: 100%; min-height: 52px; padding: 0 16px; font: inherit; font-size: 18px; color: var(--ink);
+    background: var(--field); border: 1.5px solid var(--line-strong); border-radius: 12px;
+  }
+  .vid-sug {
+    position: absolute; z-index: 20; left: 0; right: 0; top: 100%; margin: 6px 0 0; padding: 6px; list-style: none;
+    background: var(--surface); border: 1.5px solid var(--line-strong); border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .18);
+  }
+  .vid-sug li { padding: 12px 12px; border-radius: 8px; cursor: pointer; font-size: 16px; line-height: 1.3; }
+  .vid-sug li[aria-selected='true'], .vid-sug li:hover { background: var(--hover); }
+  .vid-canales { display: flex; flex-wrap: wrap; gap: 10px; }
+  .vid-estado { min-height: 24px; margin: 0 0 14px; font-size: 16px; }
+  .vid-grilla { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; grid-template-columns: 1fr; }
+  .vid-grilla li[hidden] { display: none; }
+  .vid-card {
+    display: flex; flex-direction: column; height: 100%; overflow: hidden; text-decoration: none; color: var(--ink);
+    background: var(--surface); border: 1.5px solid var(--line-strong); border-radius: 12px;
+  }
+  .vid-card:hover { border-color: var(--ink); color: var(--ink); }
+  .vid-img { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--line); }
+  .vid-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vid-play {
+    position: absolute; right: 12px; bottom: 12px; width: 44px; height: 44px; display: grid; place-items: center;
+    border-radius: 50%; background: rgba(0, 0, 0, .75); color: #fff; font-size: 18px; padding-left: 3px;
+  }
+  .vid-info { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px 16px; }
+  .vid-titulo { font-size: 18px; font-weight: 700; line-height: 1.3; }
+  .vid-meta { font-size: 15px; }
+  .vid-pag { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 28px; }
+  .vid-pag .chip { min-width: 44px; justify-content: center; }
+  .vid-pag .chip[disabled] { opacity: .45; cursor: default; }
+  .vid-pag .chip[aria-current='page'] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .vid-pag .puntos { align-self: center; color: var(--ink-soft); }
+
+  .vid-visor {
+    width: min(960px, calc(100vw - 24px)); max-width: none; padding: 16px; border: 1.5px solid var(--line-strong);
+    border-radius: 14px; background: var(--surface); color: var(--ink);
+  }
+  .vid-visor::backdrop { background: rgba(0, 0, 0, .7); }
+  .vid-visor-cab { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+  .vid-visor-titulo { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.3; }
+  .vid-marco { aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; }
+  .vid-marco :global(iframe) { width: 100%; height: 100%; border: 0; display: block; }
+  .vid-yt { margin-top: 12px; width: fit-content; }
+
+  @media (min-width: 640px) { .vid-grilla { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) {
+    .vid-grilla { grid-template-columns: repeat(3, 1fr); }
+    .vid-barra { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  }
+</style>
+
+<script>
+  const norm = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+  function iniciar() {
+    const raiz = document.querySelector<HTMLElement>('[data-videos]');
+    if (!raiz || raiz.dataset.listo) return;
+    raiz.dataset.listo = '1';
+    const porPagina = Number(raiz.dataset.porPagina) || 12;
+    const q = raiz.querySelector<HTMLInputElement>('[data-q]')!;
+    const sug = raiz.querySelector<HTMLUListElement>('[data-sug]')!;
+    const estado = raiz.querySelector<HTMLElement>('[data-estado]')!;
+    const pag = raiz.querySelector<HTMLElement>('[data-pag]')!;
+    const items = [...raiz.querySelectorAll<HTMLElement>('[data-video]')];
+    const botonesCanal = [...raiz.querySelectorAll<HTMLButtonElement>('button[data-canal]')];
+    const visor = raiz.querySelector<HTMLDialogElement>('[data-visor]')!;
+    const marco = raiz.querySelector<HTMLElement>('[data-marco]')!;
+    let canal = '';
+    let pagina = 1;
+    let coincidentes: HTMLElement[] = items;
+    let ultimoClic: HTMLElement | null = null;
+
+    // Todas las palabras escritas deben coincidir con el inicio de alguna palabra del título.
+    function coincide(t: string, palabras: string[]) {
+      const ps = t.split(' ');
+      return palabras.every((p) => ps.some((w) => w.startsWith(p)));
+    }
+
+    function render() {
+      const palabras = norm(q.value).split(' ').filter(Boolean);
+      coincidentes = items.filter(
+        (li) => (!canal || li.dataset.canal === canal) && coincide(li.dataset.t || '', palabras),
+      );
+      const total = Math.max(1, Math.ceil(coincidentes.length / porPagina));
+      if (pagina > total) pagina = total;
+      const desde = (pagina - 1) * porPagina;
+      const visibles = new Set(coincidentes.slice(desde, desde + porPagina));
+      items.forEach((li) => { li.hidden = !visibles.has(li); });
+      estado.textContent = coincidentes.length === 0
+        ? 'No hay videos que coincidan con la búsqueda.'
+        : `${coincidentes.length} ${coincidentes.length === 1 ? 'video' : 'videos'}` +
+          (total > 1 ? ` · página ${pagina} de ${total}` : '');
+      pintarPaginas(total);
+    }
+
+    function pintarPaginas(total: number) {
+      pag.innerHTML = '';
+      if (total <= 1) return;
+      const boton = (texto: string, p: number, opts: { actual?: boolean; off?: boolean; etiqueta?: string } = {}) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip';
+        b.textContent = texto;
+        if (opts.etiqueta) b.setAttribute('aria-label', opts.etiqueta);
+        if (opts.actual) b.setAttribute('aria-current', 'page');
+        if (opts.off) b.disabled = true;
+        b.addEventListener('click', () => {
+          pagina = p;
+          render();
+          raiz!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        pag.appendChild(b);
+      };
+      boton('‹ Anterior', pagina - 1, { off: pagina === 1 });
+      let previo = 0;
+      for (let p = 1; p <= total; p++) {
+        if (p === 1 || p === total || Math.abs(p - pagina) <= 1) {
+          if (p - previo > 1) {
+            const s = document.createElement('span');
+            s.className = 'puntos';
+            s.textContent = '…';
+            pag.appendChild(s);
+          }
+          boton(String(p), p, { actual: p === pagina, etiqueta: `Página ${p}` });
+          previo = p;
+        }
+      }
+      boton('Siguiente ›', pagina + 1, { off: pagina === total });
+    }
+
+    // --- autocompletado: hasta 6 títulos que coinciden ---
+    let activa = -1;
+    function cerrarSug() { sug.hidden = true; q.setAttribute('aria-expanded', 'false'); activa = -1; }
+    function pintarSug() {
+      const palabras = norm(q.value).split(' ').filter(Boolean);
+      if (!palabras.length) return cerrarSug();
+      const lista = items
+        .filter((li) => (!canal || li.dataset.canal === canal) && coincide(li.dataset.t || '', palabras))
+        .slice(0, 6);
+      sug.innerHTML = '';
+      if (!lista.length) return cerrarSug();
+      lista.forEach((li, i) => {
+        const o = document.createElement('li');
+        o.id = `vid-sug-${i}`;
+        o.setAttribute('role', 'option');
+        o.setAttribute('aria-selected', 'false');
+        o.textContent = li.querySelector<HTMLElement>('[data-titulo]')!.dataset.titulo || '';
+        o.addEventListener('mousedown', (e) => {
+          e.preventDefault();
+          q.value = o.textContent || '';
+          pagina = 1;
+          cerrarSug();
+          render();
+        });
+        sug.appendChild(o);
+      });
+      sug.hidden = false;
+      q.setAttribute('aria-expanded', 'true');
+      activa = -1;
+    }
+    function marcar(i: number) {
+      const ops = [...sug.children] as HTMLElement[];
+      ops.forEach((o, j) => o.setAttribute('aria-selected', String(j === i)));
+      activa = i;
+      if (i >= 0) q.setAttribute('aria-activedescendant', ops[i].id);
+      else q.removeAttribute('aria-activedescendant');
+    }
+    q.addEventListener('input', () => { pagina = 1; render(); pintarSug(); });
+    q.addEventListener('blur', cerrarSug);
+    q.addEventListener('keydown', (e) => {
+      const n = sug.children.length;
+      if (e.key === 'ArrowDown' && !sug.hidden) { e.preventDefault(); marcar((activa + 1) % n); }
+      else if (e.key === 'ArrowUp' && !sug.hidden) { e.preventDefault(); marcar((activa - 1 + n) % n); }
+      else if (e.key === 'Enter') {
+        if (!sug.hidden && activa >= 0) {
+          e.preventDefault();
+          q.value = (sug.children[activa] as HTMLElement).textContent || '';
+          pagina = 1; cerrarSug(); render();
+        } else cerrarSug();
+      } else if (e.key === 'Escape') cerrarSug();
+    });
+
+    botonesCanal.forEach((b) => b.addEventListener('click', () => {
+      canal = b.dataset.canal || '';
+      botonesCanal.forEach((x) => {
+        const on = x === b;
+        x.classList.toggle('is-on', on);
+        x.setAttribute('aria-pressed', String(on));
+      });
+      pagina = 1;
+      render();
+    }));
+
+    // --- visor: el iframe de YouTube (sin cookies) se crea solo al hacer clic ---
+    function cerrarVisor() { if (visor.open) visor.close(); }
+    visor.addEventListener('close', () => { marco.innerHTML = ''; ultimoClic?.focus(); });
+    visor.addEventListener('click', (e) => { if (e.target === visor) cerrarVisor(); });
+    raiz.querySelector('[data-cerrar]')!.addEventListener('click', cerrarVisor);
+    raiz.querySelectorAll<HTMLAnchorElement>('a.vid-card').forEach((a) => a.addEventListener('click', (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || typeof visor.showModal !== 'function') return;
+      e.preventDefault();
+      ultimoClic = a;
+      const id = a.dataset.id || '';
+      raiz.querySelector<HTMLElement>('[data-visor-titulo]')!.textContent = a.dataset.titulo || '';
+      raiz.querySelector<HTMLAnchorElement>('[data-yt]')!.href = a.href;
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+      f.title = a.dataset.titulo || 'Video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      marco.replaceChildren(f);
+      visor.showModal();
+    }));
+
+    render();
+  }
+  iniciar();
+  document.addEventListener('astro:page-load', iniciar);
+</script>

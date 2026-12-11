@@ -4,7 +4,7 @@ import ThemeToggle from './ThemeToggle.astro';
 import IconoNanaban from './IconoNanaban.astro';
 import { ultimoAnioConTorneos } from '../lib/datos';
 
-export type Seccion = 'inicio' | 'anio' | 'torneos' | 'posiciones' | 'cronograma' | 'jugadores' | 'equipos' | 'buscar' | 'ninguna';
+export type Seccion = 'inicio' | 'anio' | 'torneos' | 'posiciones' | 'cronograma' | 'videos' | 'jugadores' | 'equipos' | 'buscar' | 'ninguna';
 interface Props {
   activa?: Seccion;
   /** Sin uso: la cabecera ya no lleva buscador (no cabía junto a 8 elementos); las páginas conservan su propio buscador. */
@@ -18,6 +18,7 @@ const enlaces: { id: Seccion; texto: string; href: string }[] = [
   { id: 'torneos', texto: 'Torneos', href: '/torneos/' },
   { id: 'posiciones', texto: 'Posiciones', href: '/posiciones/' },
   { id: 'cronograma', texto: 'Cronograma', href: '/cronograma/' },
+  { id: 'videos', texto: 'Videos', href: '/videos/' },
   { id: 'jugadores', texto: 'Jugadores', href: '/jugadores/' },
   { id: 'equipos', texto: 'Equipos', href: '/equipos/' },
 ];
@@ -56,7 +57,7 @@ const enlaces: { id: Seccion; texto: string; href: string }[] = [
   .nav-juego .largo { display: none; }
 
   /* El menú tiene 8 elementos: el espacio se reparte por tramos para que nunca se desborde (medido de
-     900 a 2200 px). Más ancho = más aire. No hay buscador en la cabecera: no cabe dentro de la caja de
+     900 a 2200 px, también con "Videos"). Más ancho = más aire. No hay buscador en la cabecera: no cabe dentro de la caja de
      1280 px junto al menú (había uno que se desbordaba); hay buscador en la portada, en cada listado y
      en /buscar/. */
   /* 900–1099: enlaces compactos y NaNa-ban solo como ícono (su nombre sigue disponible para lectores de pantalla) */
@@ -71,22 +72,22 @@ const enlaces: { id: Seccion; texto: string; href: string }[] = [
     }
   }
   @media (min-width: 900px) and (max-width: 999px) {
-    .nav a { padding: 12px 6px; }
-    .nav a[aria-current='page']::after { left: 6px; right: 6px; }
-    .fila { gap: 10px; }
+    .nav a { padding: 12px 5px; font-size: 15px; }
+    .nav a[aria-current='page']::after { left: 5px; right: 5px; }
+    .fila { gap: 8px; }
   }
   /* 1100–1399: aparece el nombre corto "NaNa-ban ↗" */
   @media (min-width: 1100px) {
-    .nav a { padding: 12px 10px; }
-    .nav a[aria-current='page']::after { left: 10px; right: 10px; }
+    .nav a { padding: 12px 8px; }
+    .nav a[aria-current='page']::after { left: 8px; right: 8px; }
     .nav-juego .corto, .nav-juego .flecha { display: inline; }
     .nav-juego .largo { display: none; }
   }
   /* 1400–1639: enlaces con más aire y "Juega NaNa-ban ↗" */
   @media (min-width: 1400px) {
     .nav { gap: 0; }
-    .nav a { font-size: 17px; padding: 12px 12px; }
-    .nav a[aria-current='page']::after { left: 12px; right: 12px; }
+    .nav a { font-size: 17px; padding: 12px 10px; }
+    .nav a[aria-current='page']::after { left: 10px; right: 10px; }
     .nav-juego .largo { display: inline; position: static; width: auto; height: auto; clip-path: none; overflow: visible; }
     .nav-juego .corto { display: none; }
     .fila { gap: 20px; }

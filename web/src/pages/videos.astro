@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import ListaVideos from '../components/ListaVideos.astro';
+import { CANALES_VIDEOS } from '../lib/datos';
+---
+<Base
+  titulo="Videos"
+  descripcion="Videos de gateball en el Perú de los canales de YouTube Aikokai - Perú Gateball, Gateball Perú y Asociación Perú Gateball."
+  seccion="videos"
+  pestana="buscar"
+>
+  <div class="wrap pagina">
+    <p class="eyebrow">Para ver</p>
+    <h1>Videos</h1>
+    <p class="muted intro">
+      Los videos pertenecen a los canales de YouTube de:{' '}
+      {CANALES_VIDEOS.map((c, i) => (
+        <>
+          {i > 0 && (i === CANALES_VIDEOS.length - 1 ? ' y ' : ', ')}
+          <a href={c.url} target="_blank" rel="noopener"><strong>{c.nombre}</strong><span class="sr-only"> (se abre en otra pestaña)</span></a>
+        </>
+      ))}.
+    </p>
+    <div class="faja"></div>
+    <div class="lista">
+      <ListaVideos />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .pagina { padding-top: 24px; padding-bottom: 24px; }
+  h1 { margin: 8px 0 10px; font: 800 34px/1.12 var(--serif); }
+  .intro { max-width: 760px; margin-bottom: 22px; font-size: 17px; }
+  .intro a { color: var(--ink); }
+  .lista { padding-top: 22px; }
+  @media (min-width: 900px) {
+    .pagina { padding-top: 56px; padding-bottom: 40px; }
+    h1 { font-size: 64px; }
+    .lista { padding-top: 28px; }
+  }
+</style>

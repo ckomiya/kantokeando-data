@@ -95,6 +95,7 @@ def main():
     ap = argparse.ArgumentParser(description="Actualiza la web a partir del Excel.")
     ap.add_argument("--publicar", action="store_true", help="hace commit y push al terminar")
     ap.add_argument("--sin-build", action="store_true", help="no compila la web (solo valida y exporta)")
+    ap.add_argument("--sin-videos", action="store_true", help="no actualiza la lista de videos de YouTube")
     ap.add_argument("--confirmar-nuevos", action="store_true",
                     help="confirma los jugadores nuevos detectados y los carga")
     args = ap.parse_args()
@@ -102,27 +103,37 @@ def main():
     comprobar_excel()
     antes = leer_resumen()
 
-    titulo("0/4 Jugadores nuevos")
+    titulo("0/5 Jugadores nuevos")
     from jugadores_nuevos import control_jugadores_nuevos
     if not control_jugadores_nuevos(args.confirmar_nuevos):
         raise SystemExit(2)
 
-    titulo("1/4 Validar nombres de jugadores")
+    titulo("1/5 Validar nombres de jugadores")
     ejecutar([sys.executable, "scripts/validar_nombres.py"], RAIZ, "validar_nombres.py")
     print("  Revisa el reporte en reports/ si agregaste jugadores nuevos.")
 
-    titulo("2/4 Exportar datos a JSON")
+    titulo("2/5 Exportar datos a JSON")
     ejecutar([sys.executable, "scripts/exportar_datos.py"], RAIZ, "exportar_datos.py")
     print("  Revisa los AVISO de arriba (nombres repetidos, URLs distintas, equipos unidos).")
 
-    titulo("3/4 Resumen")
+    if args.sin_videos:
+        print("\nSaltados los videos de YouTube (--sin-videos).")
+    else:
+        titulo("2b/5 Videos de YouTube")
+        try:
+            subprocess.run([sys.executable, "scripts/videos_youtube.py"], cwd=RAIZ, check=True)
+        except (subprocess.CalledProcessError, OSError) as e:
+            # No es fatal: web/src/data/videos.json conserva la lista anterior.
+            print(f"  AVISO: no se actualizaron los videos ({e}); se mantiene la lista anterior.")
+
+    titulo("3/5 Resumen")
     despues = leer_resumen()
     mostrar_cambios(antes, despues)
 
     if args.sin_build:
         print("\nSaltado el build (--sin-build).")
     else:
-        titulo("4/4 Compilar la web")
+        titulo("4/5 Compilar la web")
         if not (WEB / "node_modules").exists():
             ejecutar(["npm", "install"], WEB, "npm install")
         ejecutar(["npm", "run", "build"], WEB, "npm run build")

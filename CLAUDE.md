@@ -56,7 +56,7 @@ con datos recopilados manualmente del blog kantokeando.blogspot.com (2014–2026
 - Comandos (desde web/): npm run dev (desarrollo), npm run build (genera dist/),
   npm run preview. Los datos se regeneran con python scripts/exportar_datos.py.
 - Rutas: / · /anio/<año>/ · /torneos/ · /torneos/<nombre-comun>/ · /torneo/<id>/
-  · /posiciones/ (año actual) · /posiciones/<año>/ · /jugadores/ · /jugador/<slug>/ ·
+  · /videos/ · /posiciones/ (año actual) · /posiciones/<año>/ · /jugadores/ · /jugador/<slug>/ ·
   /equipos/ · /equipo/<slug>/ · /buscar/ ·
   /busqueda.json (índice del buscador, sale de web/src/data/busqueda.json).
 - Estructura: src/lib/datos.ts (tipos y funciones sobre los JSON: categorías,
@@ -210,6 +210,21 @@ con datos recopilados manualmente del blog kantokeando.blogspot.com (2014–2026
      Setsuko" es la misma persona que "Setchan Tsukazan"? ¿"Setchan Ganiku" es "Sechan"/"Setsuko
      Ganiku" (ya unidas)? ¿"Shimabuko Margarita" (fila 126 del Excel) debe ser
      "Shimabukuro"? ¿"Negreiros A" es otro equipo? (hoy se tratan como distintos).
+
+## Videos (canales de YouTube)
+- Página /videos/ (videos.astro + ListaVideos.astro): tarjetas de TODOS los videos de 3 canales, más recientes primero:
+  Aikokai - Perú Gateball (@aikokai-perugateball303), Gateball Perú (@breciasalcedo) y Asociación Perú Gateball
+  (@AsociaciónPerúGateball); CANALES_VIDEOS en datos.ts (nombre y URL; el aviso de arriba los cita). Menú de escritorio
+  "Videos"; NO está en la barra móvil (se pasa pestana="buscar"). Al agregarlo se volvió a medir la cabecera y se achicó
+  el relleno de los enlaces en 900–999, 1100–1399 y 1400+; sin desborde de 900 a 2200 px.
+- Datos: scripts/videos_youtube.py (yt-dlp, sin clave ni cuenta) escribe web/src/data/videos.json (commiteado,
+  determinista). Solo consulta la fecha exacta de los videos nuevos; los ya conocidos conservan la suya. Si un canal falla
+  conserva sus videos anteriores y avisa; si no obtiene nada, no toca el archivo. actualizar.py lo corre como paso "2b"
+  (no fatal; --sin-videos lo omite). El build de Astro no necesita Python ni red.
+- Web: buscador con autocompletado (hasta 6 títulos; coincidencia por inicio de palabra, sin tildes), filtro por canal,
+  12 videos por página (paginación en el navegador). Al hacer clic se abre un visor (<dialog>) con el reproductor
+  youtube-nocookie creado solo en ese momento, y un botón "Ver en YouTube ↗" (decisión del usuario: visor en la página,
+  no enlace directo). Sin JavaScript se ve la lista completa y cada tarjeta enlaza a YouTube. "Sobre los datos" lo menciona.
 
 ## Tabla de posiciones
 - Hoja "Posiciones" del mismo Excel (columnas: Año, Categoría, Pos., Equipo, PJ, G, E, P, WO,
